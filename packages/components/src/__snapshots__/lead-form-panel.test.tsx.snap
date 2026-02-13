@@ -1,0 +1,126 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`LeadFormPanel Component renders component 1`] = `
+<div>
+  <div
+    class="panel_panel__1b6kzl0 panel_panelWithoutProgressBar__1b6kzl1"
+  >
+    <div
+      class="multiple-choice-panel_layout__nkh0n4 multiple-choice-panel_centeredLayout__nkh0n5"
+    >
+      <div
+        class="prose max-w-none prose-base prose-strong:text-xl sm:prose-strong:text-2xl sm:prose-lg text-center multiple-choice-panel_heading__nkh0n6"
+      >
+        <h1>
+          Award-Winning Spanish Tutors
+        </h1>
+        
+
+        <h2>
+          Welcome! Let's match you with the perfect tutor for Spanish
+        </h2>
+        
+
+        <h3>
+          Who needs tutoring?
+        </h3>
+      </div>
+      <div
+        class="multiple-choice-panel_optionsContainer__nkh0n1 multiple-choice-panel_centeredLayout__nkh0n5"
+      >
+        <div
+          class="multiple-choice-panel_choiceContainer__nkh0n2"
+        >
+          <label
+            class="panel-button_fullWidth__vflqqn1"
+          >
+            <button
+              class="multiple-choice-panel_button__nkh0n0 panel-button_fullWidth__vflqqn1"
+            >
+              <span
+                class="opacity-100 panel-button_button__vflqqn0"
+              >
+                I do
+              </span>
+            </button>
+          </label>
+          <svg
+            aria-label="Check Circle Icon"
+            class="checkmark_icon__9b20dw0"
+          />
+        </div>
+        <div
+          class="multiple-choice-panel_choiceContainer__nkh0n2"
+        >
+          <label
+            class="panel-button_fullWidth__vflqqn1"
+          >
+            <button
+              class="multiple-choice-panel_button__nkh0n0 panel-button_fullWidth__vflqqn1"
+            >
+              <span
+                class="opacity-100 panel-button_button__vflqqn0"
+              >
+                My child
+              </span>
+            </button>
+          </label>
+          <svg
+            aria-label="Check Circle Icon"
+            class="checkmark_icon__9b20dw0"
+          />
+        </div>
+        <div
+          class="multiple-choice-panel_choiceContainer__nkh0n2"
+        >
+          <label
+            class="panel-button_fullWidth__vflqqn1"
+          >
+            <button
+              class="multiple-choice-panel_button__nkh0n0 panel-button_fullWidth__vflqqn1"
+            >
+              <span
+                class="opacity-100 panel-button_button__vflqqn0"
+              >
+                Someone else
+              </span>
+            </button>
+          </label>
+          <svg
+            aria-label="Check Circle Icon"
+            class="checkmark_icon__9b20dw0"
+          />
+        </div>
+      </div>
+      <div
+        class="mt-8"
+      >
+        <button
+          class="flex items-center text-primary group"
+        >
+          <svg
+            class="transition-transform group-hover:-translate-x-1"
+            fill="currentColor"
+            height="24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M0 0h24v24H0z"
+              fill="none"
+            />
+            <path
+              d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"
+            />
+          </svg>
+          <span
+            class="mt-[1px] ml-1"
+          >
+            Back
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+`;

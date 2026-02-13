@@ -1,0 +1,18 @@
+{
+    "service": "nrdy-marketing-engine",
+    "repo_url": "https://github.com/varsitytutors/nrdy-marketing-engine",
+    "areas": [
+      {
+        "area": "Courses/Classes Multiformat, Frontend UX, NSP",
+        "description": "Next.js service for marketing and e-commerce pages.",
+        "change_process": "Engage for pull requests",
+        "team": "VTSA, MEX",
+        "opsgenie": "TODO",
+        "engineering_sme": "TODO",
+        "engineering_dri": "TODO",
+        "engineering_owner": "TODO",
+        "business_dri": "TODO",
+        "business_owner": "TODO"
+      }
+    ]
+  }

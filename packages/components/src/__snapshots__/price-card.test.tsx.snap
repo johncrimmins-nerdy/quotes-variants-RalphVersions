@@ -1,0 +1,277 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PriceCard appends search params to button hrefs 1`] = `
+<div>
+  <div
+    class="bg-background text-text transition-colors flex flex-1 flex-col shadow-lg p-6 items-center"
+    style="--background-color: #fff; --text-color: #000;"
+  >
+    <div
+      class="container-lg text-center mb-4"
+    >
+      <div
+        class="prose flex-1 max-w-full last:mb-0"
+      >
+        <p>
+          Heading
+        </p>
+      </div>
+    </div>
+    <div
+      class="text-center text-4xl mb-4 font-semibold"
+    >
+      $100
+    </div>
+    <div
+      class="container-lg mb-4"
+    >
+      <div
+        class="prose flex-1 max-w-full last:mb-0"
+      >
+        <p>
+          Content
+        </p>
+      </div>
+    </div>
+    <div
+      class="md:inline-flex lg:flex-row mt-auto flex flex-col gap-2 justify-items-stretch"
+    >
+      <a
+        href="/foo?foo=bar"
+      >
+        <button
+          class="ButtonUnstyled-root relative rounded-full text-center hover:brightness-110 hover:shadow-button focus:outline-offset-[-4px] focus:outline-2 focus:outline active:brightness-95 py-2 px-8 font-semibold border-x border-y bg-primary text-primary-contrast border-transparent hover:text-primary hover:bg-white hover:border-primary focus:bg-primary focus:text-white focus:outline-white disabled:bg-platinum disabled:text-disabled-control-color disabled:border-transparent"
+          tabindex="0"
+          type="button"
+        >
+          <span
+            class="opacity-100"
+          >
+            Get Started
+          </span>
+        </button>
+      </a>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PriceCard does not replace href if ECOMM-643 variation is false 1`] = `
+<div>
+  <div
+    class="bg-background text-text transition-colors flex flex-1 flex-col shadow-lg p-6 items-center"
+    style="--background-color: #fff; --text-color: #000;"
+  >
+    <div
+      class="container-lg text-center mb-4"
+    >
+      <div
+        class="prose flex-1 max-w-full last:mb-0"
+      >
+        <p>
+          Heading
+        </p>
+      </div>
+    </div>
+    <div
+      class="text-center text-4xl mb-4 font-semibold"
+    >
+      $100
+    </div>
+    <div
+      class="container-lg mb-4"
+    >
+      <div
+        class="prose flex-1 max-w-full last:mb-0"
+      >
+        <p>
+          Content
+        </p>
+      </div>
+    </div>
+    <div
+      class="md:inline-flex lg:flex-row mt-auto flex flex-col gap-2 justify-items-stretch"
+    >
+      <a
+        href="/membership/checkout"
+      >
+        <button
+          class="ButtonUnstyled-root relative rounded-full text-center hover:brightness-110 hover:shadow-button focus:outline-offset-[-4px] focus:outline-2 focus:outline active:brightness-95 py-2 px-8 font-semibold border-x border-y bg-primary text-primary-contrast border-transparent hover:text-primary hover:bg-white hover:border-primary focus:bg-primary focus:text-white focus:outline-white disabled:bg-platinum disabled:text-disabled-control-color disabled:border-transparent"
+          tabindex="0"
+          type="button"
+        >
+          <span
+            class="opacity-100"
+          >
+            Checkout
+          </span>
+        </button>
+      </a>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PriceCard does not replace href if not in ECOMM-643 test path 1`] = `
+<div>
+  <div
+    class="bg-background text-text transition-colors flex flex-1 flex-col shadow-lg p-6 items-center"
+    style="--background-color: #fff; --text-color: #000;"
+  >
+    <div
+      class="container-lg text-center mb-4"
+    >
+      <div
+        class="prose flex-1 max-w-full last:mb-0"
+      >
+        <p>
+          Heading
+        </p>
+      </div>
+    </div>
+    <div
+      class="text-center text-4xl mb-4 font-semibold"
+    >
+      $100
+    </div>
+    <div
+      class="container-lg mb-4"
+    >
+      <div
+        class="prose flex-1 max-w-full last:mb-0"
+      >
+        <p>
+          Content
+        </p>
+      </div>
+    </div>
+    <div
+      class="md:inline-flex lg:flex-row mt-auto flex flex-col gap-2 justify-items-stretch"
+    >
+      <a
+        href="/membership/checkout"
+      >
+        <button
+          class="ButtonUnstyled-root relative rounded-full text-center hover:brightness-110 hover:shadow-button focus:outline-offset-[-4px] focus:outline-2 focus:outline active:brightness-95 py-2 px-8 font-semibold border-x border-y bg-primary text-primary-contrast border-transparent hover:text-primary hover:bg-white hover:border-primary focus:bg-primary focus:text-white focus:outline-white disabled:bg-platinum disabled:text-disabled-control-color disabled:border-transparent"
+          tabindex="0"
+          type="button"
+        >
+          <span
+            class="opacity-100"
+          >
+            Checkout
+          </span>
+        </button>
+      </a>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PriceCard renders a price card 1`] = `
+<div>
+  <div
+    class="bg-background text-text transition-colors flex flex-1 flex-col shadow-lg p-6 items-center"
+    style="--background-color: #fff; --text-color: #000;"
+  >
+    <div
+      class="container-lg text-center mb-4"
+    >
+      <div
+        class="prose flex-1 max-w-full last:mb-0"
+      >
+        <p>
+          Heading
+        </p>
+      </div>
+    </div>
+    <div
+      class="text-center text-4xl mb-4 font-semibold"
+    >
+      $100
+    </div>
+    <div
+      class="container-lg mb-4"
+    >
+      <div
+        class="prose flex-1 max-w-full last:mb-0"
+      >
+        <p>
+          Content
+        </p>
+      </div>
+    </div>
+    <div
+      class="md:inline-flex lg:flex-row mt-auto flex flex-col gap-2 justify-items-stretch"
+    >
+      <button
+        class="ButtonUnstyled-root relative rounded-full text-center hover:brightness-110 hover:shadow-button focus:outline-offset-[-4px] focus:outline-2 focus:outline active:brightness-95 py-2 px-8 font-semibold border-x border-y bg-primary text-primary-contrast border-transparent hover:text-primary hover:bg-white hover:border-primary focus:bg-primary focus:text-white focus:outline-white disabled:bg-platinum disabled:text-disabled-control-color disabled:border-transparent"
+        tabindex="0"
+        type="button"
+      >
+        <span
+          class="opacity-100"
+        >
+          Get Started
+        </span>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`PriceCard replaces /membership/checkout with /checkout in button href when ECOMM-643 variation is true 1`] = `
+<div>
+  <div
+    class="bg-background text-text transition-colors flex flex-1 flex-col shadow-lg p-6 items-center"
+    style="--background-color: #fff; --text-color: #000;"
+  >
+    <div
+      class="container-lg text-center mb-4"
+    >
+      <div
+        class="prose flex-1 max-w-full last:mb-0"
+      >
+        <p>
+          Heading
+        </p>
+      </div>
+    </div>
+    <div
+      class="text-center text-4xl mb-4 font-semibold"
+    >
+      $100
+    </div>
+    <div
+      class="container-lg mb-4"
+    >
+      <div
+        class="prose flex-1 max-w-full last:mb-0"
+      >
+        <p>
+          Content
+        </p>
+      </div>
+    </div>
+    <div
+      class="md:inline-flex lg:flex-row mt-auto flex flex-col gap-2 justify-items-stretch"
+    >
+      <a
+        href="/checkout"
+      >
+        <button
+          class="ButtonUnstyled-root relative rounded-full text-center hover:brightness-110 hover:shadow-button focus:outline-offset-[-4px] focus:outline-2 focus:outline active:brightness-95 py-2 px-8 font-semibold border-x border-y bg-primary text-primary-contrast border-transparent hover:text-primary hover:bg-white hover:border-primary focus:bg-primary focus:text-white focus:outline-white disabled:bg-platinum disabled:text-disabled-control-color disabled:border-transparent"
+          tabindex="0"
+          type="button"
+        >
+          <span
+            class="opacity-100"
+          >
+            Checkout
+          </span>
+        </button>
+      </a>
+    </div>
+  </div>
+</div>
+`;

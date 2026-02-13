@@ -1,0 +1,17 @@
+{
+  "name": "@nrdy-marketing-engine/use-show-first-leadform",
+  "version": "0.1.0",
+  "description": "hook to trigger the display of the first leadform",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

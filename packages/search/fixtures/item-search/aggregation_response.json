@@ -1,0 +1,238 @@
+{
+  "took": 1051,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 108,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "days_of_week": {
+      "doc_count_error_upper_bound": 0,
+      "sum_other_doc_count": 0,
+      "buckets": [
+        {
+          "key": "Monday",
+          "doc_count": 9
+        },
+        {
+          "key": "Wednesday",
+          "doc_count": 7
+        },
+        {
+          "key": "Tuesday",
+          "doc_count": 5
+        },
+        {
+          "key": "Thursday",
+          "doc_count": 4
+        },
+        {
+          "key": "Friday",
+          "doc_count": 3
+        },
+        {
+          "key": "Sunday",
+          "doc_count": 3
+        },
+        {
+          "key": "Saturday",
+          "doc_count": 1
+        }
+      ]
+    },
+    "start_times": {
+      "buckets": [
+        {
+          "key": "Before 9am",
+          "gte": 2.52E7,
+          "gte_as_string": "1970-01-01T07:00:00.000Z",
+          "lte": 5.7599E7,
+          "lte_as_string": "1970-01-01T15:59:59.000Z",
+          "doc_count": 1
+        },
+        {
+          "key": "9am - 12pm",
+          "gte": 5.76E7,
+          "gte_as_string": "1970-01-01T16:00:00.000Z",
+          "lte": 6.8399E7,
+          "lte_as_string": "1970-01-01T18:59:59.000Z",
+          "doc_count": 10
+        },
+        {
+          "key": "12pm - 3pm",
+          "gte": 6.84E7,
+          "gte_as_string": "1970-01-01T19:00:00.000Z",
+          "lte": 7.9199E7,
+          "lte_as_string": "1970-01-01T21:59:59.000Z",
+          "doc_count": 1
+        },
+        {
+          "key": "3pm - 6pm",
+          "gte": 7.92E7,
+          "gte_as_string": "1970-01-01T22:00:00.000Z",
+          "lte": 8.9999E7,
+          "lte_as_string": "1970-01-02T00:59:59.000Z",
+          "doc_count": 2
+        },
+        {
+          "key": "After 6pm",
+          "gte": 9.0E7,
+          "gte_as_string": "1970-01-02T01:00:00.000Z",
+          "lte": 1.11599E8,
+          "lte_as_string": "1970-01-02T06:59:59.000Z",
+          "doc_count": 0
+        }
+      ]
+    },
+    "class_duration": {
+      "doc_count_error_upper_bound": 0,
+      "sum_other_doc_count": 0,
+      "buckets": [
+        {
+          "key": "Short-term class",
+          "doc_count": 56
+        },
+        {
+          "key": "One-time class",
+          "doc_count": 34
+        },
+        {
+          "key": "Semester class",
+          "doc_count": 18
+        }
+      ]
+    },
+    "subjects": {
+      "doc_count_error_upper_bound": 0,
+      "sum_other_doc_count": 17,
+      "buckets": [
+        {
+          "key": "Math",
+          "doc_count": 17
+        },
+        {
+          "key": "Science",
+          "doc_count": 16
+        },
+        {
+          "key": "ChFC - Chartered Financial Consultant",
+          "doc_count": 10
+        },
+        {
+          "key": "Test Prep",
+          "doc_count": 7
+        },
+        {
+          "key": "Enrichment",
+          "doc_count": 5
+        },
+        {
+          "key": "Other",
+          "doc_count": 4
+        },
+        {
+          "key": "Health",
+          "doc_count": 3
+        },
+        {
+          "key": "STEM",
+          "doc_count": 3
+        },
+        {
+          "key": "Algebra",
+          "doc_count": 2
+        },
+        {
+          "key": "Art",
+          "doc_count": 2
+        }
+      ]
+    },
+    "grades": {
+      "doc_count_error_upper_bound": 0,
+      "sum_other_doc_count": 0,
+      "buckets": [
+        {
+          "key": "1st Grade",
+          "doc_count": 58
+        },
+        {
+          "key": "2nd Grade",
+          "doc_count": 57
+        },
+        {
+          "key": "3rd Grade",
+          "doc_count": 46
+        },
+        {
+          "key": "4th Grade",
+          "doc_count": 34
+        },
+        {
+          "key": "College",
+          "doc_count": 20
+        },
+        {
+          "key": "Kindergarten",
+          "doc_count": 19
+        }
+      ]
+    },
+    "price_cents": {
+      "buckets": [
+        {
+          "key": "Free",
+          "lte": 0.01,
+          "doc_count": 72
+        },
+        {
+          "key": "Paid",
+          "gte": 0.01,
+          "doc_count": 37
+        }
+      ]
+    },
+    "class_size": {
+      "doc_count_error_upper_bound": 0,
+      "sum_other_doc_count": 0,
+      "buckets": [
+        {
+          "key": "Large Group",
+          "doc_count": 70
+        },
+        {
+          "key": "Small Group",
+          "doc_count": 37
+        },
+        {
+          "key": "School@Home",
+          "doc_count": 3
+        },
+        {
+          "key": "VT+",
+          "doc_count": 1
+        }
+      ]
+    },
+    "start_dates": {
+      "buckets": [
+        {
+          "key": "After Now",
+          "gte": 1.605224267856E12,
+          "gte_as_string": "2020-11-12T07:00:00.000Z",
+          "doc_count": 13
+        }
+      ]
+    }
+  }
+}

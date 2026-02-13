@@ -1,0 +1,14 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BladeLevel Component should render 1`] = `
+<iframe
+  allow="accelerometer; encrypted-media; autoplay; fullscreen;"
+  allowfullscreen=""
+  class="flex-1 min-w-0"
+  frameborder="0"
+  height="100px"
+  src="https://www.example.com/v1/path/to/video.mov"
+  title="title"
+  width="100px"
+/>
+`;

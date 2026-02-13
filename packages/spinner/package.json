@@ -1,0 +1,20 @@
+{
+  "name": "@nrdy-marketing-engine/spinner",
+  "version": "0.1.0",
+  "description": "Spinner component for nrdy-marketing-engine",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "dependencies": {
+    "tailwind-merge": "^1.9.1"
+  }
+}

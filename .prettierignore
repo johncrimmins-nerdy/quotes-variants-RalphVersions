@@ -1,0 +1,15 @@
+# Ignore artifacts:
+out
+coverage
+storybook-static
+.cache
+.next
+
+# Ignore file types:
+.*
+*.html
+*.json
+*.md
+*.yml
+*.yaml
+*--raw.js

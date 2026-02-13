@@ -1,0 +1,2369 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Navbar Component can render with search takeover 1`] = `
+<div>
+  <nav
+    class="top-0 left-0 right-0 z-10 bg-white shadow dark:bg-[#153154] dark:text-white"
+  >
+    <div
+      class="p-4 md:px-6"
+    >
+      <div
+        class="flex items-center gap-4 mx-auto justify-between w-full xl:py-1"
+      >
+        <input
+          aria-label="Search"
+          class="bg-no-repeat bg-[0.5rem_center] bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0Ij48cGF0aCBkPSJNMTUuNSAxNGgtLjc5bC0uMjgtLjI3YTYuNSA2LjUgMCAxMC0uNy43bC4yNy4yOHYuNzlsNSA0Ljk5TDIwLjQ5IDE5bC00Ljk5LTV6bS02IDBhNC41IDQuNSAwIDExLS4wMS04Ljk5QTQuNSA0LjUgMCAwMTkuNSAxNHoiIGZpbGw9IiNhZWFlYWUiLz48L3N2Zz4=')] rounded-full py-1 pl-8 pr-2 text-sm focus:outline-none border-[1px] transition-all w-[42px] focus:border-link md:border-gray-400 md:w-[calc(min(25vw,260px))] hover:bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTE1LjUgMTRIMTQuNzFMMTQuNDMgMTMuNzNDMTUuNTI0NyAxMi40NTQzIDE2LjA4MjYgMTAuODA0IDE1Ljk4NjUgOS4xMjU3NkMxNS44OTA1IDcuNDQ3NDggMTUuMTQ4IDUuODcxNjggMTMuOTE0OSA0LjcyOTE3QzEyLjY4MTggMy41ODY2NiAxMS4wNTQgMi45NjYzIDkuMzczMyAyLjk5ODMzQzcuNjkyNTcgMy4wMzAzNiA2LjA4OTYyIDMuNzEyMjkgNC45MDA5NiA0LjkwMDk2QzMuNzEyMjkgNi4wODk2MiAzLjAzMDM2IDcuNjkyNTcgMi45OTgzMyA5LjM3MzNDMi45NjYzIDExLjA1NCAzLjU4NjY2IDEyLjY4MTggNC43MjkxNyAxMy45MTQ5QzUuODcxNjggMTUuMTQ4IDcuNDQ3NDggMTUuODkwNSA5LjEyNTc2IDE1Ljk4NjVDMTAuODA0IDE2LjA4MjYgMTIuNDU0MyAxNS41MjQ3IDEzLjczIDE0LjQzTDE0IDE0LjcxVjE1LjVMMTkgMjAuNDlMMjAuNDkgMTlMMTUuNSAxNFYxNFpNOS41IDE0QzguODkxOTEgMTQuMDI5NCA4LjI4NDE4IDEzLjkzNSA3LjcxMzYxIDEzLjcyMjdDNy4xNDMwMyAxMy41MTA0IDYuNjIxNDcgMTMuMTg0NSA2LjE4MDQ5IDEyLjc2NDhDNS43Mzk1MSAxMi4zNDUgNS4zODgyOSAxMS44NDAyIDUuMTQ4MDggMTEuMjgwOEM0LjkwNzg3IDEwLjcyMTQgNC43ODM2NyAxMC4xMTkgNC43ODI5OSA5LjUxMDI0QzQuNzgyMzEgOC45MDE0NCA0LjkwNTE3IDguMjk4ODQgNS4xNDQxNCA3LjczODlDNS4zODMxMSA3LjE3ODk2IDUuNzMzMjEgNi42NzMzMyA2LjE3MzI1IDYuMjUyNjJDNi42MTMyOSA1LjgzMTkgNy4xMzQxMyA1LjUwNDg2IDcuNzA0MjMgNS4yOTEyN0M4LjI3NDMzIDUuMDc3NjggOC44ODE4NCA0Ljk4MTk5IDkuNDkgNS4wMUMxMC42NDU1IDUuMDYzMjIgMTEuNzM2MiA1LjU1OTM4IDEyLjUzNTYgNi4zOTU1QzEzLjMzNSA3LjIzMTYyIDEzLjc4MTcgOC4zNDM0NiAxMy43ODMgOS41MDAyM0MxMy43ODQzIDEwLjY1NyAxMy4zNCAxMS43Njk4IDEyLjU0MjUgMTIuNjA3N0MxMS43NDUgMTMuNDQ1NiAxMC42NTU0IDEzLjk0NDIgOS41IDE0WiIgZmlsbD0iIzRENkREMSIvPgo8L3N2Zz4K')] focus:bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTE1LjUgMTRIMTQuNzFMMTQuNDMgMTMuNzNDMTUuNTI0NyAxMi40NTQzIDE2LjA4MjYgMTAuODA0IDE1Ljk4NjUgOS4xMjU3NkMxNS44OTA1IDcuNDQ3NDggMTUuMTQ4IDUuODcxNjggMTMuOTE0OSA0LjcyOTE3QzEyLjY4MTggMy41ODY2NiAxMS4wNTQgMi45NjYzIDkuMzczMyAyLjk5ODMzQzcuNjkyNTcgMy4wMzAzNiA2LjA4OTYyIDMuNzEyMjkgNC45MDA5NiA0LjkwMDk2QzMuNzEyMjkgNi4wODk2MiAzLjAzMDM2IDcuNjkyNTcgMi45OTgzMyA5LjM3MzNDMi45NjYzIDExLjA1NCAzLjU4NjY2IDEyLjY4MTggNC43MjkxNyAxMy45MTQ5QzUuODcxNjggMTUuMTQ4IDcuNDQ3NDggMTUuODkwNSA5LjEyNTc2IDE1Ljk4NjVDMTAuODA0IDE2LjA4MjYgMTIuNDU0MyAxNS41MjQ3IDEzLjczIDE0LjQzTDE0IDE0LjcxVjE1LjVMMTkgMjAuNDlMMjAuNDkgMTlMMTUuNSAxNFYxNFpNOS41IDE0QzguODkxOTEgMTQuMDI5NCA4LjI4NDE4IDEzLjkzNSA3LjcxMzYxIDEzLjcyMjdDNy4xNDMwMyAxMy41MTA0IDYuNjIxNDcgMTMuMTg0NSA2LjE4MDQ5IDEyLjc2NDhDNS43Mzk1MSAxMi4zNDUgNS4zODgyOSAxMS44NDAyIDUuMTQ4MDggMTEuMjgwOEM0LjkwNzg3IDEwLjcyMTQgNC43ODM2NyAxMC4xMTkgNC43ODI5OSA5LjUxMDI0QzQuNzgyMzEgOC45MDE0NCA0LjkwNTE3IDguMjk4ODQgNS4xNDQxNCA3LjczODlDNS4zODMxMSA3LjE3ODk2IDUuNzMzMjEgNi42NzMzMyA2LjE3MzI1IDYuMjUyNjJDNi42MTMyOSA1LjgzMTkgNy4xMzQxMyA1LjUwNDg2IDcuNzA0MjMgNS4yOTEyN0M4LjI3NDMzIDUuMDc3NjggOC44ODE4NCA0Ljk4MTk5IDkuNDkgNS4wMUMxMC42NDU1IDUuMDYzMjIgMTEuNzM2MiA1LjU1OTM4IDEyLjUzNTYgNi4zOTU1QzEzLjMzNSA3LjIzMTYyIDEzLjc4MTcgOC4zNDM0NiAxMy43ODMgOS41MDAyM0MxMy43ODQzIDEwLjY1NyAxMy4zNCAxMS43Njk4IDEyLjU0MjUgMTIuNjA3N0MxMS43NDUgMTMuNDQ1NiAxMC42NTU0IDEzLjk0NDIgOS41IDE0WiIgZmlsbD0iIzRENkREMSIvPgo8L3N2Zz4K')] xl:-ml-2 xl:-mr-3 focus:mr-0 focus:ml-0 flex-1 border-gray-400 text-black"
+          name="search"
+          placeholder="Find your subject"
+          type="search"
+        />
+        <button
+          aria-label="Close menu"
+          class="py-5 px-3 -my-2 -mx-2"
+        >
+          <span
+            class="block border-b-2 border-b-current w-5 rotate-45 mb-[-2px]"
+          />
+          <span
+            class="block border-b-2 border-b-current w-5 -rotate-45"
+          />
+        </button>
+      </div>
+    </div>
+  </nav>
+</div>
+`;
+
+exports[`Navbar Component renders regular navigation menu 1`] = `
+<div>
+  <nav
+    class="top-0 left-0 right-0 z-10 bg-white shadow dark:bg-[#153154] dark:text-white"
+  >
+    <div
+      class="p-4 md:px-6"
+    >
+      <div
+        class="grid items-center gap-4 grid-cols-[minmax(auto,1fr)_auto_minmax(max-content,1fr)] 2xl:max-w-[calc(min(100vw,1680px)-3rem)] mx-auto justify-between w-full xl:py-1 dark:xl:py-0 dark:container-xl"
+      >
+        <div
+          class="flex items-center"
+        >
+          <button
+            aria-label="Open menu"
+            class="block p-2 float-left xl:hidden bg-transparent border-none"
+          >
+            <span
+              class="block border-[1px] border-current w-5 border-solid"
+            />
+            <span
+              class="block border-[1px] border-current w-5 border-solid mt-1"
+            />
+            <span
+              class="block border-[1px] border-current w-5 border-solid mt-1"
+            />
+          </button>
+          <a
+            aria-label="Varsity Tutors Logo"
+            class="absolute left-1/2 -translate-x-1/2 xl:static xl:translate-x-0 dark:static dark:translate-x-0 dark:ml-4 xl:dark:ml-0"
+            href="/"
+          >
+            <svg
+              class="w-[144px] h-[24px] xl:w-[192px] xl:h-[32px] [&_*]:dark:fill-current"
+            />
+          </a>
+        </div>
+        <div>
+          <ul
+            class="items-center space-x-4 2xl:space-x-6 hidden xl:flex"
+          >
+            <li
+              class="relative"
+            >
+              <div>
+                <a
+                  class="text-sm whitespace-nowrap hover:text-link dark:hover:text-white dark:hover:underline dark:text-base"
+                  href="/tutors"
+                >
+                  <span
+                    class="block dropdown-arrow"
+                  >
+                    Academic
+                  </span>
+                </a>
+                <div
+                  class="absolute top-full mt-2 items-baseline transition-all z-10 scale-x-100 origin-top opacity-0 invisible scale-y-50"
+                >
+                  <ul
+                    class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                  >
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        K-5 Subjects
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                        >
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/elementary-tutors"
+                            >
+                              K-5 Subjects
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/english-tutors"
+                            >
+                              English
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/elementary_math-tutors"
+                            >
+                              Math
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/phonics-tutors"
+                            >
+                              Phonics
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/reading-tutors"
+                            >
+                              Reading
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/study_skills-tutors"
+                            >
+                              Study Skills
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/writing-tutors"
+                            >
+                              Writing
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        AP
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute grid grid-cols-2 min-w-[380px]"
+                        >
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ap-tutors"
+                            >
+                              All AP Subjects
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ap_biology-tutors"
+                            >
+                              AP Biology
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ap_calculus-tutors"
+                            >
+                              AP Calculus
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ap_chemistry-tutors"
+                            >
+                              AP Chemistry
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ap_computer_science-tutors"
+                            >
+                              AP Computer Science
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ap_french-tutors"
+                            >
+                              AP French
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ap_history-tutors"
+                            >
+                              AP History
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ap_human_geography-tutors"
+                            >
+                              AP Human Geography
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ap_macroeconomics-tutors"
+                            >
+                              AP Macroeconomics
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ap_microeconomics-tutors"
+                            >
+                              AP Microeconomics
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ap_physics-tutors"
+                            >
+                              AP Physics
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ap_spanish_language-tutors"
+                            >
+                              AP Spanish
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ap_statistics-tutors"
+                            >
+                              AP Statistics
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ap_us_history-tutors"
+                            >
+                              AP US History
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ap_world_history-tutors"
+                            >
+                              AP World History
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        Business
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                        >
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/business-tutors"
+                            >
+                              All Business
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/accounting-tutors"
+                            >
+                              Accounting
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/business_calculus-tutors"
+                            >
+                              Business Calculus
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/economics-tutors"
+                            >
+                              Economics
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/finance-tutors"
+                            >
+                              Finance
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/marketing-tutors"
+                            >
+                              Marketing
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/mba-tutors"
+                            >
+                              MBA
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/microsoft_excel-tutors"
+                            >
+                              Microsoft Excel
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/supply_chain_management-tutors"
+                            >
+                              Supply Chain Management
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        Humanities
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                        >
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/humanities-tutors"
+                            >
+                              All Humanities
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/essay_editing-tutors"
+                            >
+                              Essay Editing
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/history-tutors"
+                            >
+                              History
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/law-tutors"
+                            >
+                              Law
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/literature-tutors"
+                            >
+                              Literature
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/theology-tutors"
+                            >
+                              Theology
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        Languages
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute grid grid-cols-2 min-w-[380px]"
+                        >
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/languages-tutors"
+                            >
+                              All Languages
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/arabic-tutors"
+                            >
+                              Arabic
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/bengali-tutors"
+                            >
+                              Bengali
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/french-tutors"
+                            >
+                              French
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/german-tutors"
+                            >
+                              German
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/hindi-tutors"
+                            >
+                              Hindi
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/italian-tutors"
+                            >
+                              Italian
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/japanese-tutors"
+                            >
+                              Japanese
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/korean-tutors"
+                            >
+                              Korean
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/latin-tutors"
+                            >
+                              Latin
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/mandarin_chinese-tutors"
+                            >
+                              Mandarin Chinese
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/portuguese-tutors"
+                            >
+                              Portuguese Chinese
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/american_sign_language-tutors"
+                            >
+                              Sign Language
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/spanish-tutors"
+                            >
+                              Spanish
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        Learning Differences
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                        >
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/learning-differences"
+                            >
+                              All Learning Differences
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/learning-differences/adhd"
+                            >
+                              ADD & ADHD
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/learning-differences/autism"
+                            >
+                              Autism
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/learning-differences/dyslexia"
+                            >
+                              Dyslexia
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/learning_disability-tutoring"
+                            >
+                              Learning Disabilities
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/american_sign_language-tutors"
+                            >
+                              Sign Language
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/special_education-tutoring"
+                            >
+                              Special Education
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        Math
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute grid grid-cols-2 min-w-[380px]"
+                        >
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/math-tutors"
+                            >
+                              All Math
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/algebra-tutors"
+                            >
+                              Algebra
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/calculus-tutors"
+                            >
+                              Calculus
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/college_math-tutors"
+                            >
+                              College Math
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/common_core_math-tutors"
+                            >
+                              Common Core Math
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/elementary_math-tutors"
+                            >
+                              Elementary School Math
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/geometry-tutors"
+                            >
+                              Geometry
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/high_school_math-tutors"
+                            >
+                              High School Math
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/middle_school_math-tutors"
+                            >
+                              Middle School Math
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/pre_calculus-tutors"
+                            >
+                              Pre-Calculus
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/statistics-tutors"
+                            >
+                              Statistics
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/trigonometry-tutors"
+                            >
+                              Trigonometry
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        Science
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                        >
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/science-tutors"
+                            >
+                              All Science
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/anatomy-tutors"
+                            >
+                              Anatomy
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/biology-tutors"
+                            >
+                              Biology
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/chemistry-tutors"
+                            >
+                              Chemistry
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/organic_chemistry-tutors"
+                            >
+                              Organic Chemistry
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/physical_chemistry-tutors"
+                            >
+                              Physical Chemistry
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/physics-tutors"
+                            >
+                              Physics
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/physiology-tutors"
+                            >
+                              Physiology
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        Tech & Engineering
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute grid grid-cols-2 min-w-[380px]"
+                        >
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/engineering-tutors"
+                            >
+                              All Engineering
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/autocad-tutors"
+                            >
+                              AutoCAD
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/c++-tutors"
+                            >
+                              C++
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/chemical_engineering-tutors"
+                            >
+                              Chemical Engineering
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/civil_engineering-tutors"
+                            >
+                              Civil Engineering
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/computer_science-tutors"
+                            >
+                              Computer Science
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/electrical_engineering-tutors"
+                            >
+                              Electrical Engineering
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/html-tutors"
+                            >
+                              HTML & CSS
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/industrial_engineering-tutors"
+                            >
+                              Industrial Engineering
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/java-tutors"
+                            >
+                              Java
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/materials_science-tutors"
+                            >
+                              Materials Science & Engineering
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/mechanical_engineering-tutors"
+                            >
+                              Mechanical Engineering
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/python-tutors"
+                            >
+                              Python
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ruby-tutors"
+                            >
+                              Ruby
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/sql-tutors"
+                            >
+                              SQL
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/thermodynamics-tutors"
+                            >
+                              Thermodynamics
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        Popular Subjects
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                        >
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/biostatistics-tutors"
+                            >
+                              Biostatistics
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/coding-tutors"
+                            >
+                              Coding
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/college_essays-tutors"
+                            >
+                              College Essays
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/essay_editing-tutors"
+                            >
+                              Essay Editing
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/homeschool-tutors"
+                            >
+                              Homeschool
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/minecraft-tutors"
+                            >
+                              Minecraft
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/preschool-tutors"
+                            >
+                              Preschool
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li
+                      class="border-t-[1px] my-2"
+                    />
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        Learning Membership
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                        >
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/membership/k-8"
+                            >
+                              Grades K-8
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/membership/9-12"
+                            >
+                              High School
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/membership/college-adult"
+                            >
+                              College & Adult
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/membership/languages"
+                            >
+                              Languages
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        About Tutoring
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                        >
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/how-we-help"
+                            >
+                              1-on-1 Private Tutoring
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/online-tutoring"
+                            >
+                              Online Tutoring
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/instant-tutoring"
+                            >
+                              Instant Tutoring
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/tutoring-prices-rates-cost"
+                            >
+                              Pricing Info
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li
+              class="relative"
+            >
+              <div>
+                <a
+                  class="text-sm whitespace-nowrap hover:text-link dark:hover:text-white dark:hover:underline dark:text-base"
+                  href="/test_prep-tutors"
+                >
+                  <span
+                    class="block dropdown-arrow"
+                  >
+                    Test Prep
+                  </span>
+                </a>
+                <div
+                  class="absolute top-full mt-2 items-baseline transition-all z-10 scale-x-100 origin-top opacity-0 invisible scale-y-50"
+                >
+                  <ul
+                    class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                  >
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        K-8 Exams
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                        >
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/cogat-tutors"
+                            >
+                              CogAT
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/isee-tutors"
+                            >
+                              ISEE
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/map-tutors"
+                            >
+                              MAP
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/shsat-tutors"
+                            >
+                              SHSAT
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ssat-tutors"
+                            >
+                              SSAT
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        High School Exams
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                        >
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/asvab-tutors"
+                            >
+                              ASVAB
+                            </a>
+                          </li>
+                          <li>
+                            <button
+                              class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                            >
+                              AP
+                            </button>
+                            <div
+                              class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                              style="z-index: 30;"
+                            >
+                              <ul
+                                class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute grid grid-cols-2 min-w-[380px]"
+                              >
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/ap-tutors"
+                                  >
+                                    All AP Exams
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/ap_biology-tutors"
+                                  >
+                                    AP Biology
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/ap_calculus-tutors"
+                                  >
+                                    AP Calculus
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/ap_chemistry-tutors"
+                                  >
+                                    AP Chemistry
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/ap_computer_science-tutors"
+                                  >
+                                    AP Computer Science
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/ap_french-tutors"
+                                  >
+                                    AP French
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/ap_history-tutors"
+                                  >
+                                    AP History
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/ap_human_geography-tutors"
+                                  >
+                                    AP Human Geography
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/ap_macroeconomics-tutors"
+                                  >
+                                    AP Macroeconomics
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/ap_microeconomics-tutors"
+                                  >
+                                    AP Microeconomics
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/ap_physics-tutors"
+                                  >
+                                    AP Physics
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/ap_spanish_language-tutors"
+                                  >
+                                    AP Spanish
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/ap_statistics-tutors"
+                                  >
+                                    AP Statistics
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/ap_us_history-tutors"
+                                  >
+                                    AP US History
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/ap_world_history-tutors"
+                                  >
+                                    AP World History
+                                  </a>
+                                </li>
+                              </ul>
+                            </div>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ged-tutors"
+                            >
+                              GED
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/hspt-tutors"
+                            >
+                              HSPT
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ib-tutors"
+                            >
+                              IB
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/isee-tutors"
+                            >
+                              ISEE
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/shsat-tutors"
+                            >
+                              SHSAT
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/ssat-tutors"
+                            >
+                              SSAT
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/tachs-tutors"
+                            >
+                              TACHS
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        College Entrance Exams
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                        >
+                          <li>
+                            <button
+                              class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                            >
+                              ACT
+                            </button>
+                            <div
+                              class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                              style="z-index: 30;"
+                            >
+                              <ul
+                                class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                              >
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/act-tutors"
+                                  >
+                                    ACT Tutoring
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/act_math-tutors"
+                                  >
+                                    ACT Math
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/act_reading-tutors"
+                                  >
+                                    ACT Reading
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/act_science-tutors"
+                                  >
+                                    ACT Science
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/act_writing-tutors"
+                                  >
+                                    ACT Writing
+                                  </a>
+                                </li>
+                              </ul>
+                            </div>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/psat-tutors"
+                            >
+                              PSAT
+                            </a>
+                          </li>
+                          <li>
+                            <button
+                              class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                            >
+                              SAT
+                            </button>
+                            <div
+                              class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                              style="z-index: 30;"
+                            >
+                              <ul
+                                class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                              >
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/sat-tutors"
+                                  >
+                                    SAT Tutoring
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/sat_math-tutors"
+                                  >
+                                    SAT Math
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/sat_reading-tutors"
+                                  >
+                                    SAT Reading
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/sat_writing-tutors"
+                                  >
+                                    SAT Writing
+                                  </a>
+                                </li>
+                              </ul>
+                            </div>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        Graduate School Entrance Exams
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                        >
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/dat-tutors"
+                            >
+                              DAT
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/gmat-tutors"
+                            >
+                              GMAT
+                            </a>
+                          </li>
+                          <li>
+                            <button
+                              class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                            >
+                              GRE
+                            </button>
+                            <div
+                              class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                              style="z-index: 30;"
+                            >
+                              <ul
+                                class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                              >
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/gre-tutors"
+                                  >
+                                    GRE Tutoring
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/gre"
+                                  >
+                                    GRE Prep
+                                  </a>
+                                </li>
+                              </ul>
+                            </div>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/lsat-tutors"
+                            >
+                              LSAT
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/mcat-tutors"
+                            >
+                              MCAT
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/pcat-tutors"
+                            >
+                              PCAT
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        Certifications & Licenses
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                        >
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/bar_exam-tutors"
+                            >
+                              Bar
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/cpa-tutors"
+                            >
+                              CPA
+                            </a>
+                          </li>
+                          <li>
+                            <button
+                              class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                            >
+                              Finance
+                            </button>
+                            <div
+                              class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                              style="z-index: 30;"
+                            >
+                              <ul
+                                class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                              >
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/caia-tutors"
+                                  >
+                                    CAIA
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/cfa-tutors"
+                                  >
+                                    CFA
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/cfp-tutors"
+                                  >
+                                    CFP
+                                  </a>
+                                </li>
+                              </ul>
+                            </div>
+                          </li>
+                          <li>
+                            <button
+                              class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                            >
+                              Medical
+                            </button>
+                            <div
+                              class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                              style="z-index: 30;"
+                            >
+                              <ul
+                                class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                              >
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/comlex-tutors"
+                                  >
+                                    COMLEX
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/naplex-tutors"
+                                  >
+                                    NAPLEX
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/usmle-tutors"
+                                  >
+                                    USMLE
+                                  </a>
+                                </li>
+                              </ul>
+                            </div>
+                          </li>
+                          <li>
+                            <button
+                              class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                            >
+                              NCLEX
+                            </button>
+                            <div
+                              class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                              style="z-index: 30;"
+                            >
+                              <ul
+                                class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                              >
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/nclex-tutors"
+                                  >
+                                    NCLEX Tutoring
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/nclex"
+                                  >
+                                    NCLEX Prep
+                                  </a>
+                                </li>
+                              </ul>
+                            </div>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/nmls-tutors"
+                            >
+                              NMLS
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/pmp-tutors"
+                            >
+                              PMP
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/praxis-tutors"
+                            >
+                              Praxis
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/real_estate_license-tutors"
+                            >
+                              Real Estate License
+                            </a>
+                          </li>
+                          <li>
+                            <button
+                              class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                            >
+                              Securities
+                            </button>
+                            <div
+                              class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                              style="z-index: 30;"
+                            >
+                              <ul
+                                class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                              >
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/sie-tutors"
+                                  >
+                                    SIE
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/series_7-tutors"
+                                  >
+                                    Series 7
+                                  </a>
+                                </li>
+                                <li>
+                                  <a
+                                    class="blade-item"
+                                    href="/series_65_exam-tutors"
+                                  >
+                                    Series  65
+                                  </a>
+                                </li>
+                              </ul>
+                            </div>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/certifications-and-licenses"
+                            >
+                              And more... 
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li
+              class="relative"
+            >
+              <div>
+                <a
+                  class="text-sm whitespace-nowrap hover:text-link dark:hover:text-white dark:hover:underline dark:text-base"
+                  href="/classes/search"
+                >
+                  <span
+                    class="block dropdown-arrow"
+                  >
+                    Enrichment
+                  </span>
+                </a>
+                <div
+                  class="absolute top-full mt-2 items-baseline transition-all z-10 scale-x-100 origin-top opacity-0 invisible scale-y-50"
+                >
+                  <ul
+                    class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                  >
+                    <li>
+                      <a
+                        class="blade-item"
+                        href="/classes/search?f_class_size=large-group"
+                      >
+                        StarCourses
+                      </a>
+                    </li>
+                    <li
+                      class="border-t-[1px] my-2"
+                    />
+                    <li>
+                      <a
+                        class="blade-item"
+                        href="/art-tutors"
+                      >
+                        Art
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="blade-item"
+                        href="/chess-tutors"
+                      >
+                        Chess
+                      </a>
+                    </li>
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        Coding
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                        >
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/coding-tutors"
+                            >
+                              Beginners Coding
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/minecraft-tutors"
+                            >
+                              Minecraft
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/roblox-tutors"
+                            >
+                              Roblox
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/unity-tutors"
+                            >
+                              Unity
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <a
+                        class="blade-item"
+                        href="/kindergarten_readiness-tutors"
+                      >
+                        Early Childhood
+                      </a>
+                    </li>
+                    <li>
+                      <button
+                        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+                      >
+                        Languages
+                      </button>
+                      <div
+                        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+                        style="z-index: 10;"
+                      >
+                        <ul
+                          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute grid grid-cols-2 min-w-[380px]"
+                        >
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/languages-tutors"
+                            >
+                              All Languages
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/arabic-tutors"
+                            >
+                              Arabic
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/bengali-tutors"
+                            >
+                              Bengali
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/french-tutors"
+                            >
+                              French
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/german-tutors"
+                            >
+                              German
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/hindi-tutors"
+                            >
+                              Hindi
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/italian-tutors"
+                            >
+                              Italian
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/japanese-tutors"
+                            >
+                              Japanese
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/korean-tutors"
+                            >
+                              Korean
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/latin-tutors"
+                            >
+                              Latin
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/mandarin_chinese-tutors"
+                            >
+                              Mandarin Chinese
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/portuguese-tutors"
+                            >
+                              Portuguese Chinese
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/american_sign_language-tutors"
+                            >
+                              Sign Language
+                            </a>
+                          </li>
+                          <li>
+                            <a
+                              class="blade-item"
+                              href="/spanish-tutors"
+                            >
+                              Spanish
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li>
+                      <a
+                        class="blade-item"
+                        href="/music-tutors"
+                      >
+                        Music
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="blade-item"
+                        href="/stem-tutors"
+                      >
+                        STEM
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li
+              class="relative"
+            >
+              <div>
+                <a
+                  class="text-sm whitespace-nowrap hover:text-link dark:hover:text-white dark:hover:underline dark:text-base"
+                  href="/school-solutions"
+                >
+                  <span
+                    class="block dropdown-arrow"
+                  >
+                    For Schools
+                  </span>
+                </a>
+                <div
+                  class="absolute top-full mt-2 items-baseline transition-all z-10 scale-x-100 origin-top opacity-0 invisible scale-y-50"
+                >
+                  <ul
+                    class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                  >
+                    <li>
+                      <a
+                        class="blade-item"
+                        href="/school-solutions"
+                      >
+                        For Schools Overview
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="blade-item"
+                        href="/school-solutions/what-we-offer"
+                      >
+                        Solutions
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="blade-item"
+                        href="/school-solutions/impact"
+                      >
+                        Impact
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="blade-item"
+                        href="/school-solutions/tutors"
+                      >
+                        Tutors
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="blade-item"
+                        href="/school-solutions/resources"
+                      >
+                        Resources
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="blade-item"
+                        href="/school-solutions/contact"
+                      >
+                        Talk with Our Team
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+            <li
+              class="relative"
+            >
+              <div>
+                <a
+                  class="text-sm whitespace-nowrap hover:text-link dark:hover:text-white dark:hover:underline dark:text-base"
+                  href="/aboutus"
+                >
+                  <span
+                    class="block dropdown-arrow"
+                  >
+                    About
+                  </span>
+                </a>
+                <div
+                  class="absolute top-full mt-2 items-baseline transition-all z-10 scale-x-100 origin-top opacity-0 invisible scale-y-50"
+                >
+                  <ul
+                    class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+                  >
+                    <li>
+                      <a
+                        class="blade-item"
+                        href="/reviews"
+                      >
+                        Reviews & Testimonials
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="blade-item"
+                        href="/tutor-application"
+                      >
+                        Tutor/Instructor Jobs
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="blade-item"
+                        href="/partnerships"
+                      >
+                        Corporate Solutions
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="blade-item"
+                        href="https://careers.varsitytutors.com"
+                      >
+                        Careers
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="blade-item"
+                        href="/aboutus"
+                      >
+                        Our Team
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="blade-item"
+                        href="https://www.nerdy.com/"
+                      >
+                        About Nerdy
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div
+          class="flex gap-4 items-center justify-end"
+        >
+          <div
+            class="text-sm dark:text-md whitespace-nowrap hover:text-link dark:hover:text-white dark:hover:underline hidden xl:block dark:text-base"
+          >
+            <a
+              href="/tutor-application"
+            >
+              Become a Tutor
+            </a>
+          </div>
+          <div
+            class="relative"
+          >
+            <input
+              aria-label="Search"
+              class="bg-no-repeat bg-[0.5rem_center] bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0Ij48cGF0aCBkPSJNMTUuNSAxNGgtLjc5bC0uMjgtLjI3YTYuNSA2LjUgMCAxMC0uNy43bC4yNy4yOHYuNzlsNSA0Ljk5TDIwLjQ5IDE5bC00Ljk5LTV6bS02IDBhNC41IDQuNSAwIDExLS4wMS04Ljk5QTQuNSA0LjUgMCAwMTkuNSAxNHoiIGZpbGw9IiNhZWFlYWUiLz48L3N2Zz4=')] rounded-full py-1 pl-8 pr-2 text-sm focus:outline-none border-[1px] transition-all w-[42px] focus:border-link md:border-gray-400 md:w-[calc(min(25vw,260px))] xl:border-transparent xl:pr-0 xl:w-[42px] xl:focus:w-[25vw] xl:focus:pr-4 border-transparent hover:bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTE1LjUgMTRIMTQuNzFMMTQuNDMgMTMuNzNDMTUuNTI0NyAxMi40NTQzIDE2LjA4MjYgMTAuODA0IDE1Ljk4NjUgOS4xMjU3NkMxNS44OTA1IDcuNDQ3NDggMTUuMTQ4IDUuODcxNjggMTMuOTE0OSA0LjcyOTE3QzEyLjY4MTggMy41ODY2NiAxMS4wNTQgMi45NjYzIDkuMzczMyAyLjk5ODMzQzcuNjkyNTcgMy4wMzAzNiA2LjA4OTYyIDMuNzEyMjkgNC45MDA5NiA0LjkwMDk2QzMuNzEyMjkgNi4wODk2MiAzLjAzMDM2IDcuNjkyNTcgMi45OTgzMyA5LjM3MzNDMi45NjYzIDExLjA1NCAzLjU4NjY2IDEyLjY4MTggNC43MjkxNyAxMy45MTQ5QzUuODcxNjggMTUuMTQ4IDcuNDQ3NDggMTUuODkwNSA5LjEyNTc2IDE1Ljk4NjVDMTAuODA0IDE2LjA4MjYgMTIuNDU0MyAxNS41MjQ3IDEzLjczIDE0LjQzTDE0IDE0LjcxVjE1LjVMMTkgMjAuNDlMMjAuNDkgMTlMMTUuNSAxNFYxNFpNOS41IDE0QzguODkxOTEgMTQuMDI5NCA4LjI4NDE4IDEzLjkzNSA3LjcxMzYxIDEzLjcyMjdDNy4xNDMwMyAxMy41MTA0IDYuNjIxNDcgMTMuMTg0NSA2LjE4MDQ5IDEyLjc2NDhDNS43Mzk1MSAxMi4zNDUgNS4zODgyOSAxMS44NDAyIDUuMTQ4MDggMTEuMjgwOEM0LjkwNzg3IDEwLjcyMTQgNC43ODM2NyAxMC4xMTkgNC43ODI5OSA5LjUxMDI0QzQuNzgyMzEgOC45MDE0NCA0LjkwNTE3IDguMjk4ODQgNS4xNDQxNCA3LjczODlDNS4zODMxMSA3LjE3ODk2IDUuNzMzMjEgNi42NzMzMyA2LjE3MzI1IDYuMjUyNjJDNi42MTMyOSA1LjgzMTkgNy4xMzQxMyA1LjUwNDg2IDcuNzA0MjMgNS4yOTEyN0M4LjI3NDMzIDUuMDc3NjggOC44ODE4NCA0Ljk4MTk5IDkuNDkgNS4wMUMxMC42NDU1IDUuMDYzMjIgMTEuNzM2MiA1LjU1OTM4IDEyLjUzNTYgNi4zOTU1QzEzLjMzNSA3LjIzMTYyIDEzLjc4MTcgOC4zNDM0NiAxMy43ODMgOS41MDAyM0MxMy43ODQzIDEwLjY1NyAxMy4zNCAxMS43Njk4IDEyLjU0MjUgMTIuNjA3N0MxMS43NDUgMTMuNDQ1NiAxMC42NTU0IDEzLjk0NDIgOS41IDE0WiIgZmlsbD0iIzRENkREMSIvPgo8L3N2Zz4K')] focus:bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTE1LjUgMTRIMTQuNzFMMTQuNDMgMTMuNzNDMTUuNTI0NyAxMi40NTQzIDE2LjA4MjYgMTAuODA0IDE1Ljk4NjUgOS4xMjU3NkMxNS44OTA1IDcuNDQ3NDggMTUuMTQ4IDUuODcxNjggMTMuOTE0OSA0LjcyOTE3QzEyLjY4MTggMy41ODY2NiAxMS4wNTQgMi45NjYzIDkuMzczMyAyLjk5ODMzQzcuNjkyNTcgMy4wMzAzNiA2LjA4OTYyIDMuNzEyMjkgNC45MDA5NiA0LjkwMDk2QzMuNzEyMjkgNi4wODk2MiAzLjAzMDM2IDcuNjkyNTcgMi45OTgzMyA5LjM3MzNDMi45NjYzIDExLjA1NCAzLjU4NjY2IDEyLjY4MTggNC43MjkxNyAxMy45MTQ5QzUuODcxNjggMTUuMTQ4IDcuNDQ3NDggMTUuODkwNSA5LjEyNTc2IDE1Ljk4NjVDMTAuODA0IDE2LjA4MjYgMTIuNDU0MyAxNS41MjQ3IDEzLjczIDE0LjQzTDE0IDE0LjcxVjE1LjVMMTkgMjAuNDlMMjAuNDkgMTlMMTUuNSAxNFYxNFpNOS41IDE0QzguODkxOTEgMTQuMDI5NCA4LjI4NDE4IDEzLjkzNSA3LjcxMzYxIDEzLjcyMjdDNy4xNDMwMyAxMy41MTA0IDYuNjIxNDcgMTMuMTg0NSA2LjE4MDQ5IDEyLjc2NDhDNS43Mzk1MSAxMi4zNDUgNS4zODgyOSAxMS44NDAyIDUuMTQ4MDggMTEuMjgwOEM0LjkwNzg3IDEwLjcyMTQgNC43ODM2NyAxMC4xMTkgNC43ODI5OSA5LjUxMDI0QzQuNzgyMzEgOC45MDE0NCA0LjkwNTE3IDguMjk4ODQgNS4xNDQxNCA3LjczODlDNS4zODMxMSA3LjE3ODk2IDUuNzMzMjEgNi42NzMzMyA2LjE3MzI1IDYuMjUyNjJDNi42MTMyOSA1LjgzMTkgNy4xMzQxMyA1LjUwNDg2IDcuNzA0MjMgNS4yOTEyN0M4LjI3NDMzIDUuMDc3NjggOC44ODE4NCA0Ljk4MTk5IDkuNDkgNS4wMUMxMC42NDU1IDUuMDYzMjIgMTEuNzM2MiA1LjU1OTM4IDEyLjUzNTYgNi4zOTU1QzEzLjMzNSA3LjIzMTYyIDEzLjc4MTcgOC4zNDM0NiAxMy43ODMgOS41MDAyM0MxMy43ODQzIDEwLjY1NyAxMy4zNCAxMS43Njk4IDEyLjU0MjUgMTIuNjA3N0MxMS43NDUgMTMuNDQ1NiAxMC42NTU0IDEzLjk0NDIgOS41IDE0WiIgZmlsbD0iIzRENkREMSIvPgo8L3N2Zz4K')] xl:-ml-2 xl:-mr-3 dark:xl:-mr-2 focus:mr-0 focus:ml-0 dark:bg-transparent dark:focus:bg-white dark:focus:text-black"
+              name="search"
+              placeholder="Find your subject"
+              type="search"
+            />
+            <div
+              class="absolute top-full mt-2 items-baseline transition-all z-10 scale-y-100 scale-x-100 origin-top invisible opacity-0 left-0 right-0"
+              data-testid="blade"
+            />
+          </div>
+          <a
+            aria-label="Cart"
+            class="text-sm whitespace-nowrap text-gray-400 hover:text-link xl:border-l-[1px] xl:border-gray-200 xl:pl-4 dark:hidden"
+            href="/cart"
+          >
+            <svg
+              class="fill-current"
+              height="24px"
+              viewBox="0 0 24 24"
+              width="24px"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M0 0h24v24H0V0z"
+                fill="none"
+              />
+              <path
+                d="M15.55 13c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.37-.66-.11-1.48-.87-1.48H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 15.37 5.48 17 7 17h12v-2H7l1.1-2h7.45zM6.16 6h12.15l-2.76 5H8.53L6.16 6zM7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"
+              />
+            </svg>
+          </a>
+          <div
+            class="hidden xl:block"
+          >
+            <div>
+              <a
+                class="text-sm whitespace-nowrap hover:text-link dark:hover:text-white dark:hover:underline dark:text-base"
+                href="/login"
+              >
+                Sign In
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+`;

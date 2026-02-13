@@ -1,0 +1,22 @@
+{
+  "name": "@nrdy-marketing-engine/grid-container",
+  "version": "0.1.0",
+  "description": "Grid components for nrdy-marketing-engine",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/components": "file:../components",
+    "@nrdy-marketing-engine/structured-text": "file:../structured-text",
+    "classnames": "^2.5.1"
+  }
+}

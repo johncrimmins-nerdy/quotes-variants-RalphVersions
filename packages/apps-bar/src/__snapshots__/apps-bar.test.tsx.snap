@@ -1,0 +1,76 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`AppsBar renders <AppsBar /> 1`] = `
+<div>
+  <div
+    class="py-4 bg-[#fbfbfb] border-y border-t-light-alt"
+  >
+    <div
+      class="container-xl text-xl font-bold text-center mb-4"
+    >
+      Download our free learning tools apps and test prep books
+    </div>
+    <div
+      class="container-xl flex flex-row justify-center items-center my-4 flex-wrap"
+    >
+      <a
+        class="bg-black p-3 rounded m-2 shadow-lg"
+        href="https://itunes.apple.com/us/developer/varsity-tutors/id866311651"
+        rel="noreferrer"
+        target="_blank"
+        title="Varsity Tutors Learning Tools App on Apple App Store"
+      >
+        <img
+          alt="varsity tutors app store"
+          data-nimg="1"
+          decoding="async"
+          height="42"
+          loading="lazy"
+          src="/_next/image?url=%2Fasset.png&w=384&q=75"
+          srcset="/_next/image?url=%2Fasset.png&w=256&q=75 1x, /_next/image?url=%2Fasset.png&w=384&q=75 2x"
+          style="color: transparent;"
+          width="148"
+        />
+      </a>
+      <a
+        class="bg-black p-3 rounded m-2 shadow-lg"
+        href="https://play.google.com/store/apps/developer?id=Varsity+Tutors+LLC"
+        rel="noreferrer"
+        target="_blank"
+        title="Varsity Tutors Learning Tools App on Google Play Store"
+      >
+        <img
+          alt="varsity tutors google play store"
+          data-nimg="1"
+          decoding="async"
+          height="42"
+          loading="lazy"
+          src="/_next/image?url=%2Fasset.png&w=384&q=75"
+          srcset="/_next/image?url=%2Fasset.png&w=256&q=75 1x, /_next/image?url=%2Fasset.png&w=384&q=75 2x"
+          style="color: transparent;"
+          width="148"
+        />
+      </a>
+      <a
+        class="bg-black p-3 rounded m-2 shadow-lg"
+        href="https://itunes.apple.com/us/author/varsity-tutors/id1106003119"
+        rel="noreferrer"
+        target="_blank"
+        title="Varsity Tutors Study Guide eBooks on iBooks"
+      >
+        <img
+          alt="varsity tutors ibooks store"
+          data-nimg="1"
+          decoding="async"
+          height="42"
+          loading="lazy"
+          src="/_next/image?url=%2Fasset.png&w=384&q=75"
+          srcset="/_next/image?url=%2Fasset.png&w=256&q=75 1x, /_next/image?url=%2Fasset.png&w=384&q=75 2x"
+          style="color: transparent;"
+          width="148"
+        />
+      </a>
+    </div>
+  </div>
+</div>
+`;

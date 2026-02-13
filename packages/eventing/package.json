@@ -1,0 +1,28 @@
+{
+  "name": "@nrdy-marketing-engine/eventing",
+  "version": "0.1.0",
+  "description": "Event emitting and handling for nrdy-marketing-engine",
+  "engines": {
+    "node": "^18.17.0",
+    "npm": "^9.6.6"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "exports": {
+    ".": "./index.ts"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/dev": "file:../dev"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@swc/cli": "^0.3.12",
+    "@swc/jest": "^0.2.36"
+  }
+}

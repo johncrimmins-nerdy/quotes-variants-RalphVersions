@@ -1,0 +1,17 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Blade Component should render 1`] = `
+<div
+  class="absolute top-full mt-2 items-baseline transition-all z-10 scale-y-100 scale-x-100 origin-top invisible opacity-0 blade"
+>
+  Overview
+</div>
+`;
+
+exports[`Blade Component should render when class name is not passed as prop 1`] = `
+<div
+  class="absolute top-full mt-2 items-baseline transition-all z-10 scale-y-100 scale-x-100 origin-top invisible opacity-0"
+>
+  Overview
+</div>
+`;

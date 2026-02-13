@@ -1,0 +1,68 @@
+{
+  "name": "@nrdy-marketing-engine/components",
+  "version": "0.1.0",
+  "description": "React components for nrdy-marketing-engine",
+  "engines": {
+    "node": "^18.17.0",
+    "npm": "^9.6.6"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "exports": {
+    ".": "./index.ts",
+    "./jest.config.js": "./jest.config.js",
+    "./components/*": "./components/*.tsx"
+  },
+  "scripts": {
+    "build": "swc index.ts -d ./dist",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@next/font": "^14.2.10",
+    "@nrdy-marketing-engine/accordion": "file:../accordion",
+    "@nrdy-marketing-engine/big-data": "file:../big-data",
+    "@nrdy-marketing-engine/call-now-banner": "file:../call-now-banner",
+    "@nrdy-marketing-engine/card-view": "file:../card-view",
+    "@nrdy-marketing-engine/create-id": "file:../create-id",
+    "@nrdy-marketing-engine/dev": "file:../dev",
+    "@nrdy-marketing-engine/error-handling": "file:../error-handling",
+    "@nrdy-marketing-engine/eventing": "file:../eventing",
+    "@nrdy-marketing-engine/grid-container": "file:../grid-container",
+    "@nrdy-marketing-engine/gtm": "file:../gtm",
+    "@nrdy-marketing-engine/image-card": "file:../image-card",
+    "@nrdy-marketing-engine/lazy": "file:../lazy",
+    "@nrdy-marketing-engine/search": "file:../search",
+    "@nrdy-marketing-engine/spot-illustration": "file:../spot-illustration",
+    "@nrdy-marketing-engine/structured-text": "file:../structured-text",
+    "@nrdy-marketing-engine/testimonial": "file:../testimonial",
+    "@nrdy-marketing-engine/theming": "file:../theming",
+    "@nrdy-marketing-engine/trust-pilot": "file:../trust-pilot",
+    "@nrdy-marketing-engine/use-fixed-navbar": "file:../use-fixed-navbar",
+    "@nrdy-marketing-engine/use-media-query": "file:../use-media-query",
+    "@svgr/webpack": "^6.5.1",
+    "@tailwindcss/typography": "0.5.15",
+    "js-yaml-loader": "^1.2.2",
+    "prop-types": "15.8.1",
+    "raw-loader": "4.0.2",
+    "react-datocms": "^5.0.3",
+    "react-markdown": "^8.0.7",
+    "react-player": "2.15.1",
+    "react-transition-group": "^4.4.2",
+    "react-use": "^17.4.0",
+    "tailwind-merge": "^1.9.1",
+    "tailwindcss": "^3.3.5"
+  },
+  "resolutions": {
+    "webpack": "^5"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@swc/cli": "^0.3.12",
+    "@swc/jest": "^0.2.36",
+    "react-docgen-typescript-plugin": "1.0.8",
+    "util": "0.12.5"
+  }
+}

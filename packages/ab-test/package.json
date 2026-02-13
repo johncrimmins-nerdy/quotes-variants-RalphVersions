@@ -1,0 +1,22 @@
+{
+  "name": "@nrdy-marketing-engine/ab-test",
+  "version": "0.1.0",
+  "description": "AB Test plugin for nrdy-marketing-engine",
+  "engines": {
+    "node": "^18.17.0",
+    "npm": "^9.6.6"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "exports": {
+    ".": "./index.ts"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/nsp": "file:../nsp",
+    "@nrdy-marketing-engine/dev": "file:../dev",
+    "cookie": "^0.6.0"
+  }
+}

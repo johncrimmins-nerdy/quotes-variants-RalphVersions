@@ -1,0 +1,71 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Reviews Component should render with review items 1`] = `
+<div
+  class="reviews"
+>
+  <div
+    class="text-xl mb-6 px-6"
+  >
+    Parents & students love Varsity Tutors.
+  </div>
+  <vt-grid-layout>
+    <div
+      class="col-span-4 md:col-span-8 xl:col-span-4"
+    >
+      <div
+        class="mb-1"
+      >
+        <div
+          class="flex"
+        >
+          <span>
+            <vt-star
+              classname="fill-yellow-500"
+            />
+          </span>
+          <span>
+            <vt-star
+              classname="fill-yellow-500"
+            />
+          </span>
+          <span>
+            <vt-star
+              classname="fill-yellow-500"
+            />
+          </span>
+          <span>
+            <vt-star
+              classname="fill-yellow-500"
+            />
+          </span>
+          <span>
+            <vt-star
+              classname="fill-gray-300"
+            />
+          </span>
+        </div>
+      </div>
+      <div
+        class="review__reviewer"
+      >
+        <p
+          class="text-lg mb-1"
+        >
+          VT
+        </p>
+        <p
+          class="text-base mb-1 text-gray-500"
+        >
+          St. Louis
+        </p>
+      </div>
+      <p
+        class="text-base"
+      >
+        content
+      </p>
+    </div>
+  </vt-grid-layout>
+</div>
+`;

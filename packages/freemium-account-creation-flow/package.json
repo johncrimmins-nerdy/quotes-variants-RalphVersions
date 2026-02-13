@@ -1,0 +1,23 @@
+{
+  "name": "@nrdy-marketing-engine/freemium-account-creation-flow",
+  "version": "0.1.0",
+  "description": "Package containing the freemium account creation flow / steps.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@blueshift-ui/core": "0.34",
+    "@blueshift-ui/inputs": "0.34",
+    "@nrdy-marketing-engine/error-handling": "file:../error-handling",
+    "@nrdy-marketing-engine/forms": "file:../forms"
+  }
+}

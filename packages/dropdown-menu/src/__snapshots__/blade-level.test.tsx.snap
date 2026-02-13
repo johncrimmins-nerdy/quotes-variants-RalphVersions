@@ -1,0 +1,231 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BladeLevel Component does not reposition if client bounding rectangle is null 1`] = `
+<div>
+  <ul
+    class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+  >
+    <li>
+      <button
+        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left text-link"
+      >
+        Overview
+      </button>
+      <div
+        class="absolute left-full transition-all scale-y-100 opacity-100 origin-top"
+        style="z-index: 20;"
+      >
+        <ul
+          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+        >
+          <li>
+            <a
+              class="blade-item"
+              href="/how-we-help"
+            >
+              1-on-1 Private Tutoring
+            </a>
+          </li>
+          <li>
+            <a
+              class="blade-item"
+              href="/online-tutoring"
+            >
+              Online Tutoring
+            </a>
+          </li>
+          <li>
+            <a
+              class="blade-item"
+              href="/instant-tutoring"
+            >
+              Instant Tutoring
+            </a>
+          </li>
+          <li>
+            <a
+              class="blade-item"
+              href="/tutoring-prices-rates-cost"
+            >
+              1-on-1 Pricing Info
+            </a>
+          </li>
+        </ul>
+      </div>
+    </li>
+  </ul>
+</div>
+`;
+
+exports[`BladeLevel Component renders 1`] = `
+<div>
+  <ul
+    class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+  >
+    <li>
+      <button
+        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+      >
+        Overview
+      </button>
+      <div
+        class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+        style="z-index: 20;"
+      >
+        <ul
+          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+        >
+          <li>
+            <a
+              class="blade-item"
+              href="/how-we-help"
+            >
+              1-on-1 Private Tutoring
+            </a>
+          </li>
+          <li>
+            <a
+              class="blade-item"
+              href="/online-tutoring"
+            >
+              Online Tutoring
+            </a>
+          </li>
+          <li>
+            <a
+              class="blade-item"
+              href="/instant-tutoring"
+            >
+              Instant Tutoring
+            </a>
+          </li>
+          <li>
+            <a
+              class="blade-item"
+              href="/tutoring-prices-rates-cost"
+            >
+              1-on-1 Pricing Info
+            </a>
+          </li>
+        </ul>
+      </div>
+    </li>
+  </ul>
+</div>
+`;
+
+exports[`BladeLevel Component renders when the blade item is clicked 1`] = `
+<div>
+  <ul
+    class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+  >
+    <li>
+      <button
+        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left text-link"
+      >
+        Overview
+      </button>
+      <div
+        class="absolute left-full transition-all scale-y-100 opacity-100 origin-top"
+        style="z-index: 20;"
+      >
+        <ul
+          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+          style="margin-top: -44px;"
+        >
+          <li>
+            <a
+              class="blade-item"
+              href="/how-we-help"
+            >
+              1-on-1 Private Tutoring
+            </a>
+          </li>
+          <li>
+            <a
+              class="blade-item"
+              href="/online-tutoring"
+            >
+              Online Tutoring
+            </a>
+          </li>
+          <li>
+            <a
+              class="blade-item"
+              href="/instant-tutoring"
+            >
+              Instant Tutoring
+            </a>
+          </li>
+          <li>
+            <a
+              class="blade-item"
+              href="/tutoring-prices-rates-cost"
+            >
+              1-on-1 Pricing Info
+            </a>
+          </li>
+        </ul>
+      </div>
+    </li>
+  </ul>
+</div>
+`;
+
+exports[`BladeLevel Component repositions blade level when off screen 1`] = `
+<div>
+  <ul
+    class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+  >
+    <li>
+      <button
+        class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left text-link"
+      >
+        Overview
+      </button>
+      <div
+        class="absolute left-full transition-all scale-y-100 opacity-100 origin-top"
+        style="z-index: 20;"
+      >
+        <ul
+          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+          style="margin-left: -28px; border-width: 1px; border-style: solid; margin-top: -58px;"
+        >
+          <li>
+            <a
+              class="blade-item"
+              href="/how-we-help"
+            >
+              1-on-1 Private Tutoring
+            </a>
+          </li>
+          <li>
+            <a
+              class="blade-item"
+              href="/online-tutoring"
+            >
+              Online Tutoring
+            </a>
+          </li>
+          <li>
+            <a
+              class="blade-item"
+              href="/instant-tutoring"
+            >
+              Instant Tutoring
+            </a>
+          </li>
+          <li>
+            <a
+              class="blade-item"
+              href="/tutoring-prices-rates-cost"
+            >
+              1-on-1 Pricing Info
+            </a>
+          </li>
+        </ul>
+      </div>
+    </li>
+  </ul>
+</div>
+`;

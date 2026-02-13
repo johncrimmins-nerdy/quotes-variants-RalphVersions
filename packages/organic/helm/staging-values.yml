@@ -1,0 +1,20 @@
+ingress:
+  hosts:
+    - host: nrdy-marketing-engine-st.internal-varsitytutors.com
+      paths:
+        - path: /
+          pathType: ImplementationSpecific
+
+environment: st
+
+image:
+  repository: 767398059836.dkr.ecr.us-west-2.amazonaws.com/github/varsitytutors/nrdy-marketing-engine-st
+
+serviceAccount:
+  name: nrdy-marketing-engine-st
+  create: false
+
+hostname: vtstaging.com
+
+newrelic:
+  appName: nrdy-marketing-engine st

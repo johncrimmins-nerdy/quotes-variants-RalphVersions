@@ -1,0 +1,26 @@
+{
+  "css.validate": false,
+  "eslint.validate": ["javascript"],
+  "stylelint.enable": true,
+  "scss.validate": false,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.organizeImports": "explicit",
+    "source.sortLinesAscending": "explicit"
+  },
+  "files.associations": {
+    "*.env.*": "env"
+  },
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.formatOnSave": true,
+  "[dockerfile]": {
+    "editor.defaultFormatter": "foxundermoon.shell-format"
+  },
+  "sonarlint.connectedMode.project": {
+    "connectionId": "https-sonarqube-nerdy-core-com-",
+    "projectKey": "nrdy-marketing-engine"
+  }
+}

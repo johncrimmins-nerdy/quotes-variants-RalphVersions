@@ -1,0 +1,20 @@
+{
+  "name": "@nrdy-marketing-engine/search",
+  "version": "0.1.0",
+  "description": "Search components for nrdy-marketing-engine",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "prop-types": "15.8.1"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

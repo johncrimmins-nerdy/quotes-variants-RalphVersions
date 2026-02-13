@@ -1,0 +1,66 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ReviewCard renders a review card 1`] = `
+<div>
+  <div
+    class="w-[328px]"
+  >
+    <div
+      class="bg-background text-text transition-colors flex flex-1 flex-col shadow-lg p-6 rounded-2xl"
+      style="--background-color: #fff; --text-color: #000;"
+    >
+      <div
+        class="flex space-x-2 flex-row"
+      >
+        <div
+          class="flex w-[128px] space-x-0.5 flex-row"
+        >
+          <svg
+            aria-label="star"
+          />
+          <svg
+            aria-label="star"
+          />
+          <svg
+            aria-label="star"
+          />
+          <svg
+            aria-label="star"
+          />
+        </div>
+        <div
+          class="flex items-center "
+        >
+          <div
+            class="mr-2"
+          >
+            <svg
+              aria-label="Certified"
+            />
+          </div>
+          <div
+            class="text-sm"
+          >
+            Verified
+          </div>
+        </div>
+      </div>
+      <div
+        class="mb-4 mt-7 text-xl/8 font-bold"
+      >
+        Thanks to Ms. Jaime
+      </div>
+      <div
+        class="text-sm"
+      >
+        My daughter is in 5th grade and she loved her tutor Ms. Jaime. She was enjoying doing her homework
+      </div>
+      <div
+        class="mt-5 text-sm/8 font-semibold"
+      >
+        John Doe
+      </div>
+    </div>
+  </div>
+</div>
+`;

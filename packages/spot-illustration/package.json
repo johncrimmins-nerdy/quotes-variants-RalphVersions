@@ -1,0 +1,20 @@
+{
+  "name": "@nrdy-marketing-engine/spot-illustration",
+  "version": "0.1.0",
+  "description": "A Spot Illustration component is one that displays an svg next to some text. It's usually rendered within a Grid Container",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@nrdy-marketing-engine/components": "file:../components"
+  }
+}

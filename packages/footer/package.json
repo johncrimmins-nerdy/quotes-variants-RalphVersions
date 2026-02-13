@@ -1,0 +1,22 @@
+{
+  "name": "@nrdy-marketing-engine/footer",
+  "version": "0.1.0",
+  "description": "Footer components for nrdy-marketing-engine",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/lazy": "file:../lazy",
+    "@nrdy-marketing-engine/use-media-query": "file:../use-media-query",
+    "tailwind-merge": "^1.9.1"
+  }
+}

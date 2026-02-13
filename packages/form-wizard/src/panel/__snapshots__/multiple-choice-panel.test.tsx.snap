@@ -1,0 +1,169 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MultipleChoicePanel with checkboxes renders checkmark options 1`] = `
+<div>
+  <div
+    class="multiple-choice-panel_layout__nkh0n4"
+  >
+    <div
+      class="prose max-w-none prose-base prose-strong:text-xl sm:prose-strong:text-2xl sm:prose-lg  multiple-choice-panel_heading__nkh0n6"
+    >
+      <h1>
+        Who needs help?
+      </h1>
+      <p>
+        Tell us
+      </p>
+    </div>
+    <div
+      class="multiple-choice-panel_optionsContainer__nkh0n1"
+    >
+      <div
+        class="md:min-w-[300px]"
+      >
+        <label>
+          <button
+            class="flex items-center hover:text-link"
+          >
+            <span
+              class="mr-2 w-5 h-5 border-2 border-primary rounded-sm transition-all bg-white"
+            />
+            <span
+              class="text-xl mt-[1px] "
+            >
+              I do
+            </span>
+          </button>
+        </label>
+        <label>
+          <button
+            class="flex items-center hover:text-link"
+          >
+            <span
+              class="mr-2 w-5 h-5 border-2 border-primary rounded-sm transition-all bg-white"
+            />
+            <span
+              class="text-xl mt-[1px] "
+            >
+              You do
+            </span>
+          </button>
+        </label>
+        <label>
+          <button
+            class="flex items-center hover:text-link"
+          >
+            <span
+              class="mr-2 w-5 h-5 border-2 border-primary rounded-sm transition-all bg-white"
+            />
+            <span
+              class="text-xl mt-[1px] "
+            >
+              Kid does
+            </span>
+          </button>
+        </label>
+      </div>
+    </div>
+    <div
+      class="mt-6 md:flex"
+    >
+      <button
+        class=""
+      >
+        <span
+          class="opacity-100 panel-button_button__vflqqn0"
+        >
+          Continue
+        </span>
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`MultipleChoicePanel without checkboxes renders single choice options 1`] = `
+<div>
+  <div
+    class="multiple-choice-panel_layout__nkh0n4"
+  >
+    <div
+      class="prose max-w-none prose-base prose-strong:text-xl sm:prose-strong:text-2xl sm:prose-lg  multiple-choice-panel_heading__nkh0n6"
+    >
+      <h1>
+        Who needs help?
+      </h1>
+      <p>
+        Tell us
+      </p>
+    </div>
+    <div
+      class="multiple-choice-panel_optionsContainer__nkh0n1"
+    >
+      <div
+        class="multiple-choice-panel_choiceContainer__nkh0n2"
+      >
+        <label
+          class="panel-button_fullWidth__vflqqn1"
+        >
+          <button
+            class="multiple-choice-panel_button__nkh0n0 panel-button_fullWidth__vflqqn1"
+          >
+            <span
+              class="opacity-100 panel-button_button__vflqqn0"
+            >
+              I do
+            </span>
+          </button>
+        </label>
+        <svg
+          aria-label="Check Circle Icon"
+          class="checkmark_icon__9b20dw0"
+        />
+      </div>
+      <div
+        class="multiple-choice-panel_choiceContainer__nkh0n2"
+      >
+        <label
+          class="panel-button_fullWidth__vflqqn1"
+        >
+          <button
+            class="multiple-choice-panel_button__nkh0n0 panel-button_fullWidth__vflqqn1"
+          >
+            <span
+              class="opacity-100 panel-button_button__vflqqn0"
+            >
+              You do
+            </span>
+          </button>
+        </label>
+        <svg
+          aria-label="Check Circle Icon"
+          class="checkmark_icon__9b20dw0"
+        />
+      </div>
+      <div
+        class="multiple-choice-panel_choiceContainer__nkh0n2"
+      >
+        <label
+          class="panel-button_fullWidth__vflqqn1"
+        >
+          <button
+            class="multiple-choice-panel_button__nkh0n0 panel-button_fullWidth__vflqqn1"
+          >
+            <span
+              class="opacity-100 panel-button_button__vflqqn0"
+            >
+              Kid does
+            </span>
+          </button>
+        </label>
+        <svg
+          aria-label="Check Circle Icon"
+          class="checkmark_icon__9b20dw0"
+        />
+      </div>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CheckboxInput renders checkbox 1`] = `
+<div>
+  <div
+    class="flex items-center mt-7"
+  >
+    <label
+      class="flex items-center"
+      for="checkbox_input_testCheckbox"
+    >
+      <input
+        class="form-checkbox h-5 w-5 text-gray-600 mr-2"
+        id="checkbox_input_testCheckbox"
+        name="testCheckbox"
+        role="checkbox"
+        type="checkbox"
+      />
+      Test Checkbox
+    </label>
+  </div>
+</div>
+`;

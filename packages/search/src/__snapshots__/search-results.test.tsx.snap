@@ -1,0 +1,59 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SearchResults renders nothing when results is EMPTY 1`] = `null`;
+
+exports[`SearchResults renders with error message when results is ERROR 1`] = `
+<div>
+  <div
+    class="italic p-3 text-sm text-red-600"
+  >
+    Error fetching results
+  </div>
+</div>
+`;
+
+exports[`SearchResults renders with result text when is not EMPTY and type is not header and href present 1`] = `
+<div>
+  <a
+    class="px-3 py-2 block text-sm hover:text-link"
+    href="/results"
+  >
+    text
+  </a>
+</div>
+`;
+
+exports[`SearchResults renders with result text when results is not EMPTY and type is header 1`] = `
+<div>
+  <div
+    class="uppercase px-3 pb-2 pt-6 text-gray-400 text-sm"
+  >
+    text
+  </div>
+</div>
+`;
+
+exports[`SearchResults renders with result text when when results is not EMPTY and type is not header and href not present 1`] = `
+<div>
+  <a
+    class="px-3 py-2 block text-sm hover:text-link"
+    href="/results"
+  >
+    text
+  </a>
+</div>
+`;
+
+exports[`SearchResults renders with searching message when results is FETCHING 1`] = `
+<div>
+  <div
+    class="italic p-3 text-sm"
+  >
+    <span
+      class="loading-dot inline-block"
+    >
+      Searching...
+    </span>
+  </div>
+</div>
+`;

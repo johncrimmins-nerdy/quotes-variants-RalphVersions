@@ -1,0 +1,66 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Testimonial renders a Testimonial 1`] = `
+<div>
+  <div
+    class="container-md text-center"
+  >
+    <svg
+      class="m-auto mb-4"
+    />
+    <div
+      class="italic text-xl"
+    >
+      Such a great service
+    </div>
+    <div
+      class="mt-6"
+    >
+      — 
+      Happy
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Testimonial renders a Testimonial with image 1`] = `
+<div>
+  <div
+    class="container-md text-center"
+  >
+    <div
+      class="rounded-full m-auto mb-6"
+      style="overflow: hidden; position: relative; width: 100%; max-width: 80px;"
+    >
+      <img
+        alt=""
+        aria-hidden="true"
+        src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PC9zdmc+"
+        style="display: block; width: 100%;"
+      />
+      <picture>
+        <source
+          srcset="http://www.example.com/path/to/image?dpr=0.75 60w,http://www.example.com/path/to/image 80w,http://www.example.com/path/to/image?dpr=1.5 120w,http://www.example.com/path/to/image?dpr=2 160w,http://www.example.com/path/to/image?dpr=3 240w,http://www.example.com/path/to/image?dpr=4 320w"
+        />
+        <img
+          alt="Author profile picture"
+          src="http://www.example.com/path/to/image"
+          style="opacity: 1; transition: opacity 500ms; position: absolute; left: 0px; top: 0px; width: 100%; height: 100%; max-width: none; max-height: none;"
+        />
+      </picture>
+      <noscript />
+    </div>
+    <div
+      class="italic text-xl"
+    >
+      Such a great service
+    </div>
+    <div
+      class="mt-6"
+    >
+      — 
+      Happy
+    </div>
+  </div>
+</div>
+`;

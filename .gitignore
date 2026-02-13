@@ -1,0 +1,36 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+node_modules
+.pnp
+.pnp.js
+
+# testing
+coverage
+tsconfig.tsbuildinfo
+playwright-report
+trace.zip
+
+# next.js
+.next
+out
+
+# production
+/build
+storybook-static
+
+# misc
+.DS_Store
+ltex.*
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.swc
+
+# local env files
+.env.development.local
+.env.test.local
+.env.production.local
+newrelic_agent.log

@@ -1,0 +1,41 @@
+{
+  "name": "@nrdy-marketing-engine/nsp-component",
+  "version": "0.1.0",
+  "description": "A component that allows to dynamically add other components.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/accordion": "file:../accordion",
+    "@nrdy-marketing-engine/big-data": "file:../big-data",
+    "@nrdy-marketing-engine/card-view": "file:../card-view",
+    "@nrdy-marketing-engine/components": "file:../components",
+    "@nrdy-marketing-engine/error-handling": "file:../error-handling",
+    "@nrdy-marketing-engine/eventing": "file:../eventing",
+    "@nrdy-marketing-engine/image-card": "file:../image-card",
+    "@nrdy-marketing-engine/grid-container": "file:../grid-container",
+    "@nrdy-marketing-engine/html-container": "file:../html-container",
+    "@nrdy-marketing-engine/not-implemented": "file:../not-implemented",
+    "@nrdy-marketing-engine/nsp": "file:../nsp",
+    "@nrdy-marketing-engine/price-card": "file:../price-card",
+    "@nrdy-marketing-engine/spinner": "file:../spinner",
+    "@nrdy-marketing-engine/spot-illustration": "file:../spot-illustration",
+    "@nrdy-marketing-engine/structured-text": "file:../structured-text",
+    "@nrdy-marketing-engine/scheduler": "file:../scheduler",
+    "@nrdy-marketing-engine/testimonial": "file:../testimonial",
+    "@nrdy-marketing-engine/theming": "file:../theming",
+    "@nrdy-marketing-engine/trust-pilot": "file:../trust-pilot"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@nrdy-marketing-engine/mock-env": "file:../mock-env"
+  }
+}

@@ -1,0 +1,85 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`AccountNavItem should render navbars with child items 1`] = `
+<div>
+  <div
+    class="relative"
+  >
+    <div>
+      <a
+        class="text-sm whitespace-nowrap hover:text-link dark:hover:text-white dark:hover:underline dark:text-base"
+        href="/account/client"
+      >
+        <span
+          class="block dropdown-arrow"
+        >
+          Account
+        </span>
+      </a>
+      <div
+        class="absolute top-full mt-2 items-baseline transition-all z-10 scale-x-100 origin-top opacity-0 invisible scale-y-50"
+      >
+        <ul
+          class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+        >
+          <li>
+            <a
+              class="blade-item"
+              href="/account/client"
+            >
+              Your Account
+            </a>
+          </li>
+          <li>
+            <a
+              class="blade-item"
+              href="/account/client/account"
+            >
+              Account Settings
+            </a>
+          </li>
+          <li>
+            <a
+              class="blade-item"
+              href="https://vtcrt.zendesk.com/hc/en-us"
+            >
+              Help Center
+            </a>
+          </li>
+          <li>
+            <a
+              class="blade-item"
+              href="/membership/promo"
+            >
+              Become a Member
+            </a>
+          </li>
+          <li>
+            <a
+              class="blade-item"
+              href="/logout"
+            >
+              Sign Out
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`AccountNavItem should render navbars with simple links 1`] = `
+<div>
+  <div>
+    <div>
+      <a
+        class="text-sm whitespace-nowrap hover:text-link dark:hover:text-white dark:hover:underline dark:text-base"
+        href="/login"
+      >
+        Sign In
+      </a>
+    </div>
+  </div>
+</div>
+`;

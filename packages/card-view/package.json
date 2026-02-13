@@ -1,0 +1,29 @@
+{
+  "name": "@nrdy-marketing-engine/card-view",
+  "version": "0.1.0",
+  "description": "Components that can render different kinds of cards as grids or carousels.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/components": "file:../components",
+    "@nrdy-marketing-engine/error-handling": "file:../error-handling",
+    "@nrdy-marketing-engine/nsp-component": "file:../nsp-component",
+    "swiper": "^11.0.5"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@nrdy-marketing-engine/create-id": "file:../create-id",
+    "@nrdy-marketing-engine/structured-text": "file:../structured-text",
+    "@nrdy-marketing-engine/theming": "file:../theming",
+    "@nrdy-marketing-engine/use-device-type": "file:../use-device-type"
+  }
+}

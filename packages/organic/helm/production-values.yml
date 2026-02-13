@@ -1,0 +1,35 @@
+ingress:
+  hosts:
+    - host: nrdy-marketing-engine-pr.internal-varsitytutors.com
+      paths:
+        - path: /
+          pathType: ImplementationSpecific
+
+environment: pr
+
+serviceAccount:
+  name: nrdy-marketing-engine-pr
+
+autoscaling:
+  enabled: true
+  minReplicas: 4
+  maxReplicas: 10
+
+resources:
+  limits:
+    cpu: 2
+    memory: 4Gi
+  requests:
+    cpu: 500m
+    memory: 1Gi
+
+hostname: varsitytutors.com
+
+image:
+  repository: 767398059836.dkr.ecr.us-west-2.amazonaws.com/github/varsitytutors/nrdy-marketing-engine
+
+newrelic:
+  appName: nrdy-marketing-engine pr
+
+assets:
+  domain: https://assets2.varsitytutors.com/nrdy-marketing-engine

@@ -1,0 +1,23 @@
+{
+  "name": "@nrdy-marketing-engine/error-handling",
+  "version": "0.1.0",
+  "description": "Handles all error logging and handling (client and server side) for NME.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "dependencies": {
+    "newrelic": "^11.15.0"
+  },
+  "devDependencies": {
+    "@nrdy-marketing-engine/mock-env": "../mock-env"
+  }
+}

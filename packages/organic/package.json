@@ -1,0 +1,49 @@
+{
+  "name": "@nrdy-marketing-engine/organic",
+  "version": "0.1.0",
+  "description": "Organic server for nrdy-marketing-engine",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "build": "NODE_OPTIONS='-r @newrelic/next --enable-source-maps' next build",
+    "dev": "NODE_OPTIONS='-r @newrelic/next --enable-source-maps' next dev",
+    "local": "next dev -p 80",
+    "start": "NODE_OPTIONS='-r @newrelic/next --enable-source-maps' next start",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@blueshift-ui/navigation": "0.39.1",
+    "@nrdy-marketing-engine/accordion": "file:../accordion",
+    "@nrdy-marketing-engine/cart": "file:../cart",
+    "@nrdy-marketing-engine/components": "file:../components",
+    "@nrdy-marketing-engine/dev": "file:../dev",
+    "@nrdy-marketing-engine/footer": "file:../footer",
+    "@nrdy-marketing-engine/future-quote": "file:../future-quote",
+    "@nrdy-marketing-engine/head": "file:../head",
+    "@nrdy-marketing-engine/hotmath": "file:../hotmath",
+    "@nrdy-marketing-engine/lazy": "file:../lazy",
+    "@nrdy-marketing-engine/navbar": "file:../navbar",
+    "@nrdy-marketing-engine/nsp": "file:../nsp",
+    "@nrdy-marketing-engine/nsp-component": "file:../nsp-component",
+    "@nrdy-marketing-engine/routing": "file:../routing",
+    "@nrdy-marketing-engine/structured-text": "file:../structured-text",
+    "@nrdy-marketing-engine/theming": "file:../theming",
+    "@nrdy-marketing-engine/use-media-query": "file:../use-media-query",
+    "@vanilla-extract/css": "^1.14.0",
+    "cookie": "^0.6.0",
+    "crypto": "^1.0.1",
+    "date-fns": "2.28.0",
+    "feed": "4.2.2",
+    "react-datocms": "^5.0.3",
+    "react-player": "2.15.1",
+    "universal-cookie": "4.0.4"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.4",
+    "playwright": "^1.43.1"
+  }
+}

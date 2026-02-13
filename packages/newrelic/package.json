@@ -1,0 +1,17 @@
+{
+  "name": "@nrdy-marketing-engine/newrelic",
+  "version": "0.1.0",
+  "description": "Adds newrelic capability to a page",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

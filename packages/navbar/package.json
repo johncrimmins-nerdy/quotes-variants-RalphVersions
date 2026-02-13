@@ -1,0 +1,26 @@
+{
+  "name": "@nrdy-marketing-engine/navbar",
+  "version": "0.1.0",
+  "description": "Navbar component for nrdy-marketing-engine",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "dependencies": {
+    "@blueshift-ui/core": "0.34.0",
+    "@nrdy-marketing-engine/components": "../components",
+    "@nrdy-marketing-engine/dev": "../dev",
+    "@nrdy-marketing-engine/dropdown-menu": "../dropdown-menu",
+    "@nrdy-marketing-engine/use-media-query": "file:../use-media-query",
+    "tailwind-merge": "1.9.1",
+    "use-onclickoutside": "^0.4.1"
+  }
+}

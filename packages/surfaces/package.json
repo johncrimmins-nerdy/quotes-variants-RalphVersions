@@ -1,0 +1,17 @@
+{
+  "name": "@nrdy-marketing-engine/surfaces",
+  "version": "0.1.0",
+  "description": "package that contains surface components (containers), documentation for usages of this package, and the testing suite to ensure it works as intended.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

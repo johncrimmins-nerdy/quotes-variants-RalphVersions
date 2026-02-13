@@ -1,0 +1,43 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Breadcrumbs /> matches snapshot 1`] = `
+<div>
+  <div
+    class="w-full flex w-full flex"
+  >
+    <div>
+      <a
+        class="hover:underline"
+        href="/"
+      >
+        Home
+      </a>
+      <span
+        class="px-2"
+      >
+        &gt;
+      </span>
+    </div>
+    <div>
+      <a
+        class="hover:underline"
+        href="/math-tutors"
+      >
+        Math
+      </a>
+      <span
+        class="px-2"
+      >
+        &gt;
+      </span>
+    </div>
+    <div>
+      <a
+        class="font-bold"
+      >
+        Cairo Math Tutors
+      </a>
+    </div>
+  </div>
+</div>
+`;

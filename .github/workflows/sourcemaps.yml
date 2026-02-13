@@ -1,0 +1,38 @@
+name: Upload Sourcemaps
+
+on:
+  release:
+    types:
+      - published
+  workflow_dispatch:
+    inputs:
+      sha:
+        type: string
+
+jobs:
+  upload-sourcemaps:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure AWS Credentials For production
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::057727971160:role/nerdy-deployment-role
+          aws-region: us-west-2
+          unset-current-credentials: true
+      - name: Login to Amazon ECR
+        id: login-ecr
+        uses: aws-actions/amazon-ecr-login@v2
+        with:
+          registries: '767398059836'
+      - run: |
+          CONTAINER=$(docker create 767398059836.dkr.ecr.us-west-2.amazonaws.com/github/varsitytutors/nrdy-marketing-engine:${{inputs.sha || github.sha}})
+          docker cp ${CONTAINER}:/app/packages/organic/.next/static ./
+      - run: ./bin/upload-sourcemaps.sh
+        env:
+          ENVIRONMENT: pr
+          NEW_RELIC_API_KEY: ${{ secrets.NEW_RELIC_API_KEY }}
+          NEW_RELIC_APP_ID: 1103214352

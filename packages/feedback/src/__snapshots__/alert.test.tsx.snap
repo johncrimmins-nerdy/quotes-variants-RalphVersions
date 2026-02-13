@@ -1,0 +1,21 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Alert renders the alert 1`] = `
+<div>
+  <div
+    class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 MuiAlert-root MuiAlert-standardSuccess MuiAlert-standard css-fu76gc-MuiPaper-root-MuiAlert-root"
+    role="alert"
+  >
+    <div
+      class="MuiAlert-icon css-1ytlwq5-MuiAlert-icon"
+    >
+      <svg />
+    </div>
+    <div
+      class="MuiAlert-message css-1pxa9xg-MuiAlert-message"
+    >
+      Custom alert
+    </div>
+  </div>
+</div>
+`;

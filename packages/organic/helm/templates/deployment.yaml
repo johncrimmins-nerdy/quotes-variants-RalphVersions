@@ -1,0 +1,78 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "nrdy-marketing-engine.fullname" . }}
+  labels:
+    {{- include "nrdy-marketing-engine.labels" . | nindent 4 }}
+spec:
+  {{- if not .Values.autoscaling.enabled }}
+  replicas: {{ .Values.replicaCount }}
+  {{- end }}
+  selector:
+    matchLabels:
+      {{- include "nrdy-marketing-engine.selectorLabels" . | nindent 6 }}
+  template:
+    metadata:
+      {{- with .Values.podAnnotations }}
+      annotations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      labels:
+        {{- include "nrdy-marketing-engine.selectorLabels" . | nindent 8 }}
+    spec:
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      serviceAccountName: {{ include "nrdy-marketing-engine.serviceAccountName" . }}
+      securityContext:
+        {{- toYaml .Values.podSecurityContext | nindent 8 }}
+      containers:
+        - name: {{ .Chart.Name }}
+          securityContext:
+            {{- toYaml .Values.securityContext | nindent 12 }}
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag | default .Chart.AppVersion }}"
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          ports:
+            - name: http
+              containerPort: 3000
+              protocol: TCP
+          livenessProbe:
+            timeoutSeconds: 5
+            httpGet:
+              path: /liveness
+              port: http
+          readinessProbe:
+            timeoutSeconds: 5
+            httpGet:
+              path: /liveness
+              port: http
+          resources:
+            {{- toYaml .Values.resources | nindent 12 }}
+          env:
+            # Environment variables here are important for the NextJS server at run-time
+            # Any variables that are necessary at build-time should also go in the .env files
+            - name: ENVIRONMENT
+              value: "{{ .Values.environment }}"
+            - name: AWS_REGION
+              value: us-west-2
+            - name: EC2_REGION
+              value: us-west-2
+            - name: NEW_RELIC_LICENSE_KEY
+              value: "{{ .Values.newrelic.licenseKey }}"
+            - name: NEW_RELIC_APP_NAME
+              value: "{{ .Values.newrelic.appName }}"
+            - name: NEXT_PUBLIC_ASSETS_DOMAIN
+              value: "{{ .Values.assets.domain }}"
+      {{- with .Values.nodeSelector }}
+      nodeSelector:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.affinity }}
+      affinity:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.tolerations }}
+      tolerations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}

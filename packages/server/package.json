@@ -1,0 +1,44 @@
+{
+  "name": "@nrdy-marketing-engine/server",
+  "version": "0.1.0",
+  "description": "Basic server for nrdy-marketing-engine",
+  "license": "UNLICENSED",
+  "private": true,
+  "exports": {
+    ".": "./index.ts",
+    "./src/*": "./src/*.{ts,tsx}",
+    "./newrelic.js": "./newrelic.js"
+  },
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "local": "next dev -p 80",
+    "start": "node -r newrelic node_modules/.bin/next start",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@newrelic/next": "^0.9.0",
+    "@nrdy-marketing-engine/api-fetch": "file:../api-fetch",
+    "@nrdy-marketing-engine/call-now-banner": "file:../call-now-banner",
+    "@nrdy-marketing-engine/dev": "file:../dev",
+    "@nrdy-marketing-engine/https-fetch": "file:../https-fetch",
+    "@nrdy-marketing-engine/footer": "file:../footer",
+    "@nrdy-marketing-engine/navbar": "file:../navbar",
+    "@nrdy-marketing-engine/newrelic": "file:../newrelic",
+    "@svgr/webpack": "^6.5.1",
+    "@tailwindcss/typography": "0.5.15",
+    "autoprefixer": "10.4.20",
+    "cookie": "0.6.0",
+    "js-yaml-loader": "^1.2.2",
+    "next": "14.2.25",
+    "raw-loader": "4.0.2",
+    "universal-cookie": "4.0.4"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.43.1"
+  }
+}

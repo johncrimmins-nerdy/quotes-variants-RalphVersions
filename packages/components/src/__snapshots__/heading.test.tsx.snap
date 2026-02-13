@@ -1,0 +1,34 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Heading Component should appropriate levels 1`] = `
+<h2>
+  <div>
+    Test
+  </div>
+</h2>
+`;
+
+exports[`Heading Component should render when children is a string and does not include the character ^ 1`] = `
+<h3>
+  Test
+</h3>
+`;
+
+exports[`Heading Component should render when children is a string and includes the character ^ 1`] = `
+<h3>
+  <span
+    class="heading_eyebrow__1gd2yg30"
+  >
+    Test
+  </span>
+  Heading
+</h3>
+`;
+
+exports[`Heading Component should render when children is not a String 1`] = `
+<h3>
+  <div>
+    Test
+  </div>
+</h3>
+`;

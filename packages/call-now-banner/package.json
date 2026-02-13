@@ -1,0 +1,22 @@
+{
+  "name": "@nrdy-marketing-engine/call-now-banner",
+  "version": "0.1.0",
+  "description": "A banner that contains the proper phone number for users to contact customer service. Typically places right under the nav.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@nrdy-marketing-engine/phone": "file:../phone-number",
+    "@nrdy-marketing-engine/use-fixed-navbar": "file:../use-fixed-navbar",
+    "@nrdy-marketing-engine/use-show-first-lead-form": "file:../use-show-first-lead-form"
+  }
+}

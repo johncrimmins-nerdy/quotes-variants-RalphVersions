@@ -1,0 +1,49 @@
+name: Production Deployment
+
+on:
+  release:
+    types:
+      - published
+  workflow_dispatch:
+
+jobs:
+  validate:
+    name: Validate staging release
+    runs-on: ubuntu-latest
+    environment: production
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check if eligible for release
+        env:
+          GH_TOKEN: ${{ secrets.VT_GITHUB_TOKEN }}
+        run: .github/workflows/check-if-staging-is-green.sh
+
+  deploy:
+    uses: varsitytutors/vt-workflows/.github/workflows/deploy.yaml@v6
+    name: Deploy to k8s
+    needs: validate
+    with:
+      namespace: mex-pr
+      releaseName: nrdy-marketing-engine
+      tag: ${{ github.sha }}
+      overrideFile: packages/organic/helm/production-values.yml
+      helmChart: packages/organic/helm
+    secrets:
+      k8s-url: ${{ secrets.NRDY_K8S_PR_V2_ENDPOINT }}
+      k8s-secret: ${{ secrets.NRDY_K8S_PR_V2_TOKEN }}
+
+  notify-newrelic:
+    name: New Relic Notify Production Deployment
+    runs-on: ubuntu-24.04
+    needs: deploy
+    steps:
+      - name: Create New Relic deployment marker
+        uses: newrelic/deployment-marker-action@v1
+        with:
+          apiKey: ${{ secrets.NEW_RELIC_API_KEY }}
+          accountId: ${{ secrets.NEW_RELIC_ACCOUNT_ID }}
+          applicationId: 1001009325
+          revision: "${{ github.ref_name }}-(${{github.sha}})"

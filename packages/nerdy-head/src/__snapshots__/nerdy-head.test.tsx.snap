@@ -1,0 +1,186 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`NerdyHead Component for prod should render robots meta data when indexable is false 1`] = `
+<div>
+  <vt-head>
+    <title>
+      Privacy Policy
+    </title>
+    <meta
+      content="Privacy Policy for Varsity Tutors, yada yada"
+      name="description"
+    />
+  </vt-head>
+  <vt-head>
+    <link
+      href="https://www.example.com/privacy-policy"
+      rel="canonical"
+    />
+    <link
+      href="https://www.example.com/privacy-policy"
+      rel="url"
+    />
+  </vt-head>
+  <vt-head>
+    <meta
+      content="Privacy Policy"
+      property="og:title"
+    />
+    <meta
+      content="Privacy Policy for Varsity Tutors, yada yada"
+      property="og:description"
+    />
+    <meta
+      content="Website"
+      property="og:type"
+    />
+    <meta
+      content="https://www.example.com/privacy-policy"
+      property="og:url"
+    />
+    <meta
+      content="https://assets2.varsitytutors.com/vt-ecom/images/vt/small_group_class-1x.b43d6386.jpg"
+      property="og:image"
+    />
+  </vt-head>
+  <vt-head>
+    <meta
+      content="noindex, nofollow"
+      name="robots"
+    />
+  </vt-head>
+  <vt-head>
+    <meta
+      content="en"
+      name="language"
+    />
+    <meta
+      content="privacy-policy"
+      name="nsp-slug"
+    />
+  </vt-head>
+</div>
+`;
+
+exports[`NerdyHead Component for prod should skip robots meta data when indexable is true 1`] = `
+<div>
+  <vt-head>
+    <title>
+      Privacy Policy
+    </title>
+    <meta
+      content="Privacy Policy for Varsity Tutors, yada yada"
+      name="description"
+    />
+  </vt-head>
+  <vt-head>
+    <link
+      href="https://www.example.com/privacy-policy"
+      rel="canonical"
+    />
+    <link
+      href="https://www.example.com/privacy-policy"
+      rel="url"
+    />
+  </vt-head>
+  <vt-head>
+    <meta
+      content="Privacy Policy"
+      property="og:title"
+    />
+    <meta
+      content="Privacy Policy for Varsity Tutors, yada yada"
+      property="og:description"
+    />
+    <meta
+      content="Website"
+      property="og:type"
+    />
+    <meta
+      content="https://www.example.com/privacy-policy"
+      property="og:url"
+    />
+    <meta
+      content="https://assets2.varsitytutors.com/vt-ecom/images/vt/small_group_class-1x.b43d6386.jpg"
+      property="og:image"
+    />
+  </vt-head>
+  <vt-head />
+  <vt-head>
+    <meta
+      content="en"
+      name="language"
+    />
+    <meta
+      content="privacy-policy"
+      name="nsp-slug"
+    />
+  </vt-head>
+</div>
+`;
+
+exports[`NerdyHead Component should render with metadata 1`] = `
+<div>
+  <vt-head>
+    <title>
+      Privacy Policy
+    </title>
+    <meta
+      content="Privacy Policy for Varsity Tutors, yada yada"
+      name="description"
+    />
+  </vt-head>
+  <vt-head>
+    <link
+      href="https://www.example.com/privacy-policy"
+      rel="canonical"
+    />
+    <link
+      href="https://www.example.com/privacy-policy"
+      rel="url"
+    />
+  </vt-head>
+  <vt-head>
+    <meta
+      content="Privacy Policy"
+      property="og:title"
+    />
+    <meta
+      content="Privacy Policy for Varsity Tutors, yada yada"
+      property="og:description"
+    />
+    <meta
+      content="Website"
+      property="og:type"
+    />
+    <meta
+      content="https://www.example.com/privacy-policy"
+      property="og:url"
+    />
+    <meta
+      content="https://assets2.varsitytutors.com/vt-ecom/images/vt/small_group_class-1x.b43d6386.jpg"
+      property="og:image"
+    />
+  </vt-head>
+  <vt-head>
+    <meta
+      content="noindex, nofollow"
+      name="robots"
+    />
+    <meta
+      content="noindex, nofollow"
+      name="production-robots"
+    />
+  </vt-head>
+  <vt-head>
+    <meta
+      content="en"
+      name="language"
+    />
+    <meta
+      content="privacy-policy"
+      name="nsp-slug"
+    />
+  </vt-head>
+</div>
+`;

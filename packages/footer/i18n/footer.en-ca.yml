@@ -1,0 +1,77 @@
+en_ca:
+  seo_footer:
+    navigation:
+      subjects:
+        text: Top Subjects
+        items:
+          - text: Algebra Tutors
+            href: "/ca/algebra-tutors"
+          - text: Biology Tutors
+            href: "/ca/biology-tutors"
+          - text: Calculus  Tutors
+            href: "/ca/calculus-tutors"
+          - text: Chemistry Tutors
+            href: "/ca/chemistry-tutors"
+          - text: French Tutors
+            href: "/ca/french-tutors"
+          - text: French Immersion Tutors
+            href: "/ca/french-tutors"
+          - text: Geometry Tutors
+            href: "/ca/geometry-tutors"
+          - text: German Tutors
+            href: "/ca/german-tutors"
+          - text: GMAT Tutors
+            href: "/ca/gmat-tutors"
+          - text: Grammar Tutors
+            href: "/ca/grammar_and_mechanics-tutors"
+          - text: MCAT Tutors
+            href: "/ca/mcat-tutors"
+          - text: Math Tutors
+            href: "/ca/math-tutors"
+          - text: Physics Tutors
+            href: "/ca/physics-tutors"
+          - text: Reading Tutors
+            href: "/ca/reading-tutors"
+          - text: Spanish Tutors
+            href: "/ca/spanish-tutors"
+          - text: Statistics Tutors
+            href: "/ca/statistics-tutors"
+          - text: Test Prep Tutors
+            href: "/ca/test_prep-tutors"
+          - text: Writing Tutors
+            href: "/ca/writing-tutors"
+      locations:
+        text: Top Locations
+        items:
+          - text: Brampton Tutors
+            href: "/ca/tutoring-brampton"
+          - text: Calgary Tutors
+            href: "/ca/tutoring-calgary"
+          - text: Edmonton Tutors
+            href: "/ca/tutoring-edmonton"
+          - text: Halifax Tutors
+            href: "/ca/tutoring-halifax"
+          - text: Hamilton Tutors
+            href: "/ca/tutoring-hamilton"
+          - text: Mississauga Tutors
+            href: "/ca/tutoring-mississauga"
+          - text: Montreal Tutors
+            href: "/ca/tutoring-montreal"
+          - text: Oshawa Tutors
+            href: "/ca/tutoring-oshawa"
+          - text: Ottawa Tutors
+            href: "/ca/tutoring-ottawa"
+          - text: Quebec City Tutors
+            href: "/ca/tutoring-quebec_city"
+          - text: Toronto Tutors
+            href: "/ca/tutoring-toronto"
+          - text: Vancouver Tutors
+            href: "/ca/tutoring-vancouver"
+          - text: Victoria Tutors
+            href: "/ca/tutoring-victoria"
+          - text: Waterloo Tutors
+            href: "/ca/tutoring-waterloo"
+          - text: Windsor Tutors
+            href: "/ca/tutoring-windsor"
+          - text: Winnipeg Tutors
+            href: "/ca/tutoring-winnipeg"

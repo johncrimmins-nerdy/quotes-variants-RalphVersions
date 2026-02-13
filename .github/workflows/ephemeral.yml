@@ -1,0 +1,136 @@
+name: Ephemeral Deployment
+
+on:
+  workflow_dispatch:
+
+env:
+  VT_GITHUB_TOKEN: ${{ secrets.VT_GITHUB_TOKEN }}
+  ENVIRONMENT: st
+  REPO_DEV_PATH: 'artifactory.nerdy-core.com/docker-dev-local/'
+  VT_ARTIFACTORY_TOKEN: ${{ secrets.VT_ARTIFACTORY_TOKEN }}
+  GEMFURY_TOKEN: ${{ secrets.GEMFURY_TOKEN }}
+
+permissions:
+  id-token: write
+  contents: write
+  pull-requests: write
+  issues: read
+
+jobs:
+  get-ref:
+    name: "Determine branch to checkout out based on the comment"
+    runs-on: ubuntu-latest
+    outputs:
+      ref: ${{ steps.determine-branch-ref.outputs.ref }}
+    steps:
+    - name: Determine branch name to check out
+      id: determine-branch-ref
+      run: echo "ref=`echo ${{ steps.comment-branch.outputs.head_sha || github.head_ref || github.ref_name }}`" >> $GITHUB_OUTPUT
+
+  enable-ephemeral-support:
+    name: "Enable ephemeral environments support"
+    needs:
+      - get-ref
+    uses: varsitytutors/vt-workflows/.github/workflows/ephemeral_support.yml@ephemeral-beta
+    with:
+      k8s-namespace: mex-st
+    secrets:
+      k8s-url: ${{ secrets.NRDY_EKS_ST_ENDPOINT }}
+      k8s-secret: ${{ secrets.NRDY_EKS_ST_TOKEN }}
+
+
+  build-ephemeral:
+    needs:
+      - enable-ephemeral-support
+      - get-ref
+    name: Build staging
+    uses: varsitytutors/vt-workflows/.github/workflows/docker_build_publish.yaml@v4
+
+    with:
+      name: nrdy-marketing-engine-st
+      publish-to-artifactory: false
+      publish-to-ghcr: true
+      dockerfile: packages/organic/helm/Dockerfile
+      build-args: |
+        ENVIRONMENT=st
+    secrets:
+      VT_GITHUB_USER: ${{ secrets.VT_GITHUB_USER }}
+      VT_GITHUB_TOKEN: ${{ secrets.VT_GITHUB_TOKEN }}
+      ARTIFACTORY_ACCESS_TOKEN: ${{ secrets.VT_ARTIFACTORY_TOKEN }}
+      GEMFURY_TOKEN: ${{ secrets.GEMFURY_TOKEN }}
+
+  copy-assets:
+    name: Build assets
+    runs-on: ubuntu-latest
+    needs: build-ephemeral
+    environment: ephemeral
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure AWS Credentials For Staging
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::276760292304:role/nerdy-deployment-role
+          aws-region: us-west-2
+          unset-current-credentials: true
+
+      - name: Login to GitHub Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ secrets.VT_GITHUB_USER }}
+          password: ${{ secrets.VT_GITHUB_TOKEN }}
+
+      - run: |
+          tag="${{ needs.build-ephemeral.outputs.ghcr-image }}:${{ needs.build-ephemeral.outputs.ghcr-tag }}"
+          docker pull ${tag}
+          CONTAINER=$(docker create ${tag})
+          mkdir -p ./static/_next/static
+          docker cp ${CONTAINER}:/app/packages/organic/.next/static ./static/_next
+        id: compile-assets
+
+      - name: Copy assets to s3 st
+        run: aws s3 cp './static' 's3://vt-assets-st/nrdy-marketing-engine/' --recursive --cache-control public,max-age=31536000,immutable
+
+  deploy-ephemeral:
+    needs:
+      - build-ephemeral
+      - copy-assets
+      - enable-ephemeral-support
+    uses: varsitytutors/vt-workflows/.github/workflows/deploy.yaml@v6
+    name: Deploy to k8s
+    with:
+      releaseName: ${{needs.enable-ephemeral-support.outputs.pr-label }}
+      namespace: mex-st
+      tag: ${{ needs.build-ephemeral.outputs.ghcr-tag }}
+      overrideFile: ./packages/organic/helm/staging-values.yml
+      helmChart: ./packages/organic/helm
+      helmArgs: --set ingress.hosts[0].host=${{needs.enable-ephemeral-support.outputs.pr-label }}.prs.vtstaging.com --set replicaCount=1
+    secrets:
+      k8s-url: ${{ secrets.NRDY_K8S_ST_V2_ENDPOINT }}
+      k8s-secret: ${{ secrets.NRDY_K8S_ST_V2_TOKEN }}
+
+
+  finalize:
+    name: Show ephemeral URL
+    needs: [deploy-ephemeral, enable-ephemeral-support]
+    runs-on: ubuntu-latest
+    environment:
+      name: ephemeral
+      url: https://${{needs.enable-ephemeral-support.outputs.pr-label }}.${{needs.enable-ephemeral-support.outputs.pr-domain }}
+    steps:
+      - run: exit 0
+
+  notify-newrelic:
+    environment: ephemeral
+    name: New Relic Notify Ephemeral Deployment
+    runs-on: ubuntu-latest
+    if: ${{ success() }}
+    needs: deploy-ephemeral
+    steps:
+      - name: Create New Relic deployment marker
+        uses: newrelic/deployment-marker-action@v1
+        with:
+          apiKey: ${{ secrets.NEW_RELIC_API_KEY }}
+          accountId: ${{ secrets.NEW_RELIC_ACCOUNT_ID }}
+          applicationId: 923608502
+          revision: "${{ github.ref_name }}-(${{github.sha}}) ephemeral"

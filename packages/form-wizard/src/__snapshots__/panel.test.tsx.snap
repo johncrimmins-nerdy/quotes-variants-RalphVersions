@@ -1,0 +1,35 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Panel renders known panels in a component group: panel_form_input 1`] = `
+<div>
+  <div
+    class="panel_panel__1b6kzl0 panel_panelWithoutProgressBar__1b6kzl1"
+  >
+    <vt-panel-form-input
+      _modelapikey="panel_form_input"
+      currentstepindex="0"
+      formdata="[object Object]"
+      headline="Welcome!"
+      maxsteps="10"
+      validationerrors="[object Object]"
+    />
+  </div>
+</div>
+`;
+
+exports[`Panel renders known panels in a component group: panel_multiple_choice 1`] = `
+<div>
+  <div
+    class="panel_panel__1b6kzl0 panel_panelWithoutProgressBar__1b6kzl1"
+  >
+    <vt-panel-multiple-choice
+      _modelapikey="panel_multiple_choice"
+      currentstepindex="0"
+      formdata="[object Object]"
+      headline="Welcome!"
+      maxsteps="10"
+      validationerrors="[object Object]"
+    />
+  </div>
+</div>
+`;

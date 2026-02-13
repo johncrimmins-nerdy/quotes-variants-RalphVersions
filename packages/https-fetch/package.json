@@ -1,0 +1,17 @@
+{
+  "name": "@nrdy-marketing-engine/https-fetch",
+  "version": "0.1.0",
+  "description": "A simple wrapper around the low-level https library to make it behave like fetch.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

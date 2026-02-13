@@ -1,0 +1,23 @@
+{
+  "name": "@nrdy-marketing-engine/future-quote",
+  "version": "0.1.0",
+  "description": "Contains helpers and components to manage the future-quote pages.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/api-fetch": "file:../api-fetch",
+    "@nrdy-marketing-engine/auth": "file:../auth",
+    "@nrdy-marketing-engine/cart": "file:../cart",
+    "@nrdy-marketing-engine/price-card": "file:../price-card"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "@nrdy-marketing-engine/form-wizard",
+  "version": "0.1.0",
+  "description": "Self-service forms for nrdy-marketing-engine",
+  "engines": {
+    "node": "^18.17.0",
+    "npm": "^9.6.6"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "exports": {
+    ".": "./index.ts",
+    "./@types": "./@types.ts"
+  },
+  "scripts": {
+    "build": "swc index.ts -d ./dist",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/components": "file:../components",
+    "@nrdy-marketing-engine/form-context": "file:../form-context",
+    "@nrdy-marketing-engine/interpolation": "file:../interpolation",
+    "@nrdy-marketing-engine/search": "file:../search",
+    "js-yaml-loader": "^1.2.2",
+    "libphonenumber-js": "^1.10.61",
+    "next-dynamic-loading-props": "^0.1.1",
+    "prop-types": "15.8.1",
+    "raw-loader": "4.0.2",
+    "react-international-phone": "^4.2.6",
+    "tailwind-merge": "^1.9.1",
+    "validate.js": "^0.13.1"
+  },
+  "resolutions": {
+    "webpack": "^5"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@nrdy-marketing-engine/dev": "file:../dev",
+    "@swc/cli": "^0.3.12",
+    "@swc/jest": "^0.2.36",
+    "assert": "2.1.0",
+    "jest-fetch-mock": "^3.0.3",
+    "util": "0.12.5"
+  }
+}

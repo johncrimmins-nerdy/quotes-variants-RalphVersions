@@ -1,0 +1,31 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FormInput renders known form inputs: email 1`] = `
+<div>
+  <vt-email
+    name=""
+    required="false"
+    text=""
+    type="email"
+    value=""
+  />
+</div>
+`;
+
+exports[`FormInput renders known form inputs: full-name 1`] = `<div />`;
+
+exports[`FormInput renders known form inputs: phone-number 1`] = `<div />`;
+
+exports[`FormInput renders known form inputs: text 1`] = `
+<div>
+  <vt-text
+    name=""
+    required="false"
+    text=""
+    type="text"
+    value=""
+  />
+</div>
+`;
+
+exports[`FormInput renders known form inputs: zip-code 1`] = `<div />`;

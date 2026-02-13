@@ -1,0 +1,65 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Pagination renders Pagination links 1`] = `
+<div>
+  <ul
+    class="flex"
+  >
+    <li
+      class="mr-2"
+    >
+      Previous
+    </li>
+    <li
+      class="mx-2 font-bold"
+    >
+      <a
+        href="/foo?bar=foobar&foo=foobaring&page=1"
+      >
+        1
+      </a>
+    </li>
+    <li
+      class="mx-2 false"
+    >
+      <a
+        href="/foo?bar=foobar&foo=foobaring&page=2"
+      >
+        2
+      </a>
+    </li>
+    <li
+      class="mx-2 false"
+    >
+      <a
+        href="/foo?bar=foobar&foo=foobaring&page=3"
+      >
+        3
+      </a>
+    </li>
+    <li
+      class="mx-2 undefined"
+    >
+      ...
+    </li>
+    <li
+      class="mx-2 false"
+    >
+      <a
+        href="/foo?bar=foobar&foo=foobaring&page=10"
+      >
+        10
+      </a>
+    </li>
+    <li
+      class="ml-2"
+    >
+      <a
+        href="/foo?bar=foobar&foo=foobaring&page=2"
+      >
+        Next
+      </a>
+    </li>
+  </ul>
+</div>
+`;

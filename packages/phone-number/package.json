@@ -1,0 +1,17 @@
+{
+  "name": "@nrdy-marketing-engine/phone",
+  "version": "0.1.0",
+  "description": "Components and helpers for working with phone numbers.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

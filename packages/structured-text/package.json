@@ -1,0 +1,24 @@
+{
+  "name": "@nrdy-marketing-engine/structured-text",
+  "version": "0.1.0",
+  "description": "Adds support for StructuredText blocks and components for NME.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/components": "file:../components",
+    "@nrdy-marketing-engine/nsp-component": "file:../nsp-component"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@nrdy-marketing-engine/mock-env": "file:../mock-env"
+  }
+}

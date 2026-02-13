@@ -1,0 +1,17 @@
+{
+  "name": "@nrdy-marketing-engine/routing",
+  "version": "0.1.0",
+  "description": "Functions and components to help manage context relating to the current route.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

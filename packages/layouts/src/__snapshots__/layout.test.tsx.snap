@@ -1,0 +1,47 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Layout Component should render the given components 1`] = `
+<div>
+  <vt-nerdy-head
+    metadata="[object Object]"
+  />
+  <div
+    class="transition-colors flex flex-col min-h-screen"
+  >
+    <header
+      class="w-full sticky top-0 z-50"
+    >
+      <vt-navbar />
+    </header>
+    <div>
+      Children
+    </div>
+  </div>
+  <div
+    id="drawer"
+  />
+</div>
+`;
+
+exports[`Layout Component should render with new relic appID and license key 1`] = `
+<div>
+  <vt-nerdy-head
+    metadata="[object Object]"
+  />
+  <div
+    class="transition-colors flex flex-col min-h-screen"
+  >
+    <header
+      class="w-full sticky top-0 z-50"
+    >
+      <vt-navbar />
+    </header>
+    <div>
+      Children
+    </div>
+  </div>
+  <div
+    id="drawer"
+  />
+</div>
+`;

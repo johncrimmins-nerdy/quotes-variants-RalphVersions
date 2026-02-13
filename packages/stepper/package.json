@@ -1,0 +1,17 @@
+{
+  "name": "@nrdy-marketing-engine/stepper",
+  "version": "0.1.0",
+  "description": "Stepper component to signal what step is being shows in the UI",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@nrdy-marketing-engine/inputs",
+  "version": "0.1.0",
+  "description": "Package that includes input components. This package is to encapsulate their behavior and styling. This also includes the testing suite for said behaviors.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

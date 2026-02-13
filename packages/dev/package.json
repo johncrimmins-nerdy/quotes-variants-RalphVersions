@@ -1,0 +1,11 @@
+{
+  "name": "@nrdy-marketing-engine/dev",
+  "version": "0.1.0",
+  "description": "Dev environment setup for nrdy-marketing-engine",
+  "license": "UNLICENSED",
+  "private": true,
+  "types": "@types/",
+  "exports": {
+    "./playwright.config.ts": "./playwright.config.ts"
+  }
+}

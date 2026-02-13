@@ -1,0 +1,21 @@
+{
+  "name": "@nrdy-marketing-engine/use-device-type",
+  "version": "0.1.0",
+  "description": "Convenience hook for getting the current device type using media queries.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/theming": "file:../theming",
+    "@nrdy-marketing-engine/use-media-query": "file:../use-media-query"
+  }
+}

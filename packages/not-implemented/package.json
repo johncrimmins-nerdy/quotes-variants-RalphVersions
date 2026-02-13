@@ -1,0 +1,20 @@
+{
+  "name": "@nrdy-marketing-engine/not-implemented",
+  "version": "0.1.0",
+  "description": "A component for rendering a placeholder when other components are not implemented.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@nrdy-marketing-engine/mock-env": "file:../mock-env"
+  }
+}

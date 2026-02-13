@@ -1,0 +1,20 @@
+{
+  "name": "@nrdy-marketing-engine/form-context",
+  "version": "0.1.0",
+  "description": "Provides form context without requiring all the libraries of a form itself.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/form-wizard": "file:../form-wizard"
+  }
+}

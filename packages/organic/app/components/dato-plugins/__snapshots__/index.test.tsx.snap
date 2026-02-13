@@ -1,0 +1,3 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`DatoPlugins does nothing if no data supplied 1`] = `<div />`;

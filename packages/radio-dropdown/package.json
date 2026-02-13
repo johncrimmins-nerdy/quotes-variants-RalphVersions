@@ -1,0 +1,22 @@
+{
+  "name": "@nrdy-marketing-engine/radio-dropdown",
+  "version": "0.1.0",
+  "description": "An radio dropdown component for NME.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/components": "file:../components",
+    "@nrdy-marketing-engine/nsp-component": "file:../nsp-component",
+    "@nrdy-marketing-engine/structured-text": "file:../structured-text"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

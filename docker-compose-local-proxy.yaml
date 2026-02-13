@@ -1,0 +1,68 @@
+version: '3'
+
+services:
+  organic:
+    build:
+      context: ./
+      dockerfile: packages/organic/helm/Dockerfile
+      args:
+        VT_GITHUB_TOKEN: $VT_GITHUB_TOKEN
+        GEMFURY_TOKEN: $GEMFURY_TOKEN
+        ENVIRONMENT: local-proxy
+    networks:
+      - vtdev
+    ports:
+      - "3000:3000"
+      - "80:3000"
+    depends_on:
+      - vt-cms-proxy
+
+  vt-cms-proxy:
+    labels:
+      repo: vt-cms-proxy
+    build:
+      context: ../vt-cms-proxy
+      dockerfile: docker/Dockerfile
+    expose:
+      - "3000"
+    networks:
+      - vtdev
+    volumes:
+      - cms-proxy-nfs:/vt-cms-proxy
+      - /vt-cms-proxy/node_modules
+    depends_on:
+      - dynamodb
+    environment:
+      DYNAMODB_HOST: dynamodb
+      DYNAMODB_PORT: 8000
+      DYNAMODB_NO_START: 'true'
+
+  dynamodb:
+    image: amazon/dynamodb-local
+    restart: always
+    networks:
+      - vtdev
+    command: ["-jar", "DynamoDBLocal.jar", "-sharedDb", "-inMemory"]
+
+  dynamodb-admin:
+    image: aaronshaf/dynamodb-admin
+    networks:
+      - vtdev
+    ports:
+      - "8001:8001"
+    environment:
+      DYNAMO_ENDPOINT: http://dynamodb:8000
+      AWS_REGION: us-west-2
+      AWS_ACCESS_KEY_ID: local
+      AWS_SECRET_ACCESS_KEY: local
+
+networks:
+  vtdev:
+
+volumes:
+  cms-proxy-nfs:
+    driver: local
+    driver_opts:
+      type: nfs
+      o: addr=host.docker.internal,rw,nolock,hard,nointr,nfsvers=3
+      device: ":${PWD}/../vt-cms-proxy"

@@ -1,0 +1,17 @@
+{
+  "name": "@nrdy-marketing-engine/launchdarkly",
+  "version": "0.1.0",
+  "description": "A package containing launchdarkly utilities",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

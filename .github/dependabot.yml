@@ -1,0 +1,54 @@
+version: 2
+registries:
+  npm-artifactory:
+    type: npm-registry
+    url: https://artifactory.nerdy-core.com/artifactory/api/npm/npm-dev-local/
+    token: ${{secrets.VT_ARTIFACTORY_TOKEN}}
+    replaces-base: true
+  npm-github:
+    type: npm-registry
+    url: https://npm.pkg.github.com
+    token: ${{secrets.VT_GITHUB_TOKEN}}
+    replaces-base: true
+  gemfury:
+    type: npm-registry
+    url: https://npm.fury.io/varsity
+    token: ${{secrets.GEMFURY_TOKEN}}
+    replaces-base: true
+  git-github:
+    type: git
+    url: https://github.com
+    username: x-access-token # username doesn't matter
+    password: ${{secrets.VT_GITHUB_TOKEN}}
+updates:
+  - package-ecosystem: 'github-actions'
+    directory: '/'
+    registries: '*'
+    schedule:
+      interval: 'weekly'
+    groups:
+      github-actions:
+        exclude-patterns:
+          - 'varsitytutors/*'
+      vt-actions:
+        patterns:
+          - 'varsitytutors/*'
+  - package-ecosystem: npm
+    directory: "/"
+    registries: "*"
+    schedule:
+      interval: daily
+    # ignore blueshift until we can resolve authentication problems
+    ignore:
+      - dependency-name: "@blueshift-ui/*"
+      - dependency-name: '@varsitytutors/*'
+      - dependency-name: "*"
+        update-types:
+          - "version-update:semver-major"
+    groups:
+      npm-patch-updates:
+        update-types:
+          - "patch"
+      npm-minor-updates:
+        update-types:
+          - "minor"

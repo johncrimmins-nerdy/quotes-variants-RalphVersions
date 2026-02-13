@@ -1,0 +1,17 @@
+{
+  "name": "@nrdy-marketing-engine/nerdy-head",
+  "version": "0.1.0",
+  "description": "Head element mean to contain metadata",
+  "exports": {
+    ".": "./src/nerdy-head.tsx"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

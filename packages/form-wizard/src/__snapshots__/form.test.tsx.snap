@@ -1,0 +1,33 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Form tracks a stack of panels 1`] = `
+<div>
+  <div>
+    <span
+      data-testid="id"
+    >
+      1
+    </span>
+    <span
+      data-testid="fields"
+    >
+      {}
+    </span>
+    <button>
+      Set value
+    </button>
+    <button>
+      Back
+    </button>
+    <button>
+      Next
+    </button>
+    <span
+      data-testid="validation"
+    >
+      Validation: 
+      {}
+    </span>
+  </div>
+</div>
+`;

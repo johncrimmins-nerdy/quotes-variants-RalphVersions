@@ -1,0 +1,17 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ComponentGroup Component should render 1`] = `
+<div
+  class="transition-[padding-top] py-8 md:py-12 xl:py-18"
+>
+  <div />
+</div>
+`;
+
+exports[`ComponentGroup Component should render when spaced is false 1`] = `
+<div
+  class="transition-[padding-top]"
+>
+  <div />
+</div>
+`;

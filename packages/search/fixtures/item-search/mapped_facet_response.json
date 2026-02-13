@@ -1,0 +1,249 @@
+{
+  "meta": {
+    "alerts": [],
+    "warnings": [],
+    "page": {
+      "current": 1,
+      "total_pages": 1,
+      "total_results": 109,
+      "size": 0
+    },
+    "engine": {
+      "name": "items-st",
+      "type": "default"
+    },
+    "request_id": "00ea8fb3-f4ea-4ee9-87ff-a544eab2251c"
+  },
+  "results": [],
+  "facets": {
+    "days_of_week": [
+      {
+        "type": "value",
+        "name": "class_days",
+        "data": [
+          {
+            "value": "Monday",
+            "count": 9
+          },
+          {
+            "value": "Wednesday",
+            "count": 7
+          },
+          {
+            "value": "Tuesday",
+            "count": 5
+          },
+          {
+            "value": "Thursday",
+            "count": 4
+          },
+          {
+            "value": "Friday",
+            "count": 3
+          },
+          {
+            "value": "Sunday",
+            "count": 3
+          },
+          {
+            "value": "Saturday",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "start_times": [
+      {
+        "type": "range",
+        "name": "Class Times (PT)",
+        "data": [
+          {
+            "lte": "1970-01-01T15:59:59.000Z",
+            "gte": "1970-01-01T07:00:00.000Z",
+            "name": "Before 9am",
+            "count": 1
+          },
+          {
+            "lte": "1970-01-01T18:59:59.000Z",
+            "gte": "1970-01-01T16:00:00.000Z",
+            "name": "9am - 12pm",
+            "count": 10
+          },
+          {
+            "lte": "1970-01-01T21:59:59.000Z",
+            "gte": "1970-01-01T19:00:00.000Z",
+            "name": "12pm - 3pm",
+            "count": 1
+          },
+          {
+            "lte": "1970-01-02T00:59:59.000Z",
+            "gte": "1970-01-01T22:00:00.000Z",
+            "name": "3pm - 6pm",
+            "count": 2
+          },
+          {
+            "lte": "1970-01-02T06:59:59.000Z",
+            "gte": "1970-01-02T01:00:00.000Z",
+            "name": "After 6pm",
+            "count": 0
+          }
+        ]
+      }
+    ],
+    "grades": [
+      {
+        "type": "value",
+        "name": "grades",
+        "data": [
+          {
+            "value": "1st Grade",
+            "count": 58
+          },
+          {
+            "value": "2nd Grade",
+            "count": 57
+          },
+          {
+            "value": "3rd Grade",
+            "count": 46
+          },
+          {
+            "value": "4th Grade",
+            "count": 34
+          },
+          {
+            "value": "College",
+            "count": 20
+          },
+          {
+            "value": "Kindergarten",
+            "count": 19
+          }
+        ]
+      }
+    ],
+    "class_size": [
+      {
+        "type": "value",
+        "name": "class_type",
+        "data": [
+          {
+            "value": "Large Group",
+            "count": 70
+          },
+          {
+            "value": "Small Group",
+            "count": 37
+          },
+          {
+            "value": "School@Home",
+            "count": 3
+          },
+          {
+            "value": "VT+",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "price_cents": [
+      {
+        "type": "range",
+        "name": "price",
+        "data": [
+          {
+            "lte": 0.01,
+            "name": "Free",
+            "count": 72
+          },
+          {
+            "gte": 0.01,
+            "name": "Paid",
+            "count": 37
+          }
+        ]
+      }
+    ],
+    "class_duration": [
+      {
+        "type": "value",
+        "name": "class_duration",
+        "data": [
+          {
+            "value": "Short-term class",
+            "count": 56
+          },
+          {
+            "value": "One-time class",
+            "count": 34
+          },
+          {
+            "value": "Semester class",
+            "count": 18
+          }
+        ]
+      }
+    ],
+    "start_dates": [
+      {
+        "type": "range",
+        "name": "Class Starts",
+        "data": [
+          {
+            "gte": "2020-11-12T07:00:00.000Z",
+            "name": "After Now",
+            "count": 13
+          }
+        ]
+      }
+    ],
+    "subjects": [
+      {
+        "type": "value",
+        "name": "subject",
+        "data": [
+          {
+            "value": "Math",
+            "count": 17
+          },
+          {
+            "value": "Science",
+            "count": 16
+          },
+          {
+            "value": "ChFC - Chartered Financial Consultant",
+            "count": 10
+          },
+          {
+            "value": "Test Prep",
+            "count": 7
+          },
+          {
+            "value": "Enrichment",
+            "count": 5
+          },
+          {
+            "value": "Other",
+            "count": 4
+          },
+          {
+            "value": "Health",
+            "count": 3
+          },
+          {
+            "value": "STEM",
+            "count": 3
+          },
+          {
+            "value": "Algebra",
+            "count": 2
+          },
+          {
+            "value": "Art",
+            "count": 2
+          }
+        ]
+      }
+    ]
+  }
+}

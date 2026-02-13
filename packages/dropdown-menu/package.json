@@ -1,0 +1,22 @@
+{
+  "name": "@nrdy-marketing-engine/dropdown-menu",
+  "version": "0.1.0",
+  "description": "Menu and blade components for nrdy-marketing-engine",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "dependencies": {
+    "classnames": "^2.5.1",
+    "tailwind-merge": "^1.9.1",
+    "use-onclickoutside": "^0.4.1"
+  }
+}

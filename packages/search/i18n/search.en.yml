@@ -1,0 +1,7 @@
+en:
+  search:
+    searching: Searching...
+    results_in_tutoring: Results in tutoring
+    results_in_classes: Results in classes
+    error: Error fetching results
+    no_results: No results found

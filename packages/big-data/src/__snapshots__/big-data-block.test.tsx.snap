@@ -1,0 +1,19 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<BigDataBlock /> renders big data block element with the proper elements 1`] = `
+<div>
+  <div
+    aria-label="Big Data Info"
+    class="flex flex-col p-2 text-center"
+  >
+    <div
+      class="mb-2 text-4xl font-light"
+    >
+      200,000+
+    </div>
+    <p>
+      hours of certs + license tutoring
+    </p>
+  </div>
+</div>
+`;

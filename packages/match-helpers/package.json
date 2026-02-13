@@ -1,0 +1,17 @@
+{
+  "name": "@nrdy-marketing-engine/match-helpers",
+  "version": "0.1.0",
+  "description": "A package with matching utility functions",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

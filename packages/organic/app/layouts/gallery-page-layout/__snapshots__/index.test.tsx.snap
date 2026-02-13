@@ -1,0 +1,27 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<GaleryPageLayout /> renders 1`] = `
+<div>
+  <vt-organic-header />
+  <vt-call-now-banner />
+  <main
+    class="flex flex-col flex-1"
+  >
+    children
+  </main>
+  <vt-seo-footer-wrapper />
+</div>
+`;
+
+exports[`<GaleryPageLayout /> renders user loggedIn 1`] = `
+<div>
+  <vt-organic-header />
+  <vt-call-now-banner />
+  <main
+    class="flex flex-col flex-1"
+  >
+    children
+  </main>
+  <vt-seo-footer-wrapper />
+</div>
+`;

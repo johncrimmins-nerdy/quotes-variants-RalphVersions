@@ -1,0 +1,83 @@
+#hm_content {
+  margin: 0 -1rem;
+  padding: 0 1rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+#hm_bread {
+  padding: 0.5em 0;
+  border-bottom: solid 1px #a0a4a5;
+}
+
+#hm_bread ul,
+#hm_bread ul li {
+  margin-left: 0;
+  padding-left: 0;
+  display: inline;
+  border: none;
+}
+
+#hm_bread ul li {
+  padding-left: 2px;
+  list-style: none;
+}
+
+#hm_content a:active,
+#hm_content a:visited,
+#hm_content a:link {
+  font-style: normal;
+  text-decoration: none;
+}
+
+#hm_content a:hover {
+  text-decoration: underline;
+  font-style: normal;
+}
+
+#hm_content p.example {
+  margin: 0 0 12px 0;
+  color: #b11717;
+}
+
+#hm_content img {
+  display: inline-block;
+  margin: 0;
+}
+
+#hm_content ol {
+  list-style: decimal;
+}
+
+#hm_content ul {
+  list-style: circle;
+  margin: 5px 5px 10px 15px;
+}
+
+#hm_content div.box250,
+#hm_content div.box300,
+#hm_content div.box350,
+#hm_content div.box400,
+#hm_content div.box450 {
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 10%);
+  border: solid 1px #ccc;
+  padding: 1rem;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+#hm_content strong {
+  font-weight: bold;
+}
+
+#hm_content td {
+  vertical-align: middle;
+  padding: 0.75em;
+  border: solid 1px #ccc;
+}
+
+mjx-container[jax='SVG'] > svg {
+  display: inline-block;
+}

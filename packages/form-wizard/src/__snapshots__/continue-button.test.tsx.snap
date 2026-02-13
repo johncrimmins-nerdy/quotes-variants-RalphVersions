@@ -1,0 +1,19 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ContinueButton renders a clickable continue button 1`] = `
+<div>
+  <div
+    class="mt-6"
+  >
+    <button
+      class=""
+    >
+      <span
+        class="opacity-100 panel-button_button__vflqqn0"
+      >
+        Continue
+      </span>
+    </button>
+  </div>
+</div>
+`;

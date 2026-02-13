@@ -1,0 +1,23 @@
+{
+  "name": "@nrdy-marketing-engine/testimonial",
+  "version": "0.1.0",
+  "description": "Provides customers and formatting for testimonial blocks and containers.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/components": "file:../components",
+    "@nrdy-marketing-engine/structured-text": "file:../structured-text",
+    "react-datocms": "^5.0.3",
+    "tailwind-merge": "^1.9.1"
+  }
+}

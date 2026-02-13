@@ -1,0 +1,29 @@
+{
+  "name": "@nrdy-marketing-engine/tutor-card",
+  "version": "0.1.0",
+  "description": "A tutor card component for NME.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "@blueshift-ui/core": "0.34",
+    "@blueshift-ui/data-display": "0.34",
+    "@nrdy-marketing-engine/avatar": "file:../avatar",
+    "@nrdy-marketing-engine/components": "file:../components",
+    "@nrdy-marketing-engine/nsp-component": "file:../nsp-component",
+    "@nrdy-marketing-engine/structured-text": "file:../structured-text",
+    "@vanilla-extract/css": "^1.14.0",
+    "react-markdown": "^8.0.7"
+  },
+  "peerDependencies": {
+    "@emotion/react": "^11.11.1",
+    "@emotion/styled": "^11.11.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

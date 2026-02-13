@@ -1,0 +1,40 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GridContainer Component can render text, react elements, and NSP components 1`] = `
+<div>
+  <div
+    class="container-xl"
+  >
+    <div
+      class="grid gap-4 md:gap-6 grid-flow-row container-xl grid-cols-1 md:grid-cols-1 xl:grid-cols-1"
+    >
+      <div
+        class="col-span-1 row-span-1 md:col-span-1 md:row-span-1 xl:col-span-1 xl:row-span-1"
+      >
+        String
+      </div>
+      <div
+        class="col-span-1 row-span-1 md:col-span-1 md:row-span-1 xl:col-span-1 xl:row-span-1"
+      >
+        <div>
+          Element
+        </div>
+      </div>
+      <div
+        class="col-span-1 row-span-1 md:col-span-1 md:row-span-1 xl:col-span-1 xl:row-span-1"
+      >
+        <div
+          class="bg-background text-text transition-colors flex flex-1 flex-col shadow-lg p-6 items-center"
+          style="--background-color: #fff; --text-color: #000;"
+        >
+          <div
+            class="text-center text-4xl mb-4 font-semibold"
+          >
+            $100
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

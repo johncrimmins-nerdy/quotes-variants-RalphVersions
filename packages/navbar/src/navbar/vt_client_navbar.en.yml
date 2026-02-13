@@ -1,0 +1,47 @@
+en:
+  vt_client_navbar:
+    logo:
+      href: "/"
+      text: Varsity Tutors
+    navigation:
+      tutoring_authenticated:
+        text: Tutoring
+        href: "/account/client/session/upcoming"
+        items:
+        - text: My Schedule
+          href: "/account/client/session/upcoming"
+        - text: My Tutors
+          href: "/account/client/tutors"
+      classes_authenticated:
+        text: Classes
+        href: "/account/client/classes-and-camps/current"
+        items:
+        - text: My Classes
+          href: "/account/client/classes-and-camps/current"
+        - divider: true
+        - text: New Limited Star Courses
+          href: "/classes/search?f_class_size=large-group"
+      get_a_learning_membership:
+        text: Get a Learning Membership
+        href: "/membership/promo"
+    right:
+      search:
+        placeholder: Find your subject
+      cart:
+        placeholder: Cart
+      account:
+        text: Account
+        href: "/account/client"
+        items:
+        - text: Your Account
+          href: "/account/client"
+        - text: Account Settings
+          href: "/account/client/account"
+        - text: Help Center
+          href: https://vtcrt.zendesk.com/hc/en-us
+          target: _blank
+        - text: Become a Member
+          href: "/membership/promo"
+        - text: Sign Out
+          href: "/logout"
+

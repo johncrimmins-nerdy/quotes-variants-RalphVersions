@@ -1,0 +1,42 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Accordion Component clicking question shows answer 1`] = `
+<section
+  class="container-lg"
+>
+  <ul>
+    <li
+      class="border-b border-solid border-gray-300"
+    >
+      <button
+        class="py-4 min-w-full font-bold relative cursor-pointer text-link text-left dropdown-arrow"
+      >
+        <span>
+          question 1
+        </span>
+      </button>
+      <div
+        class="mb-4 hidden"
+      >
+        answer 1
+      </div>
+    </li>
+    <li
+      class="border-b border-solid border-gray-300"
+    >
+      <button
+        class="py-4 min-w-full font-bold relative cursor-pointer text-link text-left dropdown-arrow"
+      >
+        <span>
+          question 2
+        </span>
+      </button>
+      <div
+        class="mb-4 hidden"
+      >
+        answer 2
+      </div>
+    </li>
+  </ul>
+</section>
+`;

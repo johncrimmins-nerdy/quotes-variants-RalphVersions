@@ -1,0 +1,46 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Buttons Component returns button components when buttons are passed 1`] = `
+<div
+  class="flex md:inline-flex gap-4 flex-col lg:flex-row buttons"
+>
+  <vt-button
+    text="Test Button 1"
+    variant="primary"
+  />
+  <vt-button
+    text="Test Button 2"
+    variant="primary"
+  />
+</div>
+`;
+
+exports[`Buttons Component returns children when children are passed 1`] = `
+<div
+  class="flex md:inline-flex gap-4 flex-col lg:flex-row test-button"
+>
+  <vt-button
+    text="Test Button 1"
+  />
+  <vt-button
+    text="Test Button 2"
+  />
+</div>
+`;
+
+exports[`Buttons Component returns with empty class name when center is false 1`] = `
+<div
+  class="flex md:inline-flex gap-4 flex-col lg:flex-row"
+>
+  <vt-button
+    text="Test Button 1"
+    variant="primary"
+  />
+  <vt-button
+    text="Test Button 2"
+    variant="primary"
+  />
+</div>
+`;
+
+exports[`Buttons Component should render when no buttons and children are passed 1`] = `null`;

@@ -1,0 +1,22 @@
+{
+  "name": "@nrdy-marketing-engine/internal-links",
+  "version": "0.1.0",
+  "description": "package the handles internal links comopnents and their data",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/routing": "file:../routing",
+    "@nrdy-marketing-engine/api-fetch": "file:../api-fetch",
+    "swr": "^2.2.5"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

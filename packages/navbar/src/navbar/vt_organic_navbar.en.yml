@@ -1,0 +1,509 @@
+en:
+  vt_organic_navbar:
+    logo:
+      href: "/"
+      text: Varsity Tutors
+    navigation:
+      academic:
+        text: Academic
+        href: "/tutors"
+        items:
+        - text: K-5 Subjects
+          items:
+          - text: K-5 Subjects
+            href: "/elementary-tutors"
+          - text: English
+            href: "/english-tutors"
+          - text: Math
+            href: "/elementary_math-tutors"
+          - text: Phonics
+            href: "/phonics-tutors"
+          - text: Reading
+            href: "/reading-tutors"
+          - text: Study Skills
+            href: "/study_skills-tutors"
+          - text: Writing
+            href: "/writing-tutors"
+        - text: AP
+          items:
+          - text: All AP Subjects
+            href: "/ap-tutors"
+          - text: AP Biology
+            href: "/ap_biology-tutors"
+          - text: AP Calculus
+            href: "/ap_calculus-tutors"
+          - text: AP Chemistry
+            href: "/ap_chemistry-tutors"
+          - text: AP Computer Science
+            href: "/ap_computer_science-tutors"
+          - text: AP French
+            href: "/ap_french-tutors"
+          - text: AP History
+            href: "/ap_history-tutors"
+          - text: AP Human Geography
+            href: "/ap_human_geography-tutors"
+          - text: AP Macroeconomics
+            href: "/ap_macroeconomics-tutors"
+          - text: AP Microeconomics
+            href: "/ap_microeconomics-tutors"
+          - text: AP Physics
+            href: "/ap_physics-tutors"
+          - text: AP Spanish
+            href: "/ap_spanish_language-tutors"
+          - text: AP Statistics
+            href: "/ap_statistics-tutors"
+          - text: AP US History
+            href: "/ap_us_history-tutors"
+          - text: AP World History
+            href: "/ap_world_history-tutors"
+        - text: Business
+          items:
+          - text: All Business
+            href: "/business-tutors"
+          - text: Accounting
+            href: "/accounting-tutors"
+          - text: Business Calculus
+            href: "/business_calculus-tutors"
+          - text: Economics
+            href: "/economics-tutors"
+          - text: Finance
+            href: "/finance-tutors"
+          - text: Marketing
+            href: "/marketing-tutors"
+          - text: MBA
+            href: "/mba-tutors"
+          - text: Microsoft Excel
+            href: "/microsoft_excel-tutors"
+          - text: Supply Chain Management
+            href: "/supply_chain_management-tutors"
+        - text: Humanities
+          items:
+          - text: All Humanities
+            href: "/humanities-tutors"
+          - text: Essay Editing
+            href: "/essay_editing-tutors"
+          - text: History
+            href: "/history-tutors"
+          - text: Law
+            href: "/law-tutors"
+          - text: Literature
+            href: "/literature-tutors"
+          - text: Theology
+            href: "/theology-tutors"
+        - text: Languages
+          items:
+          - text: All Languages
+            href: "/languages-tutors"
+          - text: Arabic
+            href: "/arabic-tutors"
+          - text: Bengali
+            href: "/bengali-tutors"
+          - text: French
+            href: "/french-tutors"
+          - text: German
+            href: "/german-tutors"
+          - text: Hindi
+            href: "/hindi-tutors"
+          - text: Italian
+            href: "/italian-tutors"
+          - text: Japanese
+            href: "/japanese-tutors"
+          - text: Korean
+            href: "/korean-tutors"
+          - text: Latin
+            href: "/latin-tutors"
+          - text: Mandarin Chinese
+            href: "/mandarin_chinese-tutors"
+          - text: Portuguese Chinese
+            href: "/portuguese-tutors"
+          - text: Sign Language
+            href: "/american_sign_language-tutors"
+          - text: Spanish
+            href: "/spanish-tutors"
+        - text: Learning Differences
+          items:
+          - text: All Learning Differences
+            href: "/learning-differences"
+          - text: ADD & ADHD
+            href: "/learning-differences/adhd"
+          - text: Autism
+            href: "/learning-differences/autism"
+          - text: Dyslexia
+            href: "/learning-differences/dyslexia"
+          - text: Learning Disabilities
+            href: "/learning_disability-tutoring"
+          - text: Sign Language
+            href: "/american_sign_language-tutors"
+          - text: Special Education
+            href: "/special_education-tutoring"
+        - text: Math
+          items:
+          - text: All Math
+            href: "/math-tutors"
+          - text: Algebra
+            href: "/algebra-tutors"
+          - text: Calculus
+            href: "/calculus-tutors"
+          - text: College Math
+            href: "/college_math-tutors"
+          - text: Common Core Math
+            href: "/common_core_math-tutors"
+          - text: Elementary School Math
+            href: "/elementary_math-tutors"
+          - text: Geometry
+            href: "/geometry-tutors"
+          - text: High School Math
+            href: "/high_school_math-tutors"
+          - text: Middle School Math
+            href: "/middle_school_math-tutors"
+          - text: Pre-Calculus
+            href: "/pre_calculus-tutors"
+          - text: Statistics
+            href: "/statistics-tutors"
+          - text: Trigonometry
+            href: "/trigonometry-tutors"
+        - text: Science
+          items:
+          - text: All Science
+            href: "/science-tutors"
+          - text: Anatomy
+            href: "/anatomy-tutors"
+          - text: Biology
+            href: "/biology-tutors"
+          - text: Chemistry
+            href: "/chemistry-tutors"
+          - text: Organic Chemistry
+            href: "/organic_chemistry-tutors"
+          - text: Physical Chemistry
+            href: "/physical_chemistry-tutors"
+          - text: Physics
+            href: "/physics-tutors"
+          - text: Physiology
+            href: "/physiology-tutors"
+        - text: Tech & Engineering
+          items:
+          - text: All Engineering
+            href: "/engineering-tutors"
+          - text: AutoCAD
+            href: "/autocad-tutors"
+          - text: C++
+            href: "/c++-tutors"
+          - text: Chemical Engineering
+            href: "/chemical_engineering-tutors"
+          - text: Civil Engineering
+            href: "/civil_engineering-tutors"
+          - text: Computer Science
+            href: "/computer_science-tutors"
+          - text: Electrical Engineering
+            href: "/electrical_engineering-tutors"
+          - text: HTML & CSS
+            href: "/html-tutors"
+          - text: Industrial Engineering
+            href: "/industrial_engineering-tutors"
+          - text: Java
+            href: "/java-tutors"
+          - text: Materials Science & Engineering
+            href: "/materials_science-tutors"
+          - text: Mechanical Engineering
+            href: "/mechanical_engineering-tutors"
+          - text: Python
+            href: "/python-tutors"
+          - text: Ruby
+            href: "/ruby-tutors"
+          - text: SQL
+            href: "/sql-tutors"
+          - text: Thermodynamics
+            href: "/thermodynamics-tutors"
+        - text: Popular Subjects
+          items:
+          - text: Biostatistics
+            href: "/biostatistics-tutors"
+          - text: Coding
+            href: "/coding-tutors"
+          - text: College Essays
+            href: "/college_essays-tutors"
+          - text: Essay Editing
+            href: "/essay_editing-tutors"
+          - text: Homeschool
+            href: "/homeschool-tutors"
+          - text: Minecraft
+            href: "/minecraft-tutors"
+          - text: Preschool
+            href: "/preschool-tutors"
+        - divider: true
+        - text: Learning Membership
+          items:
+          - text: Grades K-8
+            href: "/membership/k-8"
+          - text: High School
+            href: "/membership/9-12"
+          - text: College & Adult
+            href: "/membership/college-adult"
+          - text: Languages
+            href: "/membership/languages"
+        - text: About Tutoring
+          items:
+          - text: 1-on-1 Private Tutoring
+            href: "/how-we-help"
+          - text: Online Tutoring
+            href: "/online-tutoring"
+          - text: Instant Tutoring
+            href: "/instant-tutoring"
+          - text: Pricing Info
+            href: "/tutoring-prices-rates-cost"
+      test_prep:
+        text: Test Prep
+        href: "/test_prep-tutors"
+        items:
+        - text: K-8 Exams
+          items:
+          - text: CogAT
+            href: "/cogat-tutors"
+          - text: ISEE
+            href: "/isee-tutors"
+          - text: MAP
+            href: "/map-tutors"
+          - text: SHSAT
+            href: "/shsat-tutors"
+          - text: SSAT
+            href: "/ssat-tutors"
+        - text: High School Exams
+          items:
+          - text: ASVAB
+            href: "/asvab-tutors"
+          - text: AP
+            items:
+            - text: All AP Exams
+              href: "/ap-tutors"
+            - text: AP Biology
+              href: "/ap_biology-tutors"
+            - text: AP Calculus
+              href: "/ap_calculus-tutors"
+            - text: AP Chemistry
+              href: "/ap_chemistry-tutors"
+            - text: AP Computer Science
+              href: "/ap_computer_science-tutors"
+            - text: AP French
+              href: "/ap_french-tutors"
+            - text: AP History
+              href: "/ap_history-tutors"
+            - text: AP Human Geography
+              href: "/ap_human_geography-tutors"
+            - text: AP Macroeconomics
+              href: "/ap_macroeconomics-tutors"
+            - text: AP Microeconomics
+              href: "/ap_microeconomics-tutors"
+            - text: AP Physics
+              href: "/ap_physics-tutors"
+            - text: AP Spanish
+              href: "/ap_spanish_language-tutors"
+            - text: AP Statistics
+              href: "/ap_statistics-tutors"
+            - text: AP US History
+              href: "/ap_us_history-tutors"
+            - text: AP World History
+              href: "/ap_world_history-tutors"
+          - text: GED
+            href: "/ged-tutors"
+          - text: HSPT
+            href: "/hspt-tutors"
+          - text: IB
+            href: "/ib-tutors"
+          - text: ISEE
+            href: "/isee-tutors"
+          - text: SHSAT
+            href: "/shsat-tutors"
+          - text: SSAT
+            href: "/ssat-tutors"
+          - text: TACHS
+            href: "/tachs-tutors"
+        - text: College Entrance Exams
+          items:
+          - text: ACT
+            items:
+            - text: ACT Tutoring
+              href: "/act-tutors"
+            - text: ACT Math
+              href: "/act_math-tutors"
+            - text: ACT Reading
+              href: "/act_reading-tutors"
+            - text: ACT Science
+              href: "/act_science-tutors"
+            - text: ACT Writing
+              href: "/act_writing-tutors"
+          - text: PSAT
+            href: "/psat-tutors"
+          - text: SAT
+            items:
+            - text: SAT Tutoring
+              href: "/sat-tutors"
+            - text: SAT Math
+              href: "/sat_math-tutors"
+            - text: SAT Reading
+              href: "/sat_reading-tutors"
+            - text: SAT Writing
+              href: "/sat_writing-tutors"
+        - text: Graduate School Entrance Exams
+          items:
+          - text: DAT
+            href: "/dat-tutors"
+          - text: GMAT
+            href: "/gmat-tutors"
+          - text: GRE
+            items:
+            - text: GRE Tutoring
+              href: "/gre-tutors"
+            - text: GRE Prep
+              href: "/gre"
+          - text: LSAT
+            href: "/lsat-tutors"
+          - text: MCAT
+            href: "/mcat-tutors"
+          - text: PCAT
+            href: "/pcat-tutors"
+        - text: Certifications & Licenses
+          items:
+          - text: Bar
+            href: "/bar_exam-tutors"
+          - text: CPA
+            href: "/cpa-tutors"
+          - text: Finance
+            items:
+            - text: CAIA
+              href: "/caia-tutors"
+            - text: CFA
+              href: "/cfa-tutors"
+            - text: CFP
+              href: "/cfp-tutors"
+          - text: Medical
+            items:
+            - text: COMLEX
+              href: "/comlex-tutors"
+            - text: NAPLEX
+              href: "/naplex-tutors"
+            - text: USMLE
+              href: "/usmle-tutors"
+          - text: NCLEX
+            items:
+            - text: NCLEX Tutoring
+              href: "/nclex-tutors"
+            - text: NCLEX Prep
+              href: "/nclex"
+          - text: NMLS
+            href: "/nmls-tutors"
+          - text: PMP
+            href: "/pmp-tutors"
+          - text: Praxis
+            href: "/praxis-tutors"
+          - text: Real Estate License
+            href: "/real_estate_license-tutors"
+          - text: Securities
+            items:
+            - text: SIE
+              href: "/sie-tutors"
+            - text: Series 7
+              href: "/series_7-tutors"
+            - text: Series  65
+              href: "/series_65_exam-tutors"
+          - text: 'And more... '
+            href: "/certifications-and-licenses"
+      enrichment:
+        text: Enrichment
+        href: "/classes/search"
+        items:
+        - text: StarCourses
+          href: "/classes/search?f_class_size=large-group"
+        - divider: true
+        - text: Art
+          href: "/art-tutors"
+        - text: Chess
+          href: "/chess-tutors"
+        - text: Coding
+          items:
+          - text: Beginners Coding
+            href: "/coding-tutors"
+          - text: Minecraft
+            href: "/minecraft-tutors"
+          - text: Roblox
+            href: "/roblox-tutors"
+          - text: Unity
+            href: "/unity-tutors"
+        - text: Early Childhood
+          href: "/kindergarten_readiness-tutors"
+        - text: Languages
+          items:
+          - text: All Languages
+            href: "/languages-tutors"
+          - text: Arabic
+            href: "/arabic-tutors"
+          - text: Bengali
+            href: "/bengali-tutors"
+          - text: French
+            href: "/french-tutors"
+          - text: German
+            href: "/german-tutors"
+          - text: Hindi
+            href: "/hindi-tutors"
+          - text: Italian
+            href: "/italian-tutors"
+          - text: Japanese
+            href: "/japanese-tutors"
+          - text: Korean
+            href: "/korean-tutors"
+          - text: Latin
+            href: "/latin-tutors"
+          - text: Mandarin Chinese
+            href: "/mandarin_chinese-tutors"
+          - text: Portuguese Chinese
+            href: "/portuguese-tutors"
+          - text: Sign Language
+            href: "/american_sign_language-tutors"
+          - text: Spanish
+            href: "/spanish-tutors"
+        - text: Music
+          href: "/music-tutors"
+        - text: STEM
+          href: "/stem-tutors"
+      for_schools:
+        text: For Schools
+        href: "/school-solutions"
+        items:
+        - text: For Schools Overview
+          href: "/school-solutions"
+        - text: Solutions
+          href: "/school-solutions/what-we-offer"
+        - text: Impact
+          href: "/school-solutions/impact"
+        - text: Tutors
+          href: "/school-solutions/tutors"
+        - text: Resources
+          href: "/school-solutions/resources"
+        - text: Talk with Our Team
+          href: "/school-solutions/contact"
+      about:
+        text: About
+        href: "/aboutus"
+        items:
+        - text: Reviews & Testimonials
+          href: "/reviews"
+        - text: Tutor/Instructor Jobs
+          href: "/tutor-application"
+        - text: Corporate Solutions
+          href: "/partnerships"
+        - text: Careers
+          href: https://careers.varsitytutors.com
+        - text: Our Team
+          href: "/aboutus"
+        - text: About Nerdy
+          href: https://www.nerdy.com/
+    become_a_tutor:
+      text: Become a Tutor
+      href: "/tutor-application"
+    right:
+      search:
+        placeholder: Find your subject
+      cart:
+        placeholder: Cart
+      account:
+        text: Sign In
+        href: "/login"

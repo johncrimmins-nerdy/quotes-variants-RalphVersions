@@ -1,0 +1,125 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`GridBlock Component should render when variant is plain 1`] = `
+<vt-grid-layout
+  classname="xl:max-w-screen-xl xl:mx-auto px-0 mx-8"
+>
+  <div
+    class="col-span-4 row-span-1 md:col-span-8 md:row-span-1 xl:col-span-12 xl:row-span-1 rounded flex flex-col overflow-hidden"
+  >
+    <div>
+      <vt-nsp-image
+        height="100"
+        url="https://www.example.com/v1/path/to/image.jpg"
+        width="100"
+      />
+    </div>
+    <div
+      class="flex-1 mt-5 xl:mt-6"
+    >
+      <vt-heading
+        classname="text-xl mb-3"
+        level="3"
+      >
+        Hello
+      </vt-heading>
+      <vt-content>
+        Here is an item
+      </vt-content>
+    </div>
+  </div>
+</vt-grid-layout>
+`;
+
+exports[`GridBlock Component should render with Grid Layout 1`] = `
+<vt-grid-layout
+  classname="xl:max-w-screen-xl xl:mx-auto px-0 mx-8"
+>
+  <div
+    class="col-span-4 row-span-1 md:col-span-8 md:row-span-1 xl:col-span-12 xl:row-span-1 rounded flex flex-col overflow-hidden shadow-lg bg-white"
+  >
+    <div>
+      <vt-nsp-image
+        height="100"
+        url="https://www.example.com/v1/path/to/image.jpg"
+        width="100"
+      />
+    </div>
+    <div
+      class="flex-1 p-5 xl:p-6"
+    >
+      <vt-heading
+        classname="text-xl mb-3"
+        level="3"
+      >
+        Hello
+      </vt-heading>
+      <vt-content>
+        Here is an item
+      </vt-content>
+    </div>
+  </div>
+</vt-grid-layout>
+`;
+
+exports[`GridBlock Component should render with both heading and content 1`] = `
+<div>
+  <vt-grid-layout
+    classname="xl:max-w-screen-xl xl:mx-auto px-0 mx-8"
+  >
+    <vt-heading
+      classname="col-span-4 md:col-span-8 lg:col-span-12 xl:col-span-12 2xl:col-span-12 font-thin mb-4"
+      level="2"
+    >
+      mock heading
+    </vt-heading>
+  </vt-grid-layout>
+  <vt-grid-layout
+    classname="xl:max-w-screen-xl xl:mx-auto px-0 mx-8"
+  >
+    <vt-content
+      classname="col-span-4 md:col-span-8 lg:col-span-12 xl:col-span-12 2xl:col-span-12  mb-10 text-lg"
+    >
+      mock content
+    </vt-content>
+  </vt-grid-layout>
+  <vt-grid-layout
+    classname="xl:max-w-screen-xl xl:mx-auto px-0 mx-8"
+  />
+</div>
+`;
+
+exports[`GridBlock Component should render with content 1`] = `
+<div>
+  <vt-grid-layout
+    classname="xl:max-w-screen-xl xl:mx-auto px-0 mx-8"
+  >
+    <vt-content
+      classname="col-span-4 md:col-span-8 lg:col-span-12 xl:col-span-12 2xl:col-span-12  mb-10 text-lg"
+    >
+      mock content
+    </vt-content>
+  </vt-grid-layout>
+  <vt-grid-layout
+    classname="xl:max-w-screen-xl xl:mx-auto px-0 mx-8"
+  />
+</div>
+`;
+
+exports[`GridBlock Component should render with heading 1`] = `
+<div>
+  <vt-grid-layout
+    classname="xl:max-w-screen-xl xl:mx-auto px-0 mx-8"
+  >
+    <vt-heading
+      classname="col-span-4 md:col-span-8 lg:col-span-12 xl:col-span-12 2xl:col-span-12 font-thin mb-10"
+      level="2"
+    >
+      mock heading
+    </vt-heading>
+  </vt-grid-layout>
+  <vt-grid-layout
+    classname="xl:max-w-screen-xl xl:mx-auto px-0 mx-8"
+  />
+</div>
+`;

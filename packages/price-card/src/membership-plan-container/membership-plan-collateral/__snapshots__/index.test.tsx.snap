@@ -1,0 +1,49 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CollateralSection component renders without errors 1`] = `
+<div>
+  <div
+    class="membership-plan-collateral_wrapper__4v0i6w2"
+  >
+    <div
+      class="container-xl relative"
+    >
+      <div
+        class="membership-plan-collateral_collateral__4v0i6w1"
+      >
+        <div
+          class="bg-indigo-300 absolute"
+          style="clip-path: path('M8.21648 110.126C42.5985 39.7615 159.933 143.408 194.641 62.3646C300.273 -184.281 518.297 394.882 118.45 244.725C68.4903 225.963 -26.1656 180.491 8.21648 110.126Z'); height: 270px; width: 350px;"
+        />
+        <a
+          href="https://vt-emails-assets.varsitytutors.com/about/K6/Varsity+Tutors+6-12+Tutoring.pdf"
+          target="_blank"
+        >
+          <img
+            alt="Explore Our Tutoring"
+            class="membership-plan-collateral_coverImage__4v0i6w0"
+            data-nimg="1"
+            decoding="async"
+            height="0"
+            loading="lazy"
+            src="https://llt.imgix.net/v1/1699651596-collateral_fallback.png"
+            style="color: transparent;"
+            width="200"
+          />
+          <button
+            class="ButtonUnstyled-root relative rounded-full text-center hover:brightness-110 hover:shadow-button focus:outline-offset-[-4px] focus:outline-2 focus:outline active:brightness-95 py-2 px-8 font-semibold border-x border-y bg-white text-primary border-primary focus:bg-primary focus:text-white focus:outline-white disabled:bg-platinum disabled:text-disabled-control-color disabled:border-disabled-control-border"
+            tabindex="0"
+            type="button"
+          >
+            <span
+              class="opacity-100"
+            >
+              Explore Our Tutoring
+            </span>
+          </button>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+`;

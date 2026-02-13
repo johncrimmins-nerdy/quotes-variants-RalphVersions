@@ -1,0 +1,22 @@
+{
+  "name": "@nrdy-marketing-engine/avatar",
+  "version": "0.1.0",
+  "description": "An avatar component for NME.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "@blueshift-ui/data-display": "0.34.0"
+  },
+  "peerDependencies": {
+    "@emotion/react": "^11.11.1",
+    "@emotion/styled": "^11.11.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

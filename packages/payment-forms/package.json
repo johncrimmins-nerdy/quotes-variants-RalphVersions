@@ -1,0 +1,19 @@
+{
+  "name": "@nrdy-marketing-engine/payment-forms",
+  "version": "0.1.0",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "@iam4x/react-input-mask": "^3.0.0-alpha.3"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

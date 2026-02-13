@@ -1,0 +1,558 @@
+{
+  "took": 3,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 23,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": [
+      {
+        "_index": "catalog-items-v1",
+        "_type": "_doc",
+        "_id": "56184a80-bacd-400a-a668-f37d5a3b6404",
+        "_score": 29.88783,
+        "_source": {
+          "id": "56184a80-bacd-400a-a668-f37d5a3b6404",
+          "name": "Chemistry Class 0909PC",
+          "title": "Chemistry Class",
+          "title_formatted": "Chemistry Class",
+          "description": "Come learn the fundamentals of Chemistry! Students will be introduced to high school Chemistry and learn about elements, the perioditable, chemical reactions, and more.",
+          "description_formatted": "Come learn the fundamentals of Chemistry! Students will be introduced to high school Chemistry and learn about elements, the periodic table, chemical reactions, and more.",
+          "slug": "chemistry-9",
+          "e_commerce": true,
+          "days_of_week": [
+            "Monday",
+            "Wednesday",
+            "Friday"
+          ],
+          "start_dates": [
+            "2021-02-22T15:00:00Z",
+            "2021-03-08T22:00:00Z",
+            "2021-02-09T00:00:00Z",
+            "2021-03-15T17:00:00Z"
+          ],
+          "start_times": [
+            "1970-01-01T22:00:00Z",
+            "1970-01-01T21:00:00Z",
+            "1970-01-01T00:00:00Z",
+            "1970-01-01T17:00:00Z",
+            "1970-01-01T15:00:00Z",
+            "1970-01-01T14:00:00Z"
+          ],
+          "subjects": [
+            "Science"
+          ],
+          "business_units": [
+            "Courses"
+          ],
+          "price_cents": 18000,
+          "price_formatted": "$180.00",
+          "grades": [
+            "9th Grade",
+            "10th Grade"
+          ],
+          "grade_ranges": [
+            "Grades 9-12"
+          ],
+          "grade_full_range": "Grades 9-10",
+          "details_page": "https://www.varsitytutors.com/courses/chemistry-9/dp/56184a80-bacd-400a-a668-f37d5a3b6404",
+          "session_count": 12,
+          "session_per_week": 3,
+          "session_length_minutes": 60,
+          "week_count": 4,
+          "next_class_date": "2021-03-03T15:00:00Z",
+          "next_start_date": "2021-03-08",
+          "images": {
+            "product": {
+              "path": "",
+              "options": null,
+              "responsive_paths": {
+                "1x": "https://assets2.varsitytutors.com/vt-ecom-catalog-ui/images/products/Accelerating_Success_AP_Chemistry-1x.jpg",
+                "2x": "https://assets2.varsitytutors.com/vt-ecom-catalog-ui/images/products/Accelerating_Success_AP_Chemistry-2x.jpg"
+              },
+              "properties": null
+            }
+          },
+          "instructor_names": [
+            "Kevin"
+          ],
+          "in_stock": 1,
+          "class_size": [
+            "Small Group"
+          ],
+          "class_duration": "Short-term class",
+          "parent_group": [
+            "category-fall_selection-core_academic"
+          ],
+          "parent_tags": [
+            "category-fall_selection-core_academic"
+          ],
+          "child_items": [
+            {
+              "id": "3db80b7f-5b31-44e4-8a47-b9e99c5bbe4a",
+              "name": "Chemistry Class 0222PC9H",
+              "days_of_week": [
+                "Monday",
+                "Wednesday",
+                "Friday"
+              ],
+              "start_date": "2021-02-22T15:00:00Z",
+              "start_times": [
+                "1970-01-01T15:00:00Z",
+                "1970-01-01T14:00:00Z"
+              ],
+              "end_date": "2021-03-19T14:00:00Z",
+              "end_times": [
+                "1970-01-01T16:00:00Z",
+                "1970-01-01T15:00:00Z"
+              ],
+              "available_quantity": 14,
+              "capacity": 15,
+              "duration_seconds": 43200,
+              "in_stock": true,
+              "instructor_name": ""
+            },
+            {
+              "id": "4343a3b7-775c-40e5-9b08-a3c77ccd0c65",
+              "name": "Chemistry Class 0308PC4H",
+              "days_of_week": [
+                "Monday",
+                "Wednesday",
+                "Friday"
+              ],
+              "start_date": "2021-03-08T22:00:00Z",
+              "start_times": [
+                "1970-01-01T21:00:00Z",
+                "1970-01-01T22:00:00Z"
+              ],
+              "end_date": "2021-04-02T21:00:00Z",
+              "end_times": [
+                "1970-01-01T23:00:00Z",
+                "1970-01-01T22:00:00Z"
+              ],
+              "available_quantity": 15,
+              "capacity": 15,
+              "duration_seconds": 43200,
+              "in_stock": true,
+              "instructor_name": ""
+            },
+            {
+              "id": "6cdaad1e-f9ed-4ca7-960e-cda257669ba7",
+              "name": "Chemistry Class 0208PC6H",
+              "days_of_week": [
+                "Monday",
+                "Wednesday",
+                "Friday"
+              ],
+              "start_date": "2021-02-09T00:00:00Z",
+              "start_times": [
+                "1970-01-01T00:00:00Z"
+              ],
+              "end_date": "2021-03-09T00:00:00Z",
+              "end_times": [
+                "1970-01-01T01:00:00Z"
+              ],
+              "available_quantity": 13,
+              "capacity": 15,
+              "duration_seconds": 43200,
+              "in_stock": true,
+              "instructor_name": ""
+            },
+            {
+              "id": "9d240801-bd2c-44d0-816c-65ff1be141df",
+              "name": "Chemistry Class 0315PC12H",
+              "days_of_week": [
+                "Monday",
+                "Wednesday",
+                "Friday"
+              ],
+              "start_date": "2021-03-15T17:00:00Z",
+              "start_times": [
+                "1970-01-01T17:00:00Z"
+              ],
+              "end_date": "2021-04-09T17:00:00Z",
+              "end_times": [
+                "1970-01-01T18:00:00Z"
+              ],
+              "available_quantity": 15,
+              "capacity": 15,
+              "duration_seconds": 43200,
+              "in_stock": true,
+              "instructor_name": ""
+            }
+          ]
+        },
+        "sort": [
+          29.88783,
+          "56184a80-bacd-400a-a668-f37d5a3b6404"
+        ]
+      },
+      {
+        "_index": "catalog-items-v1",
+        "_type": "_doc",
+        "_id": "d1786ae0-fad7-4657-a2f4-6a78a96ae905",
+        "_score": 23.971565,
+        "_source": {
+          "id": "d1786ae0-fad7-4657-a2f4-6a78a96ae905",
+          "name": "Chemistry: Intro to the Periodic Table",
+          "title": "Chemistry: Intro to the Periodic Table",
+          "title_formatted": "Chemistry: Intro to the Periodic Table",
+          "description": "Learn the basics of the Periodic Table. This class will provide an overview of the different parts of the Periodic Table and basic understanding of different elements.",
+          "description_formatted": "Learn the basics of the Periodic Table. This class will provide an overview of the different parts of the Periodic Table and basic understanding of different elements.",
+          "slug": "chemistry-periodic-table-snk",
+          "e_commerce": true,
+          "days_of_week": [
+            "Monday"
+          ],
+          "start_dates": [
+            "2021-03-15T17:00:00Z",
+            "2021-03-08T19:00:00Z"
+          ],
+          "start_times": [
+            "1970-01-01T17:00:00Z",
+            "1970-01-01T19:00:00Z"
+          ],
+          "subjects": [
+            "Science"
+          ],
+          "business_units": [
+            "Courses"
+          ],
+          "price_cents": 1500,
+          "price_formatted": "$15.00",
+          "grades": [
+            "7th Grade",
+            "8th Grade",
+            "9th Grade"
+          ],
+          "grade_ranges": [
+            "Grades 6-8",
+            "Grades 9-12"
+          ],
+          "grade_full_range": "Grades 7-9",
+          "details_page": "https://www.varsitytutors.com/courses/chemistry-periodic-table-snk/dp/d1786ae0-fad7-4657-a2f4-6a78a96ae905",
+          "session_count": 1,
+          "session_per_week": 1,
+          "session_length_minutes": 60,
+          "week_count": 1,
+          "next_class_date": "2021-03-08T19:00:00Z",
+          "next_start_date": "2021-03-08",
+          "images": {
+            "product": {
+              "path": "",
+              "options": null,
+              "responsive_paths": {
+                "1x": "https://assets2.varsitytutors.com/vt-ecom-catalog-ui/images/products/Science-1x.jpg",
+                "2x": "https://assets2.varsitytutors.com/vt-ecom-catalog-ui/images/products/Science-2x.jpg"
+              },
+              "properties": null
+            }
+          },
+          "instructor_names": [
+            "TBD"
+          ],
+          "in_stock": 1,
+          "class_size": [
+            "Small Group"
+          ],
+          "class_duration": "One-time class",
+          "parent_group": [],
+          "child_items": [
+            {
+              "id": "1806340c-979c-4af5-97b6-ec12b112118a",
+              "name": "Chemistry: Intro to the Periodic Table 0315PC12M",
+              "days_of_week": [
+                "Monday"
+              ],
+              "start_date": "2021-03-15T17:00:00Z",
+              "start_times": [
+                "1970-01-01T17:00:00Z"
+              ],
+              "end_date": "2021-03-15T17:00:00Z",
+              "end_times": [
+                "1970-01-01T18:00:00Z"
+              ],
+              "available_quantity": 14,
+              "capacity": 15,
+              "duration_seconds": 3600,
+              "in_stock": true,
+              "instructor_name": ""
+            },
+            {
+              "id": "41d08989-b737-4a40-8ab3-d35ba5dc38ad",
+              "name": "Chemistry: Intro to the Periodic Table 0308PC1M",
+              "days_of_week": [
+                "Monday"
+              ],
+              "start_date": "2021-03-08T19:00:00Z",
+              "start_times": [
+                "1970-01-01T19:00:00Z"
+              ],
+              "end_date": "2021-03-08T19:00:00Z",
+              "end_times": [
+                "1970-01-01T20:00:00Z"
+              ],
+              "available_quantity": 15,
+              "capacity": 15,
+              "duration_seconds": 3600,
+              "in_stock": true,
+              "instructor_name": ""
+            }
+          ]
+        },
+        "sort": [
+          23.971565,
+          "d1786ae0-fad7-4657-a2f4-6a78a96ae905"
+        ]
+      },
+      {
+        "_index": "catalog-items-v1",
+        "_type": "_doc",
+        "_id": "0f886315-391f-4381-83b8-1a2bed74d002",
+        "_score": 10.161477,
+        "_source": {
+          "id": "0f886315-391f-4381-83b8-1a2bed74d002",
+          "name": "The Chemistry of Cold",
+          "title": "The Chemistry of Cold",
+          "title_formatted": "The Chemistry of Cold",
+          "description": "What's the coolest thing about chemistry? It may just be coldness itself. Develop a fascination for freezing as you explore the science of dry ice, liquid nitrogen, as well as some uniquely “chilly” chemical reactions. Join TikTok's most famous chemistry teacher for the coolest chemistry class you've ever taken...just be sure to wear a sweater.",
+          "description_formatted": "What's the coolest thing about chemistry? It may just be coldness itself. Develop a fascination for freezing as you explore the science of dry ice, liquid nitrogen, as well as some uniquely “chilly” chemical reactions. Join TikTok's most famous chemistry teacher for the coolest chemistry class you've ever taken...just be sure to wear a sweater.",
+          "slug": "star-phil-cook-cold-chemistry",
+          "e_commerce": true,
+          "days_of_week": [],
+          "start_dates": [],
+          "start_times": [],
+          "subjects": [
+            "Chemistry"
+          ],
+          "business_units": [
+            "VSD",
+            "Celebrity"
+          ],
+          "price_cents": 0,
+          "price_formatted": "$0.00",
+          "grades": [
+            "7th Grade",
+            "8th Grade",
+            "9th Grade",
+            "10th Grade",
+            "11th Grade",
+            "12th Grade"
+          ],
+          "grade_ranges": [
+            "Grades 6-8",
+            "Grades 9-12"
+          ],
+          "grade_full_range": "Grades 7-12",
+          "details_page": "https://www.varsitytutors.com/courses/star-phil-cook-cold-chemistry/dp/0f886315-391f-4381-83b8-1a2bed74d002",
+          "session_count": 1,
+          "session_per_week": 1,
+          "session_length_minutes": 45,
+          "week_count": 1,
+          "images": {
+            "hero": {
+              "path": "vt/phil-cook-dec-hero.jpg",
+              "options": null,
+              "responsive_paths": null,
+              "properties": null
+            },
+            "hero_mobile": {
+              "path": "vt/phil-cook-dec-hero.jpg",
+              "options": null,
+              "responsive_paths": null,
+              "properties": null
+            },
+            "product": {
+              "path": "",
+              "options": null,
+              "responsive_paths": {
+                "1x": "https://assets2.varsitytutors.com/vt-ecom-catalog-ui/images/products/phil_cook_dec_coursecard-1x.jpg",
+                "2x": "https://assets2.varsitytutors.com/vt-ecom-catalog-ui/images/products/phil_cook_dec_coursecard-2x.jpg"
+              },
+              "properties": null
+            }
+          },
+          "instructor_names": [
+            "Phil Cook"
+          ],
+          "in_stock": 0,
+          "class_size": [
+            "Large Group"
+          ],
+          "class_duration": "One-time class",
+          "parent_group": [
+            "category-manual_setup",
+            "curation_list-stem_success_series"
+          ],
+          "parent_tags": [
+            "category-manual_setup",
+            "curation_list-stem_success_series"
+          ]
+        },
+        "sort": [
+          10.161477,
+          "0f886315-391f-4381-83b8-1a2bed74d002"
+        ]
+      },
+      {
+        "_index": "catalog-items-v1",
+        "_type": "_doc",
+        "_id": "66c062cb-1f2c-4754-a9af-b9b78b577c58",
+        "_score": 9.106292,
+        "_source": {
+          "id": "66c062cb-1f2c-4754-a9af-b9b78b577c58",
+          "name": "Biology and Chemistry Are For Everyone",
+          "title": "Biology & Chemistry Are For Everyone",
+          "title_formatted": "Biology & Chemistry Are For Everyone",
+          "description": "In this class, students will learn important biology and chemistry concepts through demonstrations of how that content is relevant to day to day life. Emphasis will be placed on concepts that students can see, feel, and experiment with at home in order to make these topics relevant and relatable.",
+          "description_formatted": "In this class, students will learn important biology and chemistry concepts through demonstrations of how that content is relevant to day to day life. Emphasis will be placed on concepts that students can see, feel, and experiment with at home in order to make these topics relevant and relatable.",
+          "slug": "biology-and-chemistry-are-for-everyone-vsd",
+          "e_commerce": true,
+          "days_of_week": [],
+          "start_dates": [],
+          "start_times": [],
+          "subjects": [
+            "Science"
+          ],
+          "business_units": [
+            "VSD"
+          ],
+          "price_cents": 0,
+          "price_formatted": "$0.00",
+          "grades": [
+            "7th Grade",
+            "8th Grade",
+            "9th Grade",
+            "10th Grade",
+            "11th Grade",
+            "12th Grade"
+          ],
+          "grade_ranges": [
+            "Grades 6-8",
+            "Grades 9-12"
+          ],
+          "grade_full_range": "Grades 7-12",
+          "details_page": "https://www.varsitytutors.com/courses/biology-and-chemistry-are-for-everyone-vsd/dp/66c062cb-1f2c-4754-a9af-b9b78b577c58",
+          "session_count": 12,
+          "session_per_week": 2,
+          "session_length_minutes": 60,
+          "week_count": 6,
+          "images": {
+            "hero": {
+              "path": "https://vt-assets-st.s3-us-west-2.amazonaws.com/vt-ecom-catalog-ui/images/default@2x.jpg",
+              "options": [
+                "https://vt-assets-st.s3-us-west-2.amazonaws.com/vt-ecom-catalog-ui/images/default@2x.jpg"
+              ],
+              "responsive_paths": null,
+              "properties": null
+            },
+            "product": {
+              "path": "",
+              "options": null,
+              "responsive_paths": {
+                "1x": "https://assets2.varsitytutors.com/vt-ecom-catalog-ui/images/products/Biology_and_Chemistry_Are_For_Everyone-1x.jpg",
+                "2x": "https://assets2.varsitytutors.com/vt-ecom-catalog-ui/images/products/Biology_and_Chemistry_Are_For_Everyone-2x.jpg"
+              },
+              "properties": null
+            }
+          },
+          "instructor_names": [
+            "Derek D."
+          ],
+          "in_stock": 0,
+          "class_size": [
+            "Large Group"
+          ],
+          "class_duration": "Short-term class",
+          "parent_group": []
+        },
+        "sort": [
+          9.106292,
+          "66c062cb-1f2c-4754-a9af-b9b78b577c58"
+        ]
+      },
+      {
+        "_index": "catalog-items-v1",
+        "_type": "_doc",
+        "_id": "a97a6194-984f-4ba2-9e2a-29e213925f31",
+        "_score": 8.189286,
+        "_source": {
+          "id": "a97a6194-984f-4ba2-9e2a-29e213925f31",
+          "name": "How to Rock AP Chemistry ",
+          "title": "How to Rock AP Chemistry ",
+          "title_formatted": "How to Rock AP Chemistry ",
+          "description": "Atomic theory, equilibrium, thermodynamics, and more. We’ll help you refresh your knowledge and be ready.\n",
+          "description_formatted": "Atomic theory, equilibrium, thermodynamics, and more. We’ll help you refresh your knowledge and be ready.\n",
+          "slug": "How-to-Rock-AP-Chemistry",
+          "e_commerce": true,
+          "days_of_week": [],
+          "start_dates": [],
+          "start_times": [],
+          "subjects": [
+            "Test Prep"
+          ],
+          "business_units": [
+            "Courses"
+          ],
+          "price_cents": 19900,
+          "price_formatted": "$199.00",
+          "grades": [
+            "9th Grade",
+            "10th Grade",
+            "11th Grade",
+            "12th Grade"
+          ],
+          "grade_ranges": [
+            "Grades 9-12"
+          ],
+          "grade_full_range": "Grades 9-12",
+          "details_page": "https://www.varsitytutors.com/courses/How-to-Rock-AP-Chemistry/dp/a97a6194-984f-4ba2-9e2a-29e213925f31",
+          "session_count": 4,
+          "session_per_week": 4,
+          "session_length_minutes": 120,
+          "week_count": 1,
+          "images": {
+            "hero": {
+              "path": "https://vt-assets-st.s3-us-west-2.amazonaws.com/vt-ecom-catalog-ui/images/default@2x.jpg",
+              "options": [
+                "https://vt-assets-st.s3-us-west-2.amazonaws.com/vt-ecom-catalog-ui/images/default@2x.jpg"
+              ],
+              "responsive_paths": null,
+              "properties": null
+            },
+            "product": {
+              "path": "",
+              "options": null,
+              "responsive_paths": {
+                "1x": "https://assets2.varsitytutors.com/vt-ecom-catalog-ui/images/products/How_to_Rock_AP_Chemistry-1x.jpg",
+                "2x": "https://assets2.varsitytutors.com/vt-ecom-catalog-ui/images/products/How_to_Rock_AP_Chemistry-2x.jpg"
+              },
+              "properties": null
+            }
+          },
+          "instructor_names": [
+            "Nick Roe"
+          ],
+          "in_stock": 0,
+          "class_size": [
+            "Small Group"
+          ],
+          "class_duration": "Short-term class",
+          "parent_group": []
+        },
+        "sort": [
+          8.189286,
+          "a97a6194-984f-4ba2-9e2a-29e213925f31"
+        ]
+      }
+    ]
+  }
+}

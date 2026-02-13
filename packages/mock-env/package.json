@@ -1,0 +1,10 @@
+{
+  "name": "@nrdy-marketing-engine/mock-env",
+  "version": "0.1.0",
+  "description": "Allows a jest group to mock the environment variables.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

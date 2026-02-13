@@ -1,0 +1,34 @@
+{
+  "name": "@nrdy-marketing-engine/hotmath",
+  "version": "0.1.0",
+  "description": "Package that handles rendering Hotmath pages.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/apps-bar": "file:../apps-bar",
+    "@nrdy-marketing-engine/call-now-banner": "file:../call-now-banner",
+    "@nrdy-marketing-engine/components": "file:../components",
+    "@nrdy-marketing-engine/footer": "file:../footer",
+    "@nrdy-marketing-engine/internal-links": "file:../internal-links",
+    "@nrdy-marketing-engine/layouts": "file:../layouts",
+    "@nrdy-marketing-engine/navbar": "file:../navbar",
+    "@nrdy-marketing-engine/newrelic": "file:../newrelic",
+    "@nrdy-marketing-engine/nsp": "file:../nsp",
+    "@nrdy-marketing-engine/nsp-component": "file:../nsp-component",
+    "@nrdy-marketing-engine/structured-data": "file:../structured-data",
+    "@nrdy-marketing-engine/use-fixed-navbar": "file:../use-fixed-navbar"
+  },
+  "devDependencies": {
+    "@nrdy-marketing-engine/structured-text": "file:../structured-text"
+  }
+}

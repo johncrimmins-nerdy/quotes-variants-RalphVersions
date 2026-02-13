@@ -1,0 +1,22 @@
+{
+  "name": "@nrdy-marketing-engine/image-card",
+  "version": "0.1.0",
+  "description": "a package for the image card component. It will render a card with a full bleed image + content text",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@nrdy-marketing-engine/components": "file:../components",
+    "@nrdy-marketing-engine/grid-container": "file:../grid-container",
+    "@nrdy-marketing-engine/structured-text": "file:../structured-text"
+  }
+}

@@ -1,0 +1,231 @@
+name: Staging Deployment
+
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+
+env:
+  VT_GITHUB_TOKEN: ${{ secrets.VT_GITHUB_TOKEN }}
+  ENVIRONMENT: st
+  GEMFURY_TOKEN: ${{ secrets.GEMFURY_TOKEN }}
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  unit_tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: '.nvmrc'
+          cache: npm
+      - run: npm i -g npm@9.4.2
+      - name: Install dependencies
+        run: npm ci
+      - name: 🧪 Jest Unit testing
+        run: npm run test -- --maxWorkers=2 --ci --silent
+
+      - name: 📦 Verify Linting and Typescript
+        run: npm run lint
+
+      - name: SonarQube Scan
+        uses: sonarsource/sonarqube-scan-action@v3.0.0
+        with:
+          args: >
+            -Dsonar.projectVersion=${{ github.sha }}
+            -Dsonar.scm.provider=git
+            -Dsonar.sourceEncoding=UTF-8
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+          SONAR_HOST_URL: ${{ secrets.SONAR_HOST_URL }}
+
+  build-staging:
+    name: Build staging
+    uses: varsitytutors/vt-workflows/.github/workflows/docker_build_publish.yaml@v4
+    with:
+      publish-to-artifactory: false
+      publish-to-ghcr: true
+      name: nrdy-marketing-engine-st
+      dockerfile: packages/organic/helm/Dockerfile
+      build-args: |
+        ENVIRONMENT=st
+    secrets:
+      VT_GITHUB_USER: ${{ secrets.VT_GITHUB_USER }}
+      VT_GITHUB_TOKEN: ${{ secrets.VT_GITHUB_TOKEN }}
+      # we have to provide a secret to the docker_build_publish workflow even though it's not being used.
+      # this needs to be removed when Blueshift moves out of gemfury into github packages.
+      ARTIFACTORY_ACCESS_TOKEN: dummy
+      GEMFURY_TOKEN: ${{ secrets.GEMFURY_TOKEN }}
+
+  build-production:
+    name: Build production
+    uses: varsitytutors/vt-workflows/.github/workflows/docker_build_publish.yaml@v4
+    with:
+      name: nrdy-marketing-engine
+      dockerfile: packages/organic/helm/Dockerfile
+      publish-to-artifactory: false
+      publish-to-ghcr: true
+      build-args: |
+        ENVIRONMENT=pr
+    secrets:
+      VT_GITHUB_USER: ${{ secrets.VT_GITHUB_USER }}
+      VT_GITHUB_TOKEN: ${{ secrets.VT_GITHUB_TOKEN }}
+      # we have to provide a secret to the docker_build_publish workflow even though it's not being used.
+      # this needs to be removed when Blueshift moves out of gemfury into github packages.
+      ARTIFACTORY_ACCESS_TOKEN: dummy
+      GEMFURY_TOKEN: ${{ secrets.GEMFURY_TOKEN }}
+
+  copy-assets:
+    name: Build assets
+    runs-on: ubuntu-latest
+    needs: build-staging
+    environment: staging
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure AWS Credentials For Staging
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::276760292304:role/nerdy-deployment-role
+          aws-region: us-west-2
+          unset-current-credentials: true
+
+      - name: Login to GitHub Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ secrets.VT_GITHUB_USER }}
+          password: ${{ secrets.VT_GITHUB_TOKEN }}
+
+      - name: Pull staging container and copy assets
+        run: |
+          # Pull the staging container
+          tag="${{ needs.build-staging.outputs.ghcr-image }}:${{ needs.build-staging.outputs.ghcr-tag }}"
+          docker pull ${tag}
+          CONTAINER=$(docker create ${tag})
+          mkdir -p ./static/_next/static
+          docker cp ${CONTAINER}:/app/packages/organic/.next/static ./static/_next
+          # Clean up container
+          docker rm ${CONTAINER}
+        id: compile-staging-assets
+
+      - name: Copy assets to s3 st
+        run: aws s3 cp './static' 's3://vt-assets-st/nrdy-marketing-engine/' --recursive --cache-control public,max-age=31536000,immutable
+        
+      - name: Pull production container and copy assets
+        run: |
+          # Pull the production container
+          tag="ghcr.io/varsitytutors/nrdy-marketing-engine:${GITHUB_SHA}"
+          docker pull ${tag}
+          CONTAINER=$(docker create ${tag})
+          # Clear directory and recreate it
+          rm -rf ./static
+          mkdir -p ./static/_next/static
+          docker cp ${CONTAINER}:/app/packages/organic/.next/static ./static/_next
+          # Clean up container
+          docker rm ${CONTAINER}
+        id: compile-production-assets
+        
+      - name: Configure AWS Credentials For Production
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::057727971160:role/nerdy-deployment-role
+          aws-region: us-west-2
+          unset-current-credentials: true
+          
+      - name: Copy assets to s3 pr
+        run: aws s3 cp './static' 's3://vt-assets-pr/nrdy-marketing-engine/' --recursive --cache-control public,max-age=31536000,immutable
+
+  deploy-staging:
+    needs:
+      - build-staging
+      - copy-assets
+    uses: varsitytutors/vt-workflows/.github/workflows/deploy.yaml@v6
+    name: Deploy to k8s
+    with:
+      releaseName: nrdy-marketing-engine-st
+      namespace: mex-st
+      tag: ${{ needs.build-staging.outputs.ghcr-tag }}
+      overrideFile: ./packages/organic/helm/staging-values.yml
+      helmChart: ./packages/organic/helm
+    secrets:
+      k8s-url: ${{ secrets.NRDY_K8S_ST_V2_ENDPOINT }}
+      k8s-secret: ${{ secrets.NRDY_K8S_ST_V2_TOKEN }}
+
+  deploy-storybook:
+    name: Deploy to storybook
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::276760292304:role/nerdy-deployment-role
+          aws-region: us-west-2
+          unset-current-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: '.nvmrc'
+          cache: npm
+      - run: npm i -g npm@9.4.2
+      - name: Install dependencies
+        run: npm ci
+      - name: Build storybook
+        run: npx env-cmd -f .env.st --fallback --no-override npm run storybook:build
+      - name: Copy storybook to s3 st
+        run: aws s3 cp './packages/storybook/storybook-static' 's3://vt-assets-st/nrdy-marketing-engine/storybook-static/' --recursive
+
+  end-to-end-tests:
+    environment: Staging
+    continue-on-error: true
+    needs:
+      - deploy-staging
+    runs-on: ubuntu-latest
+    steps:
+    - name: Run Ghost Inspector Suite - Checkout
+      uses: docker://ghostinspector/cli
+      with:
+        # 654d2d7b4ee1df25e0c65f7b - Suite id https://app.ghostinspector.com/suites/654d2d7b4ee1df25e0c65f7b
+        args: suite execute 654d2d7b4ee1df25e0c65f7b --apiKey ${{ secrets.GHOST_INSPECTOR_API_KEY }} --errorOnFail
+    - name: Run Ghost Inspector Suite - Future Quotes
+      uses: docker://ghostinspector/cli
+      with:
+        # 657cb7583a4997968345ec85 - Suite id https://app.ghostinspector.com/suites/657cb7583a4997968345ec85
+        args: suite execute 657cb7583a4997968345ec85 --apiKey ${{ secrets.GHOST_INSPECTOR_API_KEY }} --errorOnFail
+
+  notify-newrelic:
+    name: New Relic Notify Staging Deployment
+    runs-on: ubuntu-latest
+    if: ${{ success() }}
+    needs: [deploy-storybook, deploy-staging]
+    steps:
+      - name: Create New Relic deployment marker
+        uses: newrelic/deployment-marker-action@v1
+        with:
+          apiKey: ${{ secrets.NEW_RELIC_API_KEY }}
+          accountId: ${{ secrets.NEW_RELIC_ACCOUNT_ID }}
+          applicationId: 923608502
+          revision: "${{ github.ref_name }}-(${{github.sha}})"
+          deeplink: https://github.com/varsitytutors/nrdy-marketing-engine/commit/${{ github.sha }}
+          commit: ${{ github.sha }}
+
+  on-failure:
+    name: Send failure notification
+    runs-on: ubuntu-latest
+    needs: [unit_tests, build-staging, build-production, deploy-staging, deploy-storybook]
+    if: failure()
+    steps:
+      - name: Slack Notify Failed
+        uses: rtCamp/action-slack-notify@v2.3.0
+        env:
+          SLACK_CHANNEL: mex-deployments
+          SLACK_COLOR: '#e40013'
+          SLACK_ICON: https://www.varsitytutors.com/favicon.png
+          SLACK_MESSAGE: Staging deployment failed (nrdy-marketing-engine)
+          SLACK_TITLE: Deployment
+          SLACK_USERNAME: mex
+          MSG_MINIMAL: true
+          SLACK_WEBHOOK: ${{ secrets.MEX_DEPLOYMENTS_SLACK_WEBHOOK }}

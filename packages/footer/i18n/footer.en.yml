@@ -1,0 +1,252 @@
+en:
+  footer:
+    copyright: Varsity Tutors © 2007 - %year% All Rights Reserved
+    disclaimer: |
+      Names of standardized tests are owned by the trademark holders and are not affiliated with Varsity Tutors LLC.
+
+      Media outlet trademarks are owned by the respective media outlets and are not affiliated with Varsity Tutors.
+
+      Award-Winning claim based on CBS Local and Houston Press awards.
+
+      Varsity Tutors does not have affiliation with universities mentioned on its website.
+
+      Varsity Tutors connects learners with a variety of experts and professionals. Tutors, instructors, experts, educators, and other professionals on the platform are independent contractors, who use their own styles, methods, and materials and create their own lesson plans based upon their experience, professional judgment, and the learners with whom they engage.
+
+      ¹ Lee, J.Y. (2013). “Private tutoring and its impact on students' academic achievement, formal schooling, and educational inequality in Korea.” Unpublished doctoral thesis. Columbia University.
+
+    do_not_sell: Do Not Sell My Personal Information
+
+  seo_footer:
+    navigation:
+      about:
+        text: Varsity Tutors
+        items:
+          online:
+            text: Online Tutoring
+            href: '/online-tutoring'
+          mobile:
+            text: Mobile Tutoring App
+            href: '/mobile-tutoring'
+          instant:
+            text: Instant Tutoring
+            href: '/instant-tutoring'
+          reviews:
+            text: Reviews and Testimonials
+            href: '/reviews'
+          how_we_operate:
+            text: How We Operate
+            href: '/how-we-operate'
+          honor_code:
+            text: Honor Code
+            href: '/honor_code'
+      company:
+        text: Our Company
+        items:
+          team:
+            text: Our Team
+            href: '/aboutus'
+          partnerships:
+            text: Corporate Solutions
+            href: '/partnerships'
+          jobs:
+            text: Tutoring Jobs
+            href: '/tutoring-jobs'
+          careers:
+            text: Careers
+            href: '/careers'
+      resources:
+        text: Free Resources
+        items:
+          - text: Tests, Problems & Flashcards
+            href: '/practice-tests'
+          - text: Classroom Assessment Tools
+            href: '/classroom-assessment'
+          - text: Mobile Applications
+            href: '/apps'
+          - text: College Scholarship
+            href: '/college-scholarship'
+          - text: Admissions Blog
+            href: '/blog'
+          - text: Test Prep Books
+            href: '/books'
+          - text: Web English Teacher
+            href: '/englishteacher'
+          - text: Early America
+            href: '/earlyamerica'
+          - text: Hotmath
+            href: '/hotmath'
+          - text: Aplusmath
+            href: '/aplusmath'
+      subjects:
+        text: Top Subjects
+        items:
+          - text: ACT Tutors
+            href: '/act-tutors'
+          - text: Algebra Tutors
+            href: '/algebra-tutors'
+          - text: AP Tutors
+            href: '/ap-tutors'
+          - text: Biology Tutors
+            href: '/biology-tutors'
+          - text: Calculus Tutors
+            href: '/calculus-tutors'
+          - text: Chemistry Tutors
+            href: '/chemistry-tutors'
+          - text: Coding Tutors
+            href: '/coding-tutors'
+          - text: College Application Essays Tutors
+            href: '/college_application_essays-tutors'
+          - text: Computer Science Tutors
+            href: '/computer_science-tutors'
+          - text: Elementary Tutors
+            href: '/elementary-tutors'
+          - text: French Tutors
+            href: '/french-tutors'
+          - text: Geometry Tutors
+            href: '/geometry-tutors'
+          - text: German Tutors
+            href: '/german-tutors'
+          - text: GMAT Tutors
+            href: '/gmat-tutors'
+          - text: Grammar Tutors
+            href: '/grammar_and_mechanics-tutors'
+          - text: GRE Tutors
+            href: '/gre-tutors'
+          - text: ISEE Tutors
+            href: '/isee-tutors'
+          - text: LSAT Tutors
+            href: '/lsat-tutors'
+          - text: MCAT Tutors
+            href: '/mcat-tutors'
+          - text: Math Tutors
+            href: '/math-tutors'
+          - text: NCLEX Tutors
+            href: '/nclex-tutors'
+          - text: Nursing Tutors
+            href: '/nursing-tutors'
+          - text: Organic Chemistry Tutors
+            href: '/organic_chemistry-tutors'
+          - text: Physics Tutors
+            href: '/physics-tutors'
+          - text: Pre-Calculus Tutors
+            href: '/pre_calculus-tutors'
+          - text: PSAT Tutors
+            href: '/psat-tutors'
+          - text: Python Tutors
+            href: '/python-tutors'
+          - text: Real Estate License Tutors
+            href: '/real_estate_license-tutors'
+          - text: Reading Tutors
+            href: '/reading-tutors'
+          - text: SAT Math Tutors
+            href: '/sat_math-tutors'
+          - text: SAT Tutors
+            href: '/sat-tutors'
+          - text: Spanish Tutors
+            href: '/spanish-tutors'
+          - text: SSAT Tutors
+            href: '/ssat-tutors'
+          - text: Statistics Tutors
+            href: '/statistics-tutors'
+          - text: Test Prep Tutors
+            href: '/test_prep-tutors'
+          - text: Writing Tutors
+            href: '/writing-tutors'
+      locations:
+        text: Top Locations
+        items:
+          - text: Atlanta Tutoring
+            href: '/tutoring-atlanta'
+          - text: Boston Tutoring
+            href: '/tutoring-boston'
+          - text: Brooklyn Tutoring
+            href: '/tutoring-brooklyn'
+          - text: Chicago Tutoring
+            href: '/tutoring-chicago'
+          - text: Chicago Math Tutors
+            href: '/math-tutors-chicago'
+          - text: Dallas Tutoring
+            href: '/tutoring-dallas_fort_worth'
+          - text: Denver Tutoring
+            href: '/tutoring-denver'
+          - text: Houston Tutoring
+            href: '/tutoring-houston'
+          - text: Kansas City Tutoring
+            href: '/tutoring-kansas_city'
+          - text: Los Angeles Tutoring
+            href: '/tutoring-los_angeles'
+          - text: Los Angeles Math Tutors
+            href: '/math-tutors-los_angeles'
+          - text: Miami Tutoring
+            href: '/tutoring-miami'
+          - text: Montreal Tutoring
+            href: '/ca/tutoring-montreal'
+          - text: New York City Tutoring
+            href: '/tutoring-new_york_city'
+          - text: New York City Math Tutors
+            href: '/math-tutors-new_york_city'
+          - text: Philadelphia Tutoring
+            href: '/tutoring-philadelphia'
+          - text: Phoenix Tutoring
+            href: '/tutoring-phoenix'
+          - text: San Diego Tutoring
+            href: '/tutoring-san_diego'
+          - text: San Francisco Tutoring
+            href: '/tutoring-san_francisco'
+          - text: Seattle Tutoring
+            href: '/tutoring-seattle'
+          - text: St. Louis Tutoring
+            href: '/tutoring-st_louis'
+          - text: Toronto Tutoring
+            href: '/ca/tutoring-toronto'
+          - text: Vancouver Tutoring
+            href: '/ca/tutoring-vancouver'
+          - text: Washington DC Tutoring
+            href: '/tutoring-washington_dc'
+      grade_level:
+        text: Tutoring By Grade Level
+        items:
+          - text: Kindergarten Tutoring
+            href: '/kindergarten_readiness-tutors'
+          - text: 1st Grade Tutoring
+            href: '/1st_grade-tutors'
+          - text: 2nd Grade Tutoring
+            href: '/2nd_grade-tutors'
+          - text: 3rd Grade Tutoring
+            href: '/3rd_grade-tutors'
+          - text: 4th Grade Tutoring
+            href: '/4th_grade-tutors'
+          - text: 5th Grade Tutoring
+            href: '/5th_grade-tutors'
+          - text: 6th Grade Tutoring
+            href: '/6th_grade-tutors'
+          - text: 7th Grade Tutoring
+            href: '/7th_grade-tutors'
+          - text: 8th Grade Tutoring
+            href: '/8th_grade-tutors'
+          - text: High School Tutoring
+            href: '/high_school-tutors'
+          - text: College Tutoring
+            href: '/college-tutors'
+    legals:
+      disclaimer:
+        text: Show Disclaimer
+        href: javascript:void(0)
+      privacy:
+        text: Privacy
+        href: '/privacy'
+      terms:
+        text: Terms of Use
+        href: '/terms-of-use'
+      nerdy:
+        text: a Nerdy company
+        href: https://www.nerdy.com
+      sitemap:
+        text: Sitemap
+        href: '/sitemap'
+      accessibility:
+        text: Accessibility
+        href: "/accessibility"
+      login:
+        text: Sign In
+        href: '/login'

@@ -1,0 +1,52 @@
+name: Invalidate Cloudfront
+
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        type: choice
+        description: 'Environment'
+        default: 'staging'
+        options: 
+          - staging
+          - production
+      path:
+        type: choice
+        description: 'Path to invalidate'
+        options: 
+          - nme/future-quote
+          - nme/*
+
+env:
+  ARN_ROLE_ID: ${{ inputs.environment == 'staging' && '276760292304' || '057727971160' }} 
+  DISTRIBUTION_ID: ${{ inputs.environment == 'staging' && 'EDED80L4R1PPK' || 'E3U24GBOLU0ARL' }}
+
+jobs:
+  invalidate-cloudfront:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - name: Configure AWS Credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::${{ env.ARN_ROLE_ID }}:role/nerdy-deployment-role
+          aws-region: us-west-2
+          unset-current-credentials: true
+
+      - name: Invalidate CloudFront
+        run: |
+          {
+            echo 'INVALIDATION_OUTPUT<<EOF'
+            aws cloudfront create-invalidation --distribution-id ${{ env.DISTRIBUTION_ID }} --paths "/${{ github.event.inputs.path }}" --region "us-west-2" --output json
+            echo 'EOF'
+          } > "$GITHUB_ENV"
+
+      - uses: actions/checkout@v4
+      
+      - name: Wait for Invalidation to Complete
+        env: 
+          DISTRIBUTION_ID: ${{ env.DISTRIBUTION_ID }}
+          INVALIDATION_ID: ${{ fromJson(env.INVALIDATION_OUTPUT).Invalidation.Id }}
+        run: .github/workflows/wait-for-invalidation.sh

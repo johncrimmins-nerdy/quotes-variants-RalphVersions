@@ -1,0 +1,54 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<CallNowBanner /> renders 1`] = `
+<div>
+  <div
+    class="content-center bg-white mx-auto h-[62px] py-4 md:grid w-full justify-center shadow xl:bg-primary sticky z-[9] top-header-height"
+  >
+    <nav
+      class="button-wrapper gap-2 flex"
+    >
+      <a
+        href="tel:+18888880446"
+      >
+        <button
+          class="ButtonUnstyled-root relative rounded-full text-center hover:shadow-button focus:outline-offset-[-4px] focus:outline active:brightness-95 font-semibold border-x border-y bg-primary text-primary-contrast border-transparent hover:border-primary focus:bg-primary focus:text-white focus:outline-white disabled:bg-platinum disabled:text-disabled-control-color disabled:border-transparent ml-2 order-2 focus:outline-0 px-4 py-[0.35rem] hover:bg-primary hover:text-white hover:brightness-100 xl:order-1:py-[0.25rem] xl:hover:shadow-transparent"
+          tabindex="0"
+          type="button"
+        >
+          <span
+            class="opacity-100"
+          >
+            <span
+              class="flex items-center text-sm"
+            >
+              <svg
+                class="inline-block scale-75 xl:scale-100"
+              />
+              <span
+                class="xl:ml-1 xl:text-lg "
+              >
+                <span
+                  class="mr-1 font-bold xl:font-normal"
+                >
+                  Call now
+                  <span
+                    class="hidden md:inline"
+                  >
+                    : 
+                  </span>
+                </span>
+                <span
+                  class="font-normal hidden md:inline"
+                >
+                  (888) 888-0446
+                </span>
+              </span>
+            </span>
+          </span>
+        </button>
+      </a>
+    </nav>
+  </div>
+</div>
+`;

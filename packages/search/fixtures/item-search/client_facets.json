@@ -1,0 +1,93 @@
+{
+  "grades": [
+    {
+      "type": "value",
+      "name": "grades"
+    }
+  ],
+  "subjects": [
+    {
+      "type": "value",
+      "name": "subject"
+    }
+  ],
+  "days_of_week": [
+    {
+      "type": "value",
+      "name": "class_days"
+    }
+  ],
+  "start_times": [
+    {
+      "type": "range",
+      "name": "Class Times (PT)",
+      "ranges": [
+        {
+          "name": "Before 9am",
+          "gte": "1970-01-01T08:00:00.000Z",
+          "lte": "1970-01-01T16:59:59.000Z"
+        },
+        {
+          "name": "9am - 12pm",
+          "gte": "1970-01-01T17:00:00.000Z",
+          "lte": "1970-01-01T19:59:59.000Z"
+        },
+        {
+          "name": "12pm - 3pm",
+          "gte": "1970-01-01T20:00:00.000Z",
+          "lte": "1970-01-01T22:59:59.000Z"
+        },
+        {
+          "name": "3pm - 6pm",
+          "gte": "1970-01-01T23:00:00.000Z",
+          "lte": "1970-01-02T01:59:59.000Z"
+        },
+        {
+          "name": "After 6pm",
+          "gte": "1970-01-02T02:00:00.000Z",
+          "lte": "1970-01-02T07:59:59.000Z"
+        }
+      ]
+    }
+  ],
+  "class_size": [
+    {
+      "type": "value",
+      "name": "class_type"
+    }
+  ],
+  "start_dates": [
+    {
+      "type": "range",
+      "name": "Class Starts",
+      "ranges": [
+        {
+          "name": "After Now",
+          "gte": "2020-11-12T08:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "class_duration": [
+    {
+      "type": "value",
+      "name": "class_duration"
+    }
+  ],
+  "price_cents": [
+    {
+      "type": "range",
+      "name": "price",
+      "ranges": [
+        {
+          "name": "Free",
+          "lte": 0.01
+        },
+        {
+          "name": "Paid",
+          "gte": 0.01
+        }
+      ]
+    }
+  ]
+}

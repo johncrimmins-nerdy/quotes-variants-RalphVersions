@@ -1,0 +1,24 @@
+{
+  "name": "@nrdy-marketing-engine/gallery-review-card",
+  "version": "0.1.0",
+  "description": "A review card component for tutor gallery NME.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "@blueshift-ui/data-display": "0.34.0",
+    "@blueshift-ui/tokens": "0.34.0",
+    "@nrdy-marketing-engine/avatar": "file:../avatar"
+  },
+  "peerDependencies": {
+    "@emotion/react": "^11.11.1",
+    "@emotion/styled": "^11.11.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

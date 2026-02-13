@@ -1,0 +1,19 @@
+<svg
+  aria-label="Quotation mark"
+  role="img"
+  width="27"
+  height="42"
+  viewBox="0 0 27 42"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <title>Quotation mark</title>
+  <text
+    transform="translate(-396 2)"
+    fill="currentColor"
+    fill-rule="evenodd"
+    font-family="AmericanTypewriter, American Typewriter, Georgia, serif"
+    font-size="60"
+  >
+    <tspan x="395" y="54">“</tspan>
+  </text>
+</svg>

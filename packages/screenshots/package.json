@@ -1,0 +1,26 @@
+{
+  "name": "@nrdy-marketing-engine/screenshots",
+  "version": "0.1.0",
+  "description": "Automatic screenshot testing for nrdy-marketing-engine",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "env-cmd --no-override percy exec playwright test $1"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/organic": "file:../organic"
+  },
+  "devDependencies": {
+    "@percy/cli": "^1.18.0",
+    "@percy/playwright": "^1.0.6",
+    "@playwright/test": "^1.30.0",
+    "axios": "^1.7.7",
+    "env-cmd": "^10.1.0",
+    "playwright": "^1.43.1",
+    "ts-node": "^10.9.2"
+  }
+}

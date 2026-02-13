@@ -1,0 +1,30 @@
+{
+  "name": "@nrdy-marketing-engine/tracking",
+  "version": "0.1.0",
+  "description": "Tracking plugin for nrdy-marketing-engine",
+  "engines": {
+    "node": "^18.17.0",
+    "npm": "^9.6.6"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "exports": {
+    ".": "./index.ts"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/form-context": "file:../form-context",
+    "@nrdy-marketing-engine/nsp": "file:../nsp",
+    "@varsitytutors/event-tracker": "^2.2.0"
+  },
+  "devDependencies": {
+    "@nrdy-marketing-engine/dev": "file:../dev",
+    "@nrdy-marketing-engine/mock-env": "file:../mock-env"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

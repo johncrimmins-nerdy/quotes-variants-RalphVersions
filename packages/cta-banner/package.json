@@ -1,0 +1,24 @@
+{
+    "name": "@nrdy-marketing-engine/cta-banner",
+    "version": "0.1.0",
+    "description": "A cta banner",
+    "exports": {
+        ".": "./index.ts"
+    },
+    "license": "UNLICENSED",
+    "private": true,
+    "scripts": {
+        "test": "jest"
+    },
+    "peerDependencies": {
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0"
+    },
+    "devDependencies": {
+        "@blueshift-ui/core": "0.34",
+        "@nrdy-marketing-engine/theming": "file:../theming"
+    },
+    "dependencies": {
+        "react-markdown": "^8.0.7"
+    }
+}

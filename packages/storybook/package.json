@@ -1,0 +1,60 @@
+{
+  "name": "@nrdy-marketing-engine/storybook",
+  "version": "0.1.0",
+  "description": "Storybook hosting for nrdy-marketing-engine",
+  "engines": {
+    "node": "^18.17.0",
+    "npm": "^9.6.6"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "auto-stories": "node auto_stories.js",
+    "build": "storybook build",
+    "test": "jest",
+    "start": "storybook dev -p 6006"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/components": "file:../components",
+    "@nrdy-marketing-engine/dev": "file:../dev",
+    "@nrdy-marketing-engine/form-wizard": "file:../form-wizard",
+    "@nrdy-marketing-engine/theming": "file:../theming",
+    "@nrdy-marketing-engine/use-media-query": "file:../use-media-query",
+    "@storybook/addon-a11y": "7.5.3",
+    "@storybook/addon-actions": "7.5.3",
+    "@storybook/addon-essentials": "7.5.3",
+    "@storybook/addon-interactions": "7.5.3",
+    "@storybook/addon-links": "7.5.3",
+    "@storybook/addon-storyshots": "7.5.3",
+    "@storybook/addon-viewport": "7.5.3",
+    "@storybook/nextjs": "^7.5.3",
+    "@storybook/react": "7.5.3",
+    "@storybook/testing-library": "0.2.2",
+    "eslint-plugin-storybook": "0.6.15",
+    "react-jss": "^10.10.0",
+    "storybook-figma": "^0.1.2",
+    "tailwindcss": "^3.3.5"
+  },
+  "resolutions": {
+    "webpack": "^5"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@storybook/react-webpack5": "8.0.8",
+    "@swc/cli": "^0.3.12",
+    "@swc/jest": "^0.2.36",
+    "@vanilla-extract/webpack-plugin": "^2.3.13",
+    "esbuild": "^0.19.5",
+    "react": "^18.2.0",
+    "react-docgen-typescript-plugin": "1.0.8",
+    "react-dom": "^18.2.0",
+    "storybook": "7.5.3",
+    "storybook-addon-swc": "^1.2.0"
+  },
+  "optionalDependencies": {
+    "@esbuild/linux-x64": "0.20.2"
+  }
+}

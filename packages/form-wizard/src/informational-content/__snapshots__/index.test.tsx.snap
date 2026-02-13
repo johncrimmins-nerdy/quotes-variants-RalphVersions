@@ -1,0 +1,161 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`InformationalContent renders an InformationContent component 1`] = `
+<div>
+  <div
+    class="informational-content_sharedLayout__14w9znm0 informational-content_defaultLayout__14w9znm1"
+  >
+    <div
+      class="prose max-w-none informational-content_mainContent__14w9znm3"
+    >
+      <p>
+        INFORMATION: Content with bullets
+      </p>
+      
+
+      <ul>
+        
+
+        <li>
+          Mock tutoring sessions
+        </li>
+        
+
+        <li>
+          Extensive interviews
+        </li>
+        
+
+        <li>
+          Thorough background checks
+        </li>
+        
+
+      </ul>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`InformationalContent renders an InformationContent component 2`] = `
+<div>
+  <div
+    class="informational-content_sharedLayout__14w9znm0 informational-content_imageLayout__14w9znm2"
+  >
+    <img
+      alt="Test alt"
+      data-nimg="1"
+      decoding="async"
+      filename="tutor-padding.png"
+      focalpoint="[object Object]"
+      height="350"
+      loading="lazy"
+      src="https://llt.imgix.net/v1/1675977074-tutor-padding.png?fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&w=446&h=350"
+      style="color: transparent;"
+      url="https://llt.imgix.net/v1/1675977074-tutor-padding.png"
+      width="446"
+    />
+  </div>
+</div>
+`;
+
+exports[`InformationalContent renders an InformationDidYouKnow component 1`] = `
+<div>
+  <div
+    class="informational-content_sharedLayout__14w9znm0 informational-content_defaultLayout__14w9znm1"
+  >
+    <h3
+      class="informational-content_headingText__14w9znm4"
+    >
+      DID YOU KNOW?
+    </h3>
+    <img
+      alt="people"
+      class="fixed-illustration_image__1m695390"
+      height="24"
+      src="/asset.png"
+      width="24"
+    />
+    <div
+      class="prose max-w-none informational-content_mainContent__14w9znm3"
+    >
+      <p>
+        Only 6% of the tutors who apply pass our rigorous vetting process.
+      </p>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`InformationalContent renders an InformationGuarantee component 1`] = `
+<div>
+  <div
+    class="informational-content_sharedLayout__14w9znm0 informational-content_defaultLayout__14w9znm1"
+  >
+    <div
+      class="prose max-w-none informational-content_mainContent__14w9znm3"
+    >
+      <p>
+        We're proud of our students and the improved score… better score or we'll give you your money back
+      </p>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`InformationalContent renders an InformationIllustration component 1`] = `
+<div>
+  <div
+    class="informational-content_sharedLayout__14w9znm0 informational-content_defaultLayout__14w9znm1"
+  >
+    <img
+      alt="Open book icon"
+      class="information-illustration_image__12fmcbx0"
+      data-nimg="1"
+      decoding="async"
+      filename="book-open.svg"
+      height="24"
+      loading="lazy"
+      src="https://llt.imgix.net/v1/1623190813-book-open.svg?fit=crop&crop=focalpoint&w=24&h=24"
+      style="color: transparent;"
+      url="https://llt.imgix.net/v1/1623190813-book-open.svg"
+      width="24"
+    />
+    <div
+      class="prose max-w-none informational-content_mainContent__14w9znm3"
+    >
+      <p>
+        We can connect you with highly vetted experts
+      </p>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`InformationalContent renders an InformationReview component 1`] = `
+<div>
+  <div
+    class="informational-content_sharedLayout__14w9znm0 informational-content_defaultLayout__14w9znm1"
+  >
+    <svg
+      alt="quotation mark"
+      class="information-review_quotationMarkImage__1lzd9jv0"
+      height="42"
+      width="27"
+    />
+    <div
+      class="prose max-w-none informational-content_mainContent__14w9znm3"
+    >
+      <p>
+        My son was failing Algebra on all levels
+      </p>
+    </div>
+    <div
+      class="prose max-w-none informational-content_smallText__14w9znm5"
+    >
+      — 
+      Shawna
+    </div>
+  </div>
+</div>
+`;

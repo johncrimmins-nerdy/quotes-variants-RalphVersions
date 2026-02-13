@@ -1,0 +1,21 @@
+{
+  "name": "@nrdy-marketing-engine/interpolation",
+  "version": "0.1.0",
+  "description": "Allows strings to be interpolated with parameters from the page or current form.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/form-context": "file:../form-context",
+    "@nrdy-marketing-engine/nsp": "file:../nsp"
+  }
+}

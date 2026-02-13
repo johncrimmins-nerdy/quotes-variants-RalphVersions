@@ -1,0 +1,23 @@
+{
+  "name": "@nrdy-marketing-engine/nsp",
+  "version": "0.1.0",
+  "description": "Base React components for nrdy-marketing-engine",
+  "engines": {
+    "node": "^18.17.0",
+    "npm": "^9.6.6"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "exports": {
+    ".": "./index.ts",
+    "./src/*": "./src/*.ts"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "@nrdy-marketing-engine/dev": "file:../dev",
+    "@nrdy-marketing-engine/https-fetch": "file:../https-fetch",
+    "encoding": "0.1.13"
+  }
+}

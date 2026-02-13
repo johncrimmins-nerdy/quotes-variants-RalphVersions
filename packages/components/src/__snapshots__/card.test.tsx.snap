@@ -1,0 +1,190 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Card Component should render an svg with link text 1`] = `
+<div
+  class="h-full border-2 border-gray-200 border-opacity-60 rounded-lg overflow-hidden ease-in duration-75 shadow-[0px_2px_2px_rgba(0,0,0,0.15)] hover:shadow[0px_10px_20px_rgba(0,0,0,0.10)]"
+>
+  <vt-image
+    alt="blog"
+    classname="lg:h-48 md:h-36 w-full object-cover object-center"
+    height="300"
+    src="https://assets2.vtstaging.com/"
+    unoptimized="true"
+    width="600"
+  />
+  <div
+    class="p-6"
+  >
+    <p
+      class="leading-relaxed mb-3"
+    >
+      Some details
+    </p>
+    <div
+      class="flex items-center flex-wrap "
+    >
+      <a
+        class="text-link inline-flex items-center md:mb-2 lg:mb-0"
+        href="https://www.example.com/"
+      >
+        Some linkText
+        <svg
+          class="w-4 h-4 ml-2"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M5 12h14"
+          />
+          <path
+            d="M12 5l7 7-7 7"
+          />
+        </svg>
+      </a>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Card Component should render details 1`] = `
+<div
+  class="h-full border-2 border-gray-200 border-opacity-60 rounded-lg overflow-hidden ease-in duration-75 shadow-[0px_2px_2px_rgba(0,0,0,0.15)] hover:shadow[0px_10px_20px_rgba(0,0,0,0.10)]"
+>
+  <vt-image
+    alt="blog"
+    classname="lg:h-48 md:h-36 w-full object-cover object-center"
+    height="300"
+    src="https://assets2.vtstaging.com/"
+    unoptimized="true"
+    width="600"
+  />
+  <div
+    class="p-6"
+  >
+    <p
+      class="leading-relaxed mb-3"
+    >
+      Some details
+    </p>
+    <div
+      class="flex items-center flex-wrap "
+    />
+  </div>
+</div>
+`;
+
+exports[`Card Component should render details when imgsrc when undefined 1`] = `
+<div
+  class="h-full border-2 border-gray-200 border-opacity-60 rounded-lg overflow-hidden ease-in duration-75 shadow-[0px_2px_2px_rgba(0,0,0,0.15)] hover:shadow[0px_10px_20px_rgba(0,0,0,0.10)]"
+>
+  <vt-image
+    alt="blog"
+    classname="lg:h-48 md:h-36 w-full object-cover object-center"
+    height="300"
+    src="https://assets2.vtstaging.com/1639708674-chasingspacescienceandlifelessons.jpg"
+    unoptimized="true"
+    width="600"
+  />
+  <div
+    class="p-6"
+  >
+    <p
+      class="leading-relaxed mb-3"
+    >
+      Some details
+    </p>
+    <div
+      class="flex items-center flex-wrap "
+    />
+  </div>
+</div>
+`;
+
+exports[`Card Component should render eyebrow 1`] = `
+<div
+  class="h-full border-2 border-gray-200 border-opacity-60 rounded-lg overflow-hidden ease-in duration-75 shadow-[0px_2px_2px_rgba(0,0,0,0.15)] hover:shadow[0px_10px_20px_rgba(0,0,0,0.10)]"
+>
+  <vt-image
+    alt="blog"
+    classname="lg:h-48 md:h-36 w-full object-cover object-center"
+    height="300"
+    src="https://assets2.vtstaging.com/"
+    unoptimized="true"
+    width="600"
+  />
+  <div
+    class="p-6"
+  >
+    <h4
+      class="tracking-widest text-xs title-font font-medium text-gray-400 mb-1 uppercase"
+    >
+      Some eyebrow
+    </h4>
+    <p
+      class="leading-relaxed mb-3"
+    />
+    <div
+      class="flex items-center flex-wrap "
+    />
+  </div>
+</div>
+`;
+
+exports[`Card Component should render header 1`] = `
+<div
+  class="h-full border-2 border-gray-200 border-opacity-60 rounded-lg overflow-hidden ease-in duration-75 shadow-[0px_2px_2px_rgba(0,0,0,0.15)] hover:shadow[0px_10px_20px_rgba(0,0,0,0.10)]"
+>
+  <vt-image
+    alt="blog"
+    classname="lg:h-48 md:h-36 w-full object-cover object-center"
+    height="300"
+    src="https://assets2.vtstaging.com/"
+    unoptimized="true"
+    width="600"
+  />
+  <div
+    class="p-6"
+  >
+    <h3
+      class="title-font text-lg font-medium text-gray-900 mb-3"
+    >
+      Some headline
+    </h3>
+    <p
+      class="leading-relaxed mb-3"
+    />
+    <div
+      class="flex items-center flex-wrap "
+    />
+  </div>
+</div>
+`;
+
+exports[`Card Component should render image 1`] = `
+<div
+  class="h-full border-2 border-gray-200 border-opacity-60 rounded-lg overflow-hidden ease-in duration-75 shadow-[0px_2px_2px_rgba(0,0,0,0.15)] hover:shadow[0px_10px_20px_rgba(0,0,0,0.10)]"
+>
+  <vt-image
+    alt="blog"
+    classname="lg:h-48 md:h-36 w-full object-cover object-center"
+    height="300"
+    src="https://www.example.com/v1/path/to/image.jpg"
+    unoptimized="true"
+    width="600"
+  />
+  <div
+    class="p-6"
+  >
+    <p
+      class="leading-relaxed mb-3"
+    />
+    <div
+      class="flex items-center flex-wrap "
+    />
+  </div>
+</div>
+`;

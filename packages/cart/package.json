@@ -1,0 +1,40 @@
+{
+  "name": "@nrdy-marketing-engine/cart",
+  "version": "0.1.0",
+  "description": "Renders the main cart component.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "dependencies": {
+    "@blueshift-ui/core": "0.34",
+    "@blueshift-ui/inputs": "0.34",
+    "@blueshift-ui/theme": "0.34",
+    "@iam4x/react-input-mask": "^3.0.0-alpha.3",
+    "@nrdy-marketing-engine/api-fetch": "file:../api-fetch",
+    "@nrdy-marketing-engine/auth": "file:../auth",
+    "@nrdy-marketing-engine/error-handling": "file:../error-handling",
+    "@nrdy-marketing-engine/inputs": "file:../inputs",
+    "@nrdy-marketing-engine/payment-forms": "file:../payment-forms",
+    "@nrdy-marketing-engine/price-card": "file:../price-card",
+    "@nrdy-marketing-engine/radio-dropdown": "file:../radio-dropdown",
+    "@nrdy-marketing-engine/tracking": "file:../tracking",
+    "braintree-web": "^3.101.3",
+    "braintree-web-drop-in": "^1.42.0",
+    "libphonenumber-js": "^1.10.61",
+    "postcode-validator": "^3.8.20",
+    "react-hook-form": "^7.45.0",
+    "zod": "^3.21.4"
+  },
+  "devDependencies": {
+    "@types/braintree-web-drop-in": "^1.39.3"
+  }
+}

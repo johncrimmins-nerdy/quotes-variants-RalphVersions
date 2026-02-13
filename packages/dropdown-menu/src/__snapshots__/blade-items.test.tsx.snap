@@ -1,0 +1,54 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BladeItem Component should render closed submenu 1`] = `
+<li>
+  <button
+    class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left"
+  >
+    Hello
+  </button>
+  <div
+    class="absolute left-full transition-all scale-y-100 origin-top hidden opacity-0"
+    style="z-index: 0;"
+  >
+    <ul
+      class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+    />
+  </div>
+</li>
+`;
+
+exports[`BladeItem Component should render divider 1`] = `
+<li
+  class="border-t-[1px] my-2"
+/>
+`;
+
+exports[`BladeItem Component should render link item 1`] = `
+<li>
+  <a
+    class="blade-item"
+    href="/"
+  >
+    Hello
+  </a>
+</li>
+`;
+
+exports[`BladeItem Component should render open submenu 1`] = `
+<li>
+  <button
+    class="block w-full right-arrow py-2 text-sm cursor-pointer hover:text-link text-left text-link"
+  >
+    Hello
+  </button>
+  <div
+    class="absolute left-full transition-all scale-y-100 opacity-100 origin-top"
+    style="z-index: 0;"
+  >
+    <ul
+      class="flex flex-col mr-1 py-2 px-3 bg-white text-black shadow-md absolute min-w-[190px]"
+    />
+  </div>
+</li>
+`;

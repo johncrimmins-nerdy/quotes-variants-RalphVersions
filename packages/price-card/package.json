@@ -1,0 +1,20 @@
+{
+  "name": "@nrdy-marketing-engine/price-card",
+  "version": "0.1.0",
+  "description": "A component that shows a price card the user can select to change.",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "dependencies": {
+    "@blueshift-ui/core": "0.34"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@nrdy-marketing-engine/call-now-footer-banner",
+  "version": "0.1.0",
+  "description": "A Banner that contains the proper phone number for users to contact customer service, Used as a CTA in the bottom side",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

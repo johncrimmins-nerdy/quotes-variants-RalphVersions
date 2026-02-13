@@ -1,0 +1,13 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`OrganicLayout should render 1`] = `
+<div>
+  <vt-organic-header />
+  <main
+    class="flex flex-col flex-1"
+  >
+    children
+  </main>
+  <vt-simple-footer />
+</div>
+`;

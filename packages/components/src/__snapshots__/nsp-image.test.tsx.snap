@@ -1,0 +1,12 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`NspImage renders with image 1`] = `
+<vt-image
+  height="200"
+  objectfit="cover"
+  src="https://www.example.com/path/to/image.jpg?fit=crop&crop=focalpoint&w=100&h=200"
+  unoptimized="true"
+  url="https://www.example.com/path/to/image.jpg"
+  width="100"
+/>
+`;

@@ -1,0 +1,11 @@
+{
+  "include": [
+    "../../@types/global.d.ts",
+    "next-env.d.ts",
+    "../../**/*.ts",
+    "../../**/*.tsx",
+    "playwright.config.ts",
+    ".next/types/**/*.ts"
+  ],
+  "extends": "../../tsconfig.json"
+}

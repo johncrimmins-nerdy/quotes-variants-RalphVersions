@@ -1,0 +1,50 @@
+en:
+  vt_freemium_navbar:
+    navigation:
+      logo_member:
+        text: Varsity Tutors
+        href: "/my-learning"
+      tutoring_freemium:
+        text: Tutoring
+        items:
+        - text: AI Tutor Chat
+          href: "/my-learning?vtintref=mlp_freemium_ai-tutor-chat-link-tutor-nav-menu#ai-chat"
+        - divider: true
+        - text: Request a Tutor
+          href: "/memberships/upgrade/tutoring?vtintref=mlp_freemium_requet-a-tutor-link-tutor-nav-menu&returnurl=https://www.varsitytutors.com/my-learning/tutors/new"
+        - text: Get Instant Tutoring
+          href: "/memberships/upgrade/instant?vtintref=mlp_freemium_get-instant-tutoring-link-tutor-nav-menu&returnurl=https://www.varsitytutors.com/my-learning/instant-tutoring"
+      subjects_freemium:
+        text: Subjects
+        href: "/my-learning/search?vtintref=mlp_freemium_subjects-link-subjects-nav-menu"
+      classes_freemium:
+        text: Classes & Self-Guided
+        items:
+        - text: Assessments
+          href: "/my-learning/assessments?vtintref=mlp_freemium_assessments-link-classes-self-guided-nav-menu"
+        - text: Practice Problems
+          href: "/my-learning/practice?vtintref=mlp_freemium_practice-problems-link-classes-self-guided-nav-menu"
+        - text: On-Demand Lessons
+          href: "/my-learning/on-demand?vtintref=mlp_freemium_on-demand-lessons-link-classes-self-guided-nav-menu"
+        - text: Explore Free Classes
+          href: "/classes/search?f_class_size=large-group&vtintref=mlp_freemium_explore-free-classes-link-classes-self-guided-nav-menu"
+        - divider: true
+        - text: Explore Premium Classes
+          href: "/classes/search?f_class_size=small-group&f_class_size=all-access&vtintref=mlp_freemium_explore-premium-classes-link-classes-self-guided-nav-menu"
+        - text: Essay Review
+          href: "/memberships/upgrade/essay-editing?vtintref=mlp_freemium_essay-review-link-classes-self-guided-nav-menu&returnurl=https://www.varsitytutors.com/my-learning/essay-review"
+      account_freemium:
+        text: Account
+        items:
+        - text: Switch/Manage Profiles
+          href: "/my-learning/profile/select?vtintref=mlp_freemium_switch-manage-profiles-link-account"
+        - text: Upgrade Your Membership
+          href: "/memberships?vtintref=mlp_freemium_upgrade-your-membership-link-account"
+        - text: Help Center
+          href: https://vtcrt.zendesk.com/hc/en-us?vtintref=nav-mlpfreemium-help-center
+          target: _blank
+        - divider: true
+        - text: Sign Out
+          href: "/logout"
+          application_id: vtwa
+    show_cart: true

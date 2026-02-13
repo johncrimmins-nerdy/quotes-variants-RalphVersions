@@ -1,0 +1,37 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CarouselCard should render successfully 1`] = `
+<div>
+  <div
+    class="carousel-card_card__1ifjxxb1"
+  >
+    <div
+      class="carousel-card_imageContainer__1ifjxxb6"
+    >
+      <img
+        alt="Title"
+        data-nimg="fill"
+        decoding="async"
+        loading="lazy"
+        src="https://assets2.vtstaging.com/vt/image.jpg"
+        style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+      />
+    </div>
+    <h3
+      class="carousel-card_title__1ifjxxb3"
+    >
+      Title
+    </h3>
+    <div
+      class="carousel-card_body__1ifjxxb4"
+    >
+      Body
+    </div>
+    <div
+      class="carousel-card_footer__1ifjxxb5"
+    >
+      Footer
+    </div>
+  </div>
+</div>
+`;

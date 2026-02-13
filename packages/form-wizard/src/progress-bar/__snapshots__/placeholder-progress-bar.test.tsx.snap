@@ -1,0 +1,15 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PlaceholderProgressBar renders correctly 1`] = `
+<div>
+  <div
+    aria-label="Loading progress"
+    class="progress-bar_placeholderProgressBarContainer__1g0px7k4 progress-bar_progressContainer__1g0px7k2"
+    role="progressbar"
+  >
+    <span
+      class="progress-bar_placeholderProgressBar__1g0px7k3"
+    />
+  </div>
+</div>
+`;

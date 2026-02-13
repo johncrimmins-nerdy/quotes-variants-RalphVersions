@@ -1,0 +1,477 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MicrositeFooter can render a DarkMicrositeFooter 1`] = `
+<div>
+  <footer
+    class="bg-dark text-white container-xl"
+  >
+    <nav
+      class="[&_a]:no-underline [&_a]:text-current [&_p]:leading-8 [&_li>svg]:hidden"
+    >
+      <div
+        class="hidden lg:grid grid-flow-col gap-4 auto-cols-fr"
+      >
+        <div>
+          <h3
+            class="text-lg font-bold my-0 py-5"
+          >
+            Heading 1
+          </h3>
+          <ul>
+            <li>
+              <a
+                href="/link1"
+              >
+                Link 1
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3
+            class="text-lg font-bold my-0 py-5"
+          >
+            Heading 2
+          </h3>
+          <ul>
+            <li>
+              <a
+                href="/link2"
+              >
+                Link 2
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div
+        class="lg:hidden"
+      >
+        <section
+          class="container-lg"
+        >
+          <ul>
+            <li
+              class="border-b border-solid border-gray-300"
+            >
+              <button
+                class="py-4 min-w-full font-bold relative cursor-pointer text-link text-left dropdown-arrow"
+              >
+                <span
+                  class="text-white"
+                >
+                  Heading 1
+                </span>
+              </button>
+              <div
+                class="mb-4 hidden"
+              >
+                <ul>
+                  <li>
+                    <a
+                      href="/link1"
+                    >
+                      Link 1
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li
+              class="border-b border-solid border-gray-300"
+            >
+              <button
+                class="py-4 min-w-full font-bold relative cursor-pointer text-link text-left dropdown-arrow"
+              >
+                <span
+                  class="text-white"
+                >
+                  Heading 2
+                </span>
+              </button>
+              <div
+                class="mb-4 hidden"
+              >
+                <ul>
+                  <li>
+                    <a
+                      href="/link2"
+                    >
+                      Link 2
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </nav>
+    <div
+      class="py-6 dark:bg-[#153154] mt-24"
+    >
+      <div
+        class="flex container-xl flex-col justify-center first-letter:bg-light-alt text-dark text-center text-xs dark:bg-[#153154] dark:text-white dark:text-sm md:relative mt-24"
+      >
+        <div
+          class="text-center"
+        >
+          <span
+            class="whitespace-nowrap"
+          >
+            ©
+            2026
+             Varsity Tutors - A Nerdy Company.
+          </span>
+           
+          <span
+            class="whitespace-nowrap"
+          >
+            All rights reserved.
+          </span>
+        </div>
+        <nav
+          aria-label="Footer links"
+          class="flex flex-wrap justify-center leading-3 my-1 space-x-2 pl-[80px] pr-[80px]"
+        >
+          <button
+            class="hover:text-link whitespace-nowrap block p-2 dark:hover:text-white dark:hover:underline"
+          >
+            Show Disclaimer
+          </button>
+          <a
+            class="hover:text-link whitespace-nowrap p-2 block dark:hover:text-white dark:hover:underline"
+            href="/privacy"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Privacy
+          </a>
+          <a
+            class="hover:text-link whitespace-nowrap p-2 block dark:hover:text-white dark:hover:underline"
+            href="/guarantee"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Our Guarantee
+          </a>
+          <a
+            class="hover:text-link whitespace-nowrap p-2 block dark:hover:text-white dark:hover:underline"
+            href="/terms-of-use"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Terms of Use
+          </a>
+          <a
+            class="hover:text-link whitespace-nowrap p-2 block dark:hover:text-white dark:hover:underline"
+            href="https://www.nerdy.com/"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            a Nerdy company
+          </a>
+          <a
+            class="hover:text-link whitespace-nowrap p-2 block dark:hover:text-white dark:hover:underline"
+            href="/sitemap"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Sitemap
+          </a>
+          <a
+            class="hover:text-link whitespace-nowrap p-2 block dark:hover:text-white dark:hover:underline"
+            href="/accessibility"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Accessibility
+          </a>
+          <a
+            class="hover:text-link whitespace-nowrap p-2 block dark:hover:text-white dark:hover:underline"
+            href="/login"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Sign In
+          </a>
+        </nav>
+        <div
+          class="space-y-1 text-center container-lg leading-4 prose-xs disclaimer-shared_disclaimer__1d06d8h0"
+          style="max-height: 0px;"
+        >
+          <p>
+            Names of standardized tests are owned by the trademark holders and are not affiliated with Varsity Tutors LLC.
+          </p>
+          <p>
+            Media outlet trademarks are owned by the respective media outlets and are not affiliated with Varsity Tutors.
+          </p>
+          <p>
+            Award-winning claim based on CBS Local and Houston Press awards.
+          </p>
+          <p>
+            Varsity Tutors is not affiliated with any universities mentioned on its website.
+          </p>
+          <p>
+            Varsity Tutors connects learners with a variety of experts and professionals. Tutors, instructors, experts, educators, and other professionals on the platform are independent contractors, who use their own styles, methods, and materials and create their own lesson plans based upon their experience, professional judgment, and the learners with whom they engage.
+          </p>
+          <p>
+            1. Lee, J.Y. (2013). “Private tutoring and its impact on students’ academic achievement, formal schooling, and educational inequality in Korea.” Unpublished doctoral thesis. Columbia University.
+          </p>
+          <p>
+            For press inquiries please contact
+             
+            <a
+              class="underline hover:text-link"
+              href="mailto:press@varsitytutors.com"
+            >
+              press@varsitytutors.com
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+`;
+
+exports[`MicrositeFooter it defaults to rendering LightMicrositeFooter 1`] = `
+<div>
+  <footer
+    class="bg-white container-xl"
+  >
+    <nav
+      class="[&_a]:no-underline [&_a]:text-current [&_p]:leading-8 [&_li>svg]:hidden"
+    >
+      <div
+        class="hidden lg:grid grid-flow-col gap-4 auto-cols-fr"
+      >
+        <div>
+          <h3
+            class="text-lg font-bold my-0 py-4"
+          >
+            Heading 1
+          </h3>
+          <div
+            class="w-4 h-0.5 mb-3.5 border-b-2 border-b-current text-link"
+          />
+          <ul>
+            <li>
+              <a
+                href="/link1"
+              >
+                Link 1
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3
+            class="text-lg font-bold my-0 py-4"
+          >
+            Heading 2
+          </h3>
+          <div
+            class="w-4 h-0.5 mb-3.5 border-b-2 border-b-current text-link"
+          />
+          <ul>
+            <li>
+              <a
+                href="/link2"
+              >
+                Link 2
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div
+        class="lg:hidden"
+      >
+        <section
+          class="container-lg"
+        >
+          <ul>
+            <li
+              class="border-b border-solid border-gray-300"
+            >
+              <button
+                class="py-4 min-w-full font-bold relative cursor-pointer text-link text-left dropdown-arrow"
+              >
+                <span
+                  class="text-black"
+                >
+                  Heading 1
+                </span>
+              </button>
+              <div
+                class="mb-4 hidden"
+              >
+                <ul>
+                  <li>
+                    <a
+                      href="/link1"
+                    >
+                      Link 1
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li
+              class="border-b border-solid border-gray-300"
+            >
+              <button
+                class="py-4 min-w-full font-bold relative cursor-pointer text-link text-left dropdown-arrow"
+              >
+                <span
+                  class="text-black"
+                >
+                  Heading 2
+                </span>
+              </button>
+              <div
+                class="mb-4 hidden"
+              >
+                <ul>
+                  <li>
+                    <a
+                      href="/link2"
+                    >
+                      Link 2
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </nav>
+    <div
+      class="py-6 dark:bg-[#153154] mt-24"
+    >
+      <div
+        class="flex container-xl flex-col justify-center first-letter:bg-light-alt text-dark text-center text-xs dark:bg-[#153154] dark:text-white dark:text-sm md:relative mt-24"
+      >
+        <div
+          class="text-center"
+        >
+          <span
+            class="whitespace-nowrap"
+          >
+            ©
+            2026
+             Varsity Tutors - A Nerdy Company.
+          </span>
+           
+          <span
+            class="whitespace-nowrap"
+          >
+            All rights reserved.
+          </span>
+        </div>
+        <nav
+          aria-label="Footer links"
+          class="flex flex-wrap justify-center leading-3 my-1 space-x-2 pl-[80px] pr-[80px]"
+        >
+          <button
+            class="hover:text-link whitespace-nowrap block p-2 dark:hover:text-white dark:hover:underline"
+          >
+            Show Disclaimer
+          </button>
+          <a
+            class="hover:text-link whitespace-nowrap p-2 block dark:hover:text-white dark:hover:underline"
+            href="/privacy"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Privacy
+          </a>
+          <a
+            class="hover:text-link whitespace-nowrap p-2 block dark:hover:text-white dark:hover:underline"
+            href="/guarantee"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Our Guarantee
+          </a>
+          <a
+            class="hover:text-link whitespace-nowrap p-2 block dark:hover:text-white dark:hover:underline"
+            href="/terms-of-use"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Terms of Use
+          </a>
+          <a
+            class="hover:text-link whitespace-nowrap p-2 block dark:hover:text-white dark:hover:underline"
+            href="https://www.nerdy.com/"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            a Nerdy company
+          </a>
+          <a
+            class="hover:text-link whitespace-nowrap p-2 block dark:hover:text-white dark:hover:underline"
+            href="/sitemap"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Sitemap
+          </a>
+          <a
+            class="hover:text-link whitespace-nowrap p-2 block dark:hover:text-white dark:hover:underline"
+            href="/accessibility"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Accessibility
+          </a>
+          <a
+            class="hover:text-link whitespace-nowrap p-2 block dark:hover:text-white dark:hover:underline"
+            href="/login"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            Sign In
+          </a>
+        </nav>
+        <div
+          class="space-y-1 text-center container-lg leading-4 prose-xs disclaimer-shared_disclaimer__1d06d8h0"
+          style="max-height: 0px;"
+        >
+          <p>
+            Names of standardized tests are owned by the trademark holders and are not affiliated with Varsity Tutors LLC.
+          </p>
+          <p>
+            Media outlet trademarks are owned by the respective media outlets and are not affiliated with Varsity Tutors.
+          </p>
+          <p>
+            Award-winning claim based on CBS Local and Houston Press awards.
+          </p>
+          <p>
+            Varsity Tutors is not affiliated with any universities mentioned on its website.
+          </p>
+          <p>
+            Varsity Tutors connects learners with a variety of experts and professionals. Tutors, instructors, experts, educators, and other professionals on the platform are independent contractors, who use their own styles, methods, and materials and create their own lesson plans based upon their experience, professional judgment, and the learners with whom they engage.
+          </p>
+          <p>
+            1. Lee, J.Y. (2013). “Private tutoring and its impact on students’ academic achievement, formal schooling, and educational inequality in Korea.” Unpublished doctoral thesis. Columbia University.
+          </p>
+          <p>
+            For press inquiries please contact
+             
+            <a
+              class="underline hover:text-link"
+              href="mailto:press@varsitytutors.com"
+            >
+              press@varsitytutors.com
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+`;

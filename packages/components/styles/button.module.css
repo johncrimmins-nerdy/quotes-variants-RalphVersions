@@ -1,0 +1,28 @@
+/* TODO: Transform this into Tailwind */
+.button {
+  box-sizing: border-box;
+  display: inline-block;
+  max-width: calc(100vw - var(--gutter-width));
+  background-color: $button-primary;
+  color: white;
+  border: solid 1px transparent;
+  text-align: center;
+  text-decoration: none;
+  transition: opacity 0.2s, box-shadow 0.1s, color 0.1s, background-color 0.1s, border-color 0.1s,
+    box-shadow 0.2s, transform 0.2s;
+  padding: 12px 32px;
+  border-radius: 1000px;
+  font-weight: bold;
+  line-height: 1;
+  letter-spacing: rem(1px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2), 0 6px 24px rgba(0, 0, 0, 0.15);
+}
+
+.button:hover,
+.button:focus-visible {
+  background-color: darken(#4d6dd1, 4%);
+}
+
+.button:active {
+  background-color: darken(#4d6dd1, 10%);
+}

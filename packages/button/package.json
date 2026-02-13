@@ -1,0 +1,24 @@
+{
+  "name": "@nrdy-marketing-engine/button",
+  "version": "0.1.0",
+  "description": "Button component for nrdy-marketing-engine",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "dependencies": {
+    "@mui/core": "^5.0.0-alpha.54",
+    "@nrdy-marketing-engine/eventing": "file:../eventing",
+    "@nrdy-marketing-engine/spinner": "file:../spinner",
+    "@nrdy-marketing-engine/theming": "file:../theming",
+    "@nrdy-marketing-engine/tracking": "file:../tracking"
+  }
+}

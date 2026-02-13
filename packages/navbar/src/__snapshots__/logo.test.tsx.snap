@@ -1,0 +1,25 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Logo Component should render respective components 1`] = `
+<a
+  aria-label="Varsity Tutors Logo"
+  class="logo-classname"
+  href="/"
+>
+  <svg
+    class="w-full max-w-[192px] [&_*]:dark:fill-current"
+  />
+</a>
+`;
+
+exports[`Logo Component should render with svgClassName 1`] = `
+<a
+  aria-label="Varsity Tutors Logo"
+  class="logo-classname"
+  href="/"
+>
+  <svg
+    class="svg-classname w-[192px] h-[32px] [&_*]:dark:fill-current"
+  />
+</a>
+`;

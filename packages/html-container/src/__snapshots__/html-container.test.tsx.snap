@@ -1,0 +1,17 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`HtmlContainer renders content 1`] = `
+<div>
+  <div
+    class="container-xl"
+  >
+    <div
+      class="prose max-w-none"
+    >
+      <h1>
+        Hello world!
+      </h1>
+    </div>
+  </div>
+</div>
+`;

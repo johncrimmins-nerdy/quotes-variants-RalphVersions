@@ -1,0 +1,25 @@
+{
+  "name": "@nrdy-marketing-engine/layouts",
+  "version": "0.1.0",
+  "description": "Package containing all the possible layouts for NME pages",
+  "exports": {
+    "./*": "./src/*.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@nrdy-marketing-engine/components": "file:../components",
+    "@nrdy-marketing-engine/lazy": "file:../lazy",
+    "@nrdy-marketing-engine/navbar": "file:../navbar",
+    "@nrdy-marketing-engine/nerdy-head": "file:../nerdy-head",
+    "@nrdy-marketing-engine/theming": "file:../theming",
+    "@nrdy-marketing-engine/use-fixed-navbar": "file:../use-fixed-navbar"
+  }
+}

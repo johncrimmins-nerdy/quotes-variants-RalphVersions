@@ -1,0 +1,17 @@
+{
+  "name": "@nrdy-marketing-engine/use-fixed-navbar",
+  "version": "0.1.0",
+  "description": "Hook to identiify if the navbar is in a fixed position",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

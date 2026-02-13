@@ -1,0 +1,20 @@
+version: '3'
+
+services:
+  organic:
+    build:
+      context: ./
+      dockerfile: packages/organic/helm/Dockerfile
+      args:
+        VT_GITHUB_TOKEN: $VT_GITHUB_TOKEN
+        GEMFURY_TOKEN: $GEMFURY_TOKEN
+        ENVIRONMENT: $ENVIRONMENT
+    networks:
+      - vtdev
+    expose:
+      - "3000"
+    ports:
+      - "3000:80"
+
+networks:
+  vtdev:

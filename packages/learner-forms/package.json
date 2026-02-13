@@ -1,0 +1,28 @@
+{
+  "name": "@nrdy-marketing-engine/learner-forms",
+  "version": "0.1.0",
+  "description": "Package that contains forms related to learner mutations / fetching",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "dependencies": {
+    "@blueshift-ui/theme": "0.34",
+    "@blueshift-ui/auth": "0.34",
+    "@blueshift-ui/inputs": "0.34",
+    "@blueshift-ui/core": "0.34",
+    "@blueshift-ui/i18n": "0.34",
+    "@nrdy-marketing-engine/cart": "file:../cart",
+    "@nrdy-marketing-engine/components": "file:../components",
+    "@nrdy-marketing-engine/feedback": "file:../feedback",
+    "@nrdy-marketing-engine/inputs": "file:../inputs"
+  }
+}

@@ -1,0 +1,7 @@
+.swc/
+.next/
+.git/
+dist/
+coverage/
+packages/organic/.next
+node_modules/

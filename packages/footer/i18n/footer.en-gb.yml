@@ -1,0 +1,69 @@
+en_gb:
+  seo_footer:
+    navigation:
+      subjects:
+        text: Top Subjects
+        items:
+          - text: A Level Tutors
+            href: "/gb/a_level-tutors"
+          - text: Biology Tutors
+            href: "/gb/biology-tutors"
+          - text: Chemistry Tutors
+            href: "/gb/chemistry-tutors"
+          - text: Eleven-Plus Tutors
+            href: "/gb/eleven_plus_exam-tutors"
+          - text: English Tutors
+            href: "/gb/english-tutors"
+          - text: GCSE Tutors
+            href: "/gb/gcse-tutors"
+          - text: German Tutors
+            href: "/gb/german-tutors"
+          - text: GMAT Tutors
+            href: "/gb/gmat-tutors"
+          - text: Grammar Tutors
+            href: "/gb/grammar_and_mechanics-tutors"
+          - text: Maths Tutors
+            href: "/gb/math-tutors"
+          - text: Physics Tutors
+            href: "/gb/physics-tutors"
+          - text: Reading Tutors
+            href: "/gb/reading-tutors"
+          - text: Science Tutors
+            href: "/gb/science-tutors"
+          - text: Spanish Tutors
+            href: "/gb/spanish-tutors"
+          - text: Statistics Tutors
+            href: "/gb/statistics-tutors"
+          - text: Writing Tutors
+            href: "/gb/writing-tutors"
+      locations:
+        text: Top Locations
+        items:
+          - text: London
+            href: "/gb/tutoring-london"
+          - text: Birmingham
+            href: "/gb/tutoring-birmingham"
+          - text: Manchester
+            href: "/gb/tutoring-manchester"
+          - text: Leeds
+            href: "/gb/tutoring-leeds"
+          - text: Glasgow
+            href: "/gb/tutoring-glasgow"
+          - text: Edinburgh
+            href: "/gb/tutoring-edinburgh"
+          - text: Liverpool
+            href: "/gb/tutoring-liverpool"
+          - text: Cardiff
+            href: "/gb/tutoring-cardiff"
+          - text: Belfast
+            href: "/gb/tutoring-belfast"
+          - text: Bradford
+            href: "/gb/tutoring-bradford"
+          - text: Durham
+            href: "/gb/tutoring-durham"
+          - text: Bath
+            href: "/gb/tutoring-bath"
+          - text: Cambridge
+            href: "/gb/tutoring-cambridge"
+          - text: Oxford
+            href: "/gb/tutoring-oxford"

@@ -1,0 +1,52 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Content Component should render with both header & children 1`] = `
+<div
+  class="prose max-w-none"
+>
+  <vt-heading
+    level="3"
+  >
+    mock heading
+  </vt-heading>
+  <p>
+    mock child
+  </p>
+</div>
+`;
+
+exports[`Content Component should render with children as String 1`] = `
+<div
+  class="prose max-w-none"
+>
+  <p>
+    mock string
+  </p>
+</div>
+`;
+
+exports[`Content Component should render with children as element 1`] = `
+<div
+  class="prose max-w-none"
+>
+  <div
+    class="mock child class"
+  >
+    mock child
+  </div>
+</div>
+`;
+
+exports[`Content Component should render with heading 1`] = `
+<div
+  class="prose max-w-none"
+>
+  <vt-heading
+    level="2"
+  >
+    mock heading
+  </vt-heading>
+</div>
+`;
+
+exports[`Content Component should return null when both header and children are not present 1`] = `null`;

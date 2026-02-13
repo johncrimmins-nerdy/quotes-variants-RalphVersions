@@ -1,0 +1,15 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`LeadFormHeadsImage renders the lead form image 1`] = `
+<div>
+  <img
+    alt="cartoon heads"
+    class="lead-form-heads-image_leadFormHeadsImageRight__1t6t7mk1 lead-form-heads-image_leadFormHeadsImageCentered__1t6t7mk0"
+    fetchpriority="high"
+    height="24"
+    loading="eager"
+    src="/asset.png"
+    width="24"
+  />
+</div>
+`;

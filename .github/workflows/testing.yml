@@ -1,0 +1,78 @@
+name: Tests
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+env:
+  VT_GITHUB_TOKEN: ${{ secrets.VT_GITHUB_TOKEN }}
+  VT_ARTIFACTORY_TOKEN: ${{ secrets.VT_ARTIFACTORY_TOKEN }}
+  GEMFURY_TOKEN: ${{ secrets.GEMFURY_TOKEN }}
+
+jobs:
+  unit_tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: '.nvmrc'
+          cache: npm
+      - run: npm i -g npm@9.4.2
+      - name: Install dependencies
+        run: npm ci
+      - name: 🧪 Jest Unit testing
+        run: npm run test -- --maxWorkers=2 --ci --silent
+
+      - name: 📦 Verify Linting and Typescript
+        run: npm run lint
+
+  storybook:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: '.nvmrc'
+          cache: npm
+      - run: npm i -g npm@9.4.2
+      - name: Install dependencies
+        run: npm ci
+
+      - name: 📖 Build Storybook
+        run: npm run storybook:build
+
+
+  docker_build_test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Cache Docker layers
+        uses: actions/cache@v4
+        with:
+          path: /tmp/.buildx-cache
+          key: ${{ runner.os }}-buildx-${{ github.sha }}
+          restore-keys: |
+            ${{ runner.os }}-buildx-
+
+      - name: Verify the Docker image builds
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: packages/organic/helm/Dockerfile
+          build-args: |
+            VT_GITHUB_TOKEN=${{ secrets.VT_GITHUB_TOKEN }}
+            GEMFURY_TOKEN=${{ secrets.GEMFURY_TOKEN }}
+            ENVIRONMENT=${{ env.ENVIRONMENT }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+concurrency:
+  group: ci-tests-${{ github.ref }}-1
+  cancel-in-progress: true

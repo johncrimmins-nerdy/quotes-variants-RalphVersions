@@ -1,0 +1,63 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TextInput renders a checkmark when valid 1`] = `
+<div>
+  <div
+    class="flex flex-col md:block"
+  >
+    <label
+      class="flex flex-col-reverse"
+      for="text_input_text"
+    >
+      <div
+        class="flex flex-row"
+      >
+        <input
+          class="border-2 md:w-[300px] border-gray-300 p-2 rounded-sm outline-none focus-visible:border-primary"
+          id="text_input_text"
+          maxlength="100"
+          name=""
+          type="text"
+          value="valid"
+        />
+        <svg
+          aria-label="Check Circle Icon"
+          class="checkmark_icon__9b20dw0 checkmark_showIcon__9b20dw1"
+        />
+      </div>
+      Text
+    </label>
+  </div>
+</div>
+`;
+
+exports[`TextInput renders text box 1`] = `
+<div>
+  <div
+    class="flex flex-col md:block"
+  >
+    <label
+      class="flex flex-col-reverse"
+      for="text_input_text"
+    >
+      <div
+        class="flex flex-row"
+      >
+        <input
+          class="border-2 md:w-[300px] border-gray-300 p-2 rounded-sm outline-none focus-visible:border-primary"
+          id="text_input_text"
+          maxlength="100"
+          name=""
+          type="text"
+          value=""
+        />
+        <svg
+          aria-label="Check Circle Icon"
+          class="checkmark_icon__9b20dw0"
+        />
+      </div>
+      Text
+    </label>
+  </div>
+</div>
+`;

@@ -1,0 +1,102 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PriceCardItem renders as a button 1`] = `
+<div>
+  <button
+    class="MuiButtonBase-root MuiButton-root MuiButton-outlined MuiButton-outlinedPrimary MuiButton-sizeMedium MuiButton-outlinedSizeMedium MuiButton-root MuiButton-outlined MuiButton-outlinedPrimary MuiButton-sizeMedium MuiButton-outlinedSizeMedium price-card-item css-1b6qt8v-MuiButtonBase-root-MuiButton-root"
+    tabindex="0"
+    type="button"
+  >
+    <div
+      class="mb-2"
+    >
+      <span
+        class="text-xl font-bold"
+      >
+        $349.00
+      </span>
+      <span
+        class="text-sm ml-1"
+      >
+        /month
+      </span>
+    </div>
+    <p>
+      Learning membership with 4 private 1:1 lessons or tutoring sessions per month
+    </p>
+    <ul
+      class="list-disc mt-2 pl-6 space-y-1 text-sm"
+    >
+      <li>
+        Unlimited access to our classes for your whole family
+      </li>
+      <li>
+        <strong>
+          Four
+        </strong>
+         private lessons a month
+      </li>
+      <li>
+        Unlimited small group classes
+      </li>
+      <li>
+        StarCourses
+      </li>
+      <li>
+        Access to XXX self study resources
+      </li>
+    </ul>
+    <span
+      class="MuiTouchRipple-root css-8je8zh-MuiTouchRipple-root"
+    />
+  </button>
+</div>
+`;
+
+exports[`PriceCardItem renders as paper 1`] = `
+<div>
+  <div
+    class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 price-card-item css-1n5l29t-MuiPaper-root"
+  >
+    <div
+      class="mb-2"
+    >
+      <span
+        class="text-xl font-bold"
+      >
+        $349.00
+      </span>
+      <span
+        class="text-sm ml-1"
+      >
+        /month
+      </span>
+    </div>
+    <p>
+      Learning membership with 4 private 1:1 lessons or tutoring sessions per month
+    </p>
+    <ul
+      class="list-disc mt-2 pl-6 space-y-1 text-sm"
+    >
+      <li>
+        Unlimited access to our classes for your whole family
+      </li>
+      <li>
+        <strong>
+          Four
+        </strong>
+         private lessons a month
+      </li>
+      <li>
+        Unlimited small group classes
+      </li>
+      <li>
+        StarCourses
+      </li>
+      <li>
+        Access to XXX self study resources
+      </li>
+    </ul>
+  </div>
+</div>
+`;

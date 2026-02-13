@@ -1,0 +1,13 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`NspComponent on development renders unsupported model as header 1`] = `
+<div
+  class="text-2xl text-center bg-gray-100 text-gray-400 p-4"
+>
+  [ 
+  mock_model_api_key
+   ]
+</div>
+`;
+
+exports[`NspComponent on production does not render unsupported blocks 1`] = `null`;
